@@ -1,0 +1,284 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.3f1 (45d8eee7de74) revision 4577518'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'it' Physical Memory: 16021 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente" at "2026-11-26T14:10:01.16415Z"
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-26T14:10:01Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 3696, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              70ce6152392443829f33b03538dcc714
+  Correlation Id:          78a2c1dd1729015acb1ff6e7c1632978
+  External correlation Id: 2767227287256683001
+  Machine Id:              RPWx0NtOmrDULNYiTG7/w8BRvQI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Studente" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente-notifications" at "2026-11-26T14:10:01.2240284Z"
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW18
+-projectPath
+C:/Users/Studente/Desktop/Hackaton/My project (1)
+-logFile
+Logs/AssetImportWorkerHW18.log
+-srvPort
+64278
+-parentPid
+26664
+-analyticsCloudUserId
+6872917771387
+-analyticsLocalProjectId
+b1e0d3b65ee3f1940bc7acadede04672
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+9eb4660dcdbf3af7adb518c05befc3a01dc33858
+-cbmMachineId
+RPWx0NtOmrDULNYiTG7/w8BRvQI=
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Studente/Desktop/Hackaton/My project (1)
+C:/Users/Studente/Desktop/Hackaton/My project (1)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [20612]  Target information:
+
+Player connection [20612]  * "[IP] 192.168.3.234 [Port] 0 [Flags] 2 [Guid] 1869787507 [EditorId] 1869787507 [Version] 1048832 [Id] WindowsEditor(7,Len-0023) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20612] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [20612] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 1d978324219ef6f2ac32fd21dd6911e0
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 7.34 ms, found 4 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Studente/Desktop/Hackaton/My project (1)/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        Intel(R) UHD Graphics (ID=0xa7a8)
+    Vendor:          Intel
+    VRAM:            8010 MB
+    App VRAM Budget: 7354 MB
+    Driver:          32.0.101.7076
+    Unified Memory Architecture
+    Cache Coherent UMA
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56492
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003944 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.424 seconds
+Domain Reload Profiling: 1218ms
+	BeginReloadAssembly (234ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (128ms)
+	LoadAllAssembliesAndSetupDomain (400ms)
+		LoadAssemblies (228ms)
+		TypeCache.Refresh (305ms)
+			TypeCache.ScanAssembly (285ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (425ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (88ms)
+			ProcessInitializeOnLoadAttributes (86ms)
+			ProcessInitializeOnLoadMethodAttributes (171ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872917771387-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.728 seconds
+Domain Reload Profiling: 1611ms
+	BeginReloadAssembly (193ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (611ms)
+		LoadAssemblies (343ms)
+		TypeCache.Refresh (164ms)
+			TypeCache.ScanAssembly (142ms)
+		AnalyzeDomain (67ms)
+			BuildScriptInfoCaches (62ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (729ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (89ms)
+			ProcessInitializeOnLoadAttributes (288ms)
+			ProcessInitializeOnLoadMethodAttributes (86ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6633 unused Assets / (11.9 MB). Loaded Objects now: 7475.
+Memory consumption went from 338.3 MB to 326.4 MB.
+Total: 10.412600 ms (FindLiveObjects: 2.078100 ms CreateObjectMapping: 0.610900 ms MarkObjects: 4.332100 ms  DeleteObjects: 3.111100 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:27:03.4925666Z
+  Time since last request: 3046685.21493359981105 seconds.
+  importAddress: GUID: faa782503a0fce6469464139ce7fc593 - Path: Assets/Art/Models/NewMesh/RomanAmphoraPackFree_FBX/Vaso.mat - Importer: PreviewImporter
+Importing 'GUID: faa782503a0fce6469464139ce7fc593 - Path: Assets/Art/Models/NewMesh/RomanAmphoraPackFree_FBX/Vaso.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: faa782503a0fce6469464139ce7fc593' -> (Import Result ID: 'eb66f422ba7483d05670ee7f0e504857') in 0.541 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b03f16e58ac25dcdb76f855512d003dc DependenciesID=80057d32205e874b79cc1c14a9417aad StaticDependenciesID=c98dfe0b9179c7da3dac714d2cc25e19 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:43:27.5895668Z
+  Time since last request: 983.53717800000004 seconds.
+  importAddress: GUID: 2685680c9b07a4080bf375ac78b220b9 - Path: Assets/Art/Characters/Legionario - Importer: PreviewImporter
+Importing 'GUID: 2685680c9b07a4080bf375ac78b220b9 - Path: Assets/Art/Characters/Legionario - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2685680c9b07a4080bf375ac78b220b9' -> (Import Result ID: '45c1109daa4f61cdfa054605bfe8c24c') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48ebf2d646c13ca84d12c42f8c10d357 DependenciesID=97c6f23a31452516b9342eb6226b27cb StaticDependenciesID=b108d1d9dbb387b31092ab3cc2ee48ce 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:43:29.5325898Z
+  Time since last request: 1.9253292 seconds.
+  importAddress: GUID: f1300635b2bf4f63b39538e6140fd9e3 - Path: Assets/Art/Characters/Legionario_DaCorreggere - Importer: PreviewImporter
+Importing 'GUID: f1300635b2bf4f63b39538e6140fd9e3 - Path: Assets/Art/Characters/Legionario_DaCorreggere - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f1300635b2bf4f63b39538e6140fd9e3' -> (Import Result ID: 'c3e37491f6bd144a9babbb429fceb700') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e8e99873fe33fab75815e35e9629b024 DependenciesID=3c7ba4a71b005557388751bde57b001a StaticDependenciesID=2467e3819083412a69251c3d99d28b03 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:43:30.7482176Z
+  Time since last request: 1.2062934 seconds.
+  importAddress: GUID: d9f201ad87ddc416485d24b198076a14 - Path: Assets/Art/Characters/Legionario/Legionario_FP.fbx - Importer: PreviewImporter
+Importing 'GUID: d9f201ad87ddc416485d24b198076a14 - Path: Assets/Art/Characters/Legionario/Legionario_FP.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d9f201ad87ddc416485d24b198076a14' -> (Import Result ID: '085ebe8902926efef920c913116c1de1') in 0.155 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4dbae4b1dec13fe793dcf77fbaadc788 DependenciesID=cb67a90a1cd8d295a0854210ba5ba6df StaticDependenciesID=53ce32d6a7806b07706634d588d633be 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 158
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:44:41.2776814Z
+  Time since last request: 70.36187409999999 seconds.
+  importAddress: GUID: 7ae5a9adc96242b8ab82e08bf5d7fe76 - Path: Assets/Art/Characters/Legionario_DaCorreggere/Legionario_FP.fbx - Importer: PreviewImporter
+Importing 'GUID: 7ae5a9adc96242b8ab82e08bf5d7fe76 - Path: Assets/Art/Characters/Legionario_DaCorreggere/Legionario_FP.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7ae5a9adc96242b8ab82e08bf5d7fe76' -> (Import Result ID: '5e11eb0e05d3ea61d16bd21ea580b040') in 0.104 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78cd37989f3850877919f45f27757533 DependenciesID=3594fa0c78648918d0feadc328cbb2c3 StaticDependenciesID=95bb9eb156aee1863fb38ce40368cf92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 157
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.4 MB). Loaded Objects now: 7636.
+Memory consumption went from 356.1 MB to 350.7 MB.
+Total: 35.067800 ms (FindLiveObjects: 1.131400 ms CreateObjectMapping: 0.402000 ms MarkObjects: 30.110100 ms  DeleteObjects: 2.852700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

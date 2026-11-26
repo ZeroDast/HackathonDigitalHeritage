@@ -1,0 +1,573 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.3f1 (45d8eee7de74) revision 4577518'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente" at "2026-11-26T11:42:56.8598169Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'it' Physical Memory: 16021 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-26T11:42:56Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 3696, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              865b4c975842485584d3d89ebcde05a3
+  Correlation Id:          78a2c1dd1729015acb1ff6e7c1632978
+  External correlation Id: 6467800652952201608
+  Machine Id:              RPWx0NtOmrDULNYiTG7/w8BRvQI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Studente" (connect: 0.00s, validation: 0.01s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente-notifications" at "2026-11-26T11:42:56.9345399Z"
+[Licensing::Module] Licensing Background thread has ended after 0.08s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW12
+-projectPath
+C:/Users/Studente/Desktop/Hackaton/My project (1)
+-logFile
+Logs/AssetImportWorkerHW12.log
+-srvPort
+64278
+-parentPid
+26664
+-analyticsCloudUserId
+6872917771387
+-analyticsLocalProjectId
+b1e0d3b65ee3f1940bc7acadede04672
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+9eb4660dcdbf3af7adb518c05befc3a01dc33858
+-cbmMachineId
+RPWx0NtOmrDULNYiTG7/w8BRvQI=
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Studente/Desktop/Hackaton/My project (1)
+C:/Users/Studente/Desktop/Hackaton/My project (1)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [15056]  Target information:
+
+Player connection [15056]  * "[IP] 192.168.3.234 [Port] 0 [Flags] 2 [Guid] 2481613020 [EditorId] 2481613020 [Version] 1048832 [Id] WindowsEditor(7,Len-0023) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [15056] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [15056] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 1d978324219ef6f2ac32fd21dd6911e0
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 6.60 ms, found 4 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Studente/Desktop/Hackaton/My project (1)/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        Intel(R) UHD Graphics (ID=0xa7a8)
+    Vendor:          Intel
+    VRAM:            8010 MB
+    App VRAM Budget: 7354 MB
+    Driver:          32.0.101.7076
+    Unified Memory Architecture
+    Cache Coherent UMA
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56764
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003006 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.430 seconds
+Domain Reload Profiling: 1229ms
+	BeginReloadAssembly (226ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (130ms)
+	LoadAllAssembliesAndSetupDomain (411ms)
+		LoadAssemblies (219ms)
+		TypeCache.Refresh (318ms)
+			TypeCache.ScanAssembly (297ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (431ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (88ms)
+			ProcessInitializeOnLoadAttributes (81ms)
+			ProcessInitializeOnLoadMethodAttributes (178ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872917771387-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.670 seconds
+Domain Reload Profiling: 1567ms
+	BeginReloadAssembly (205ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (64ms)
+	LoadAllAssembliesAndSetupDomain (607ms)
+		LoadAssemblies (366ms)
+		TypeCache.Refresh (148ms)
+			TypeCache.ScanAssembly (132ms)
+		AnalyzeDomain (62ms)
+			BuildScriptInfoCaches (56ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (671ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (224ms)
+			ProcessInitializeOnLoadMethodAttributes (80ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6633 unused Assets / (10.5 MB). Loaded Objects now: 7475.
+Memory consumption went from 338.6 MB to 328.1 MB.
+Total: 11.555600 ms (FindLiveObjects: 1.409300 ms CreateObjectMapping: 0.531900 ms MarkObjects: 5.773700 ms  DeleteObjects: 3.501900 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:43:28.1613755Z
+  Time since last request: 3036869.88374290009961 seconds.
+  importAddress: GUID: da417d63c948e4524b3b332baf3701eb - Path: Assets/Prefabs/Decals/PF_CornerCrack04.prefab - Importer: PreviewImporter
+Importing 'GUID: da417d63c948e4524b3b332baf3701eb - Path: Assets/Prefabs/Decals/PF_CornerCrack04.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: da417d63c948e4524b3b332baf3701eb' -> (Import Result ID: '905d4b9a5253e00aa0ce05d561d37633') in 0.775 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88bd4de9b995c80a0d5d38a710951f65 DependenciesID=e1d3674944505dc30db3b1954faf911b StaticDependenciesID=780bdca36982c466ce0476173e70107a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 27
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:46:22.7933266Z
+  Time since last request: 173.83839710000001 seconds.
+  importAddress: GUID: a993efb0624cc400ba84f45dfa2150fc - Path: Assets/Art/Models/Modulari/SM_BrickWall.obj - Importer: PreviewImporter
+Importing 'GUID: a993efb0624cc400ba84f45dfa2150fc - Path: Assets/Art/Models/Modulari/SM_BrickWall.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a993efb0624cc400ba84f45dfa2150fc' -> (Import Result ID: 'ffe237be16e113b749ff7c1caafbe48d') in 0.048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6620500236a727086853d781611540a DependenciesID=54555cda16aa01bd6565649022fc7ab1 StaticDependenciesID=76bcd4a3a1d9b8ad1bd698602544e77a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:46:22.8608317Z
+  Time since last request: 0.0000199 seconds.
+  importAddress: GUID: 34fbef0cd5c5f4dca937586f602a0dba - Path: Assets/Art/Models/Modulari/SM_Wall06.obj - Importer: PreviewImporter
+Importing 'GUID: 34fbef0cd5c5f4dca937586f602a0dba - Path: Assets/Art/Models/Modulari/SM_Wall06.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 34fbef0cd5c5f4dca937586f602a0dba' -> (Import Result ID: 'b771b89684e2a132ce7f4eb357812cea') in 0.087 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5207dd26ec4404fc87fcc3b2fc5e0bd6 DependenciesID=ebcd1debc067bdc7d904fd49036ca73b StaticDependenciesID=f570958d6b5a15facb151603c55ffa07 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 29
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:46:27.2533594Z
+  Time since last request: 4.2945088 seconds.
+  importAddress: GUID: a1080541c94d14e28b5c72940ed9f4b3 - Path: Assets/Art/Characters/Legionario/Animation/Mixamo/Mixamo_Walk.fbx - Importer: PreviewImporter
+Importing 'GUID: a1080541c94d14e28b5c72940ed9f4b3 - Path: Assets/Art/Characters/Legionario/Animation/Mixamo/Mixamo_Walk.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a1080541c94d14e28b5c72940ed9f4b3' -> (Import Result ID: 'd09d7308ed22dfcafb0b1cbab5dff93d') in 0.087 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=644eead0bcf42bc89ec9e703b1741673 DependenciesID=3180f370df7f8269944049c024866cb4 StaticDependenciesID=bf0360bfa65c0fb41af8eb70d7a5e389 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 143
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:46:27.3480405Z
+  Time since last request: 0.0001868 seconds.
+  importAddress: GUID: f4241627ad11a44e5a71e7c3c7dfec64 - Path: Assets/UI/Sprites/icon_amphora.png - Importer: PreviewImporter
+Importing 'GUID: f4241627ad11a44e5a71e7c3c7dfec64 - Path: Assets/UI/Sprites/icon_amphora.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f4241627ad11a44e5a71e7c3c7dfec64' -> (Import Result ID: 'e26e1006f70cc0a699bbe43d7801ef4c') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2d416dd1c6e572899dedc9e92ebdaaf0 DependenciesID=1c237793e218f54e7c07b3f0b8f44886 StaticDependenciesID=e3b55de10eed82beacca682858870886 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:51.8621925Z
+  Time since last request: 204.46488220000001 seconds.
+  importAddress: GUID: 1ec988669cec2411a9751386563fbcbc - Path: Assets/Art/Models/Modulari/SM_Arch_2.obj - Importer: PreviewImporter
+Importing 'GUID: 1ec988669cec2411a9751386563fbcbc - Path: Assets/Art/Models/Modulari/SM_Arch_2.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1ec988669cec2411a9751386563fbcbc' -> (Import Result ID: 'da50f3182eeb15dfb33b93326ed6ff6e') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=81cefbc8101ce53ec27d8fca13802db0 DependenciesID=477eac2dcdce4c5c2003039bb615658d StaticDependenciesID=d5ca42ee28873e97ddfb6fb1c9bd73f7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:51.9034652Z
+  Time since last request: 0.000545 seconds.
+  importAddress: GUID: c478fab24519d46bcb3ed8e5073ac078 - Path: Assets/Art/Models/Modulari/SM_Door01Part04.obj - Importer: PreviewImporter
+Importing 'GUID: c478fab24519d46bcb3ed8e5073ac078 - Path: Assets/Art/Models/Modulari/SM_Door01Part04.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c478fab24519d46bcb3ed8e5073ac078' -> (Import Result ID: '4e8b6064a37c08ecc1dd0ddcb5ac045b') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab54b3b988e89f23a1799b6a1db898fa DependenciesID=a37a6a67fe90ce757709c2e4513a7967 StaticDependenciesID=6f8801891387d9dba83b660f62142ef4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:51.9619356Z
+  Time since last request: 0.0004508 seconds.
+  importAddress: GUID: 60bbd502be170445fb729ad2179c54e2 - Path: Assets/Art/Models/Modulari/SM_Wall04.obj - Importer: PreviewImporter
+Importing 'GUID: 60bbd502be170445fb729ad2179c54e2 - Path: Assets/Art/Models/Modulari/SM_Wall04.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 60bbd502be170445fb729ad2179c54e2' -> (Import Result ID: 'd42f8d6aaeec905fbac35f094440fe7f') in 0.103 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5903c497058733120e4f01ad144166e7 DependenciesID=d340b45638acd2d0ad49d0647409ff21 StaticDependenciesID=91680f4632b23a378633f2b6e1dd13f0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 24
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.0766639Z
+  Time since last request: 0.0017688 seconds.
+  importAddress: GUID: f2f0176d84c78407da555471cd78014b - Path: Assets/Art/Models/Modulari/SM_Door02Part02.obj - Importer: PreviewImporter
+Importing 'GUID: f2f0176d84c78407da555471cd78014b - Path: Assets/Art/Models/Modulari/SM_Door02Part02.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f2f0176d84c78407da555471cd78014b' -> (Import Result ID: '19a23875562331ee17d4c5909cc6e2fc') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4d9cb79c7a00b8ff21c8b6b097ab47a DependenciesID=6b3b82b654095b6e6e326647e91f7744 StaticDependenciesID=c2de2d936c6b266f8471899d9fcc5d24 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.126522Z
+  Time since last request: 0.0019427 seconds.
+  importAddress: GUID: 8a1d78da8a4c547e087b6dd9e22bcf7e - Path: Assets/Art/Models/Modulari/SM_Pillar.obj - Importer: PreviewImporter
+Importing 'GUID: 8a1d78da8a4c547e087b6dd9e22bcf7e - Path: Assets/Art/Models/Modulari/SM_Pillar.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8a1d78da8a4c547e087b6dd9e22bcf7e' -> (Import Result ID: '049e356ef208f1c41c8b7827e1a65d1a') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=775c4071777207ff847549c6b24eca84 DependenciesID=a88f50e2ad95c969c2eb30dc1da97ca2 StaticDependenciesID=bf8fb877aa8183ba54df165de5b4e913 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.1836143Z
+  Time since last request: 0.0008059 seconds.
+  importAddress: GUID: df0b95b857f8545ee853d6d221810ee9 - Path: Assets/Art/Models/Modulari/SM_PanelArch4.obj - Importer: PreviewImporter
+Importing 'GUID: df0b95b857f8545ee853d6d221810ee9 - Path: Assets/Art/Models/Modulari/SM_PanelArch4.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: df0b95b857f8545ee853d6d221810ee9' -> (Import Result ID: '991b6060378ab94b40bdc50e71ec16c4') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b5359f1bcf11a9e30edf3eca01f0f53 DependenciesID=6e066d3e4c64527297bad330d6cd010f StaticDependenciesID=bce0dcd63a8734daaae5a6d848ea7b59 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.2359827Z
+  Time since last request: 0.0010194 seconds.
+  importAddress: GUID: 50fe03f0aa9284812ad26b55bfe8c44e - Path: Assets/Art/Models/Modulari/SM_WindowWall.obj - Importer: PreviewImporter
+Importing 'GUID: 50fe03f0aa9284812ad26b55bfe8c44e - Path: Assets/Art/Models/Modulari/SM_WindowWall.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 50fe03f0aa9284812ad26b55bfe8c44e' -> (Import Result ID: '7ea9473305bf8bde5d10ffb166d0c471') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=49cfea1ec5814397b83549605e4f4914 DependenciesID=72031ea13ef6503fcec1f6cb71b268c1 StaticDependenciesID=e6ad615196cbfc1b3bfbc700bceceadf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.2841282Z
+  Time since last request: 0.0010534 seconds.
+  importAddress: GUID: 35164bf3f3bad41ed868f0bf6b9bc5d7 - Path: Assets/Art/Models/Modulari/SM_TrimWall_Door3.obj - Importer: PreviewImporter
+Importing 'GUID: 35164bf3f3bad41ed868f0bf6b9bc5d7 - Path: Assets/Art/Models/Modulari/SM_TrimWall_Door3.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 35164bf3f3bad41ed868f0bf6b9bc5d7' -> (Import Result ID: '9aeb3b4b797e7912a4e6a75e18dbca7e') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=083c3c4ddaf5989767511dd3c233f7bc DependenciesID=4b6fc9d717eaa2f2d74d3080ce86548e StaticDependenciesID=99fda8ec921a01b0f3a311dcfcdc1e23 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.3668996Z
+  Time since last request: 0.0014914 seconds.
+  importAddress: GUID: 005efc5df02a24097932c27e1dcdb112 - Path: Assets/Art/Models/Modulari/SM_Gable.obj - Importer: PreviewImporter
+Importing 'GUID: 005efc5df02a24097932c27e1dcdb112 - Path: Assets/Art/Models/Modulari/SM_Gable.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 005efc5df02a24097932c27e1dcdb112' -> (Import Result ID: '6c1e7484130d273fe935a16210a4c0aa') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9816a0c8cbaa38d7478c0a713734396b DependenciesID=63891d4e27a515f24990c36f3cba7926 StaticDependenciesID=351dc3498dd47232aef450976135efb7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.4306052Z
+  Time since last request: 0.0018252 seconds.
+  importAddress: GUID: 867624df6443643969b0f215228d548a - Path: Assets/Art/Models/Modulari/SM_Railing.obj - Importer: PreviewImporter
+Importing 'GUID: 867624df6443643969b0f215228d548a - Path: Assets/Art/Models/Modulari/SM_Railing.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 867624df6443643969b0f215228d548a' -> (Import Result ID: '7a2177c5b0faacdf8a0dd6b0a67b61d9') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=50659ca5ca834a4475f906ecb808906d DependenciesID=7d3a63734450f029fd650a18f7c8bb40 StaticDependenciesID=db8bc0a9f98a585418aa4d972db87cee 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.4708318Z
+  Time since last request: 0.0018287 seconds.
+  importAddress: GUID: be5976c7ab98a4237989d2f2ab34500d - Path: Assets/Art/Models/Modulari/SM_Pillar06.obj - Importer: PreviewImporter
+Importing 'GUID: be5976c7ab98a4237989d2f2ab34500d - Path: Assets/Art/Models/Modulari/SM_Pillar06.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: be5976c7ab98a4237989d2f2ab34500d' -> (Import Result ID: 'fc7abbe3d3c4502edbdfdd82d165512f') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f4acd1f2140f98947ecbf6a6ae1f77f0 DependenciesID=6355829006e66f7300cbbb327c9c82a9 StaticDependenciesID=f5c35ae3d5b008dc4d76dcf65b842647 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.5355005Z
+  Time since last request: 0.0013021 seconds.
+  importAddress: GUID: 790a296fb9ee6459b95d591cb29a0add - Path: Assets/Art/Models/Modulari/SM_Trim_Platform2.obj - Importer: PreviewImporter
+Importing 'GUID: 790a296fb9ee6459b95d591cb29a0add - Path: Assets/Art/Models/Modulari/SM_Trim_Platform2.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 790a296fb9ee6459b95d591cb29a0add' -> (Import Result ID: '3327352386572eab6ad18b9619301967') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=afd6903ed73aeb0f9f60a7c2026a3ee8 DependenciesID=6b4536576cc7a19a455968ebf43e1d33 StaticDependenciesID=c2b028336b0243fe7b3fb8f9ba833024 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.5791173Z
+  Time since last request: 0.0040953 seconds.
+  importAddress: GUID: 7d38d3b20542a48fd86678b4a07a9ce5 - Path: Assets/Art/Models/Modulari/SM_FloorPlane.obj - Importer: PreviewImporter
+Importing 'GUID: 7d38d3b20542a48fd86678b4a07a9ce5 - Path: Assets/Art/Models/Modulari/SM_FloorPlane.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7d38d3b20542a48fd86678b4a07a9ce5' -> (Import Result ID: '97fb8ab9aaa68c5f8531a999216a0223') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c5a60a49554a102a09bbdb4296a7dc95 DependenciesID=1f3fe6ba2920b4844fac1170016245f3 StaticDependenciesID=2a007cc8a9e233e4079f651c4f2fb8ae 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.6452036Z
+  Time since last request: 0.0012158 seconds.
+  importAddress: GUID: d46dcb290d77242488fa0e86be7e3644 - Path: Assets/Art/Models/Modulari/SM_Fence03.obj - Importer: PreviewImporter
+Importing 'GUID: d46dcb290d77242488fa0e86be7e3644 - Path: Assets/Art/Models/Modulari/SM_Fence03.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d46dcb290d77242488fa0e86be7e3644' -> (Import Result ID: '7a85eecdd8df9ef05649cd3fe7c07293') in 0.046 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e019716ad22584daf3ae65819511f8e1 DependenciesID=e3d867106b8788af623e32fe9fadbcae StaticDependenciesID=4b6f07d0f70cf80afaf3e57aef9e279d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.7035856Z
+  Time since last request: 0.0015041 seconds.
+  importAddress: GUID: 991a0801a3eeb41afb870fbcc220e2b3 - Path: Assets/Art/Models/Modulari/SM_Wall03.obj - Importer: PreviewImporter
+Importing 'GUID: 991a0801a3eeb41afb870fbcc220e2b3 - Path: Assets/Art/Models/Modulari/SM_Wall03.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 991a0801a3eeb41afb870fbcc220e2b3' -> (Import Result ID: '3c504522baabf6c5cb5bc16ef112cda1') in 0.073 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57b39aae0ca9bf0eb3c8b9ed6191ae60 DependenciesID=2b562141011ec16ff1ea5e70d38d348b StaticDependenciesID=f2e193b0b6deefc004cbea317582c1cf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.789348Z
+  Time since last request: 0.0013783 seconds.
+  importAddress: GUID: 71e4ae74dde434fda82c5c331383f399 - Path: Assets/Art/Models/Modulari/SM_Wall01.obj - Importer: PreviewImporter
+Importing 'GUID: 71e4ae74dde434fda82c5c331383f399 - Path: Assets/Art/Models/Modulari/SM_Wall01.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 71e4ae74dde434fda82c5c331383f399' -> (Import Result ID: 'e2f9ee37bf7f529c8d90f26a11493cc6') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9ba4a3da375f22b5f53c3d7b00870756 DependenciesID=8dee40c2ff6be148bf2ecfa0ff8087b5 StaticDependenciesID=ba288864b74b761572ad10cbc9b51af3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.8683173Z
+  Time since last request: 0.0022645 seconds.
+  importAddress: GUID: cb7a648bfe9fb46e7aead6e3576fef92 - Path: Assets/Art/Models/Modulari/SM_BottomTrim.obj - Importer: PreviewImporter
+Importing 'GUID: cb7a648bfe9fb46e7aead6e3576fef92 - Path: Assets/Art/Models/Modulari/SM_BottomTrim.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cb7a648bfe9fb46e7aead6e3576fef92' -> (Import Result ID: '03a9f5d5a25aae1993a71f05dd1e760b') in 0.047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=750f9c5dc00c487a61160d6bd4b4616e DependenciesID=8bff8e487b51b6e0b08fe3e8fc40d054 StaticDependenciesID=1d076b6e24a370748b70277509c523bd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.9301101Z
+  Time since last request: 0.0015711 seconds.
+  importAddress: GUID: 9a66238024b6f439081149dd18167ae8 - Path: Assets/Art/Models/Modulari/SM_Door02.obj - Importer: PreviewImporter
+Importing 'GUID: 9a66238024b6f439081149dd18167ae8 - Path: Assets/Art/Models/Modulari/SM_Door02.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9a66238024b6f439081149dd18167ae8' -> (Import Result ID: '8a4123a086a1d66dea6665c04b7c543c') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37b15472125f9370a3d05b01a22026c8 DependenciesID=4ede6c66f3e02a17e5f86c94220dabb0 StaticDependenciesID=f336486914aef6df943d979590c51b57 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:52.9947392Z
+  Time since last request: 0.0033454 seconds.
+  importAddress: GUID: 1234b90aabe1149468e9dec113bfdd30 - Path: Assets/Art/Models/Modulari/SM_Pillar07.obj - Importer: PreviewImporter
+Importing 'GUID: 1234b90aabe1149468e9dec113bfdd30 - Path: Assets/Art/Models/Modulari/SM_Pillar07.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1234b90aabe1149468e9dec113bfdd30' -> (Import Result ID: '6ca0283073083c566007e21702322203') in 0.100 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=682c80549d51f57d119dd43971501fd4 DependenciesID=33853fd5702688a116e30fcd1705a20f StaticDependenciesID=b877c5697a56d88dcfe6d66a413bc50e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 29
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.1085963Z
+  Time since last request: 0.0014466 seconds.
+  importAddress: GUID: 63acc0eabb2ed4da5b0bced16ba69ceb - Path: Assets/Art/Models/Modulari/SM_RailingStairs.obj - Importer: PreviewImporter
+Importing 'GUID: 63acc0eabb2ed4da5b0bced16ba69ceb - Path: Assets/Art/Models/Modulari/SM_RailingStairs.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 63acc0eabb2ed4da5b0bced16ba69ceb' -> (Import Result ID: 'd8b2668c12ccc50091e98270d661181a') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ce3a662e7845e1464580d5e5ea74bc2 DependenciesID=3b340c949d30bdcdf3d2bb8db48a5513 StaticDependenciesID=6a51e92fc603db0efaa0e5ff9e290ab1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.152053Z
+  Time since last request: 0.001402 seconds.
+  importAddress: GUID: 310773321064c40d9b20255584c81535 - Path: Assets/Art/Models/Modulari/SM_RoundColumn03.obj - Importer: PreviewImporter
+Importing 'GUID: 310773321064c40d9b20255584c81535 - Path: Assets/Art/Models/Modulari/SM_RoundColumn03.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 310773321064c40d9b20255584c81535' -> (Import Result ID: '7d0e856f0d84f4e963e82dbfc7ebbd83') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f875e3e202d8749addb9c49282a448ef DependenciesID=9e24afd3f1c348adc49271ef76d7f75c StaticDependenciesID=c6bf6813e67678eee74dd33d70bc5988 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.2059732Z
+  Time since last request: 0.0018231 seconds.
+  importAddress: GUID: b342605bc4e13478bb6ca26c1383613d - Path: Assets/Art/Models/Modulari/SM_Pillar09.obj - Importer: PreviewImporter
+Importing 'GUID: b342605bc4e13478bb6ca26c1383613d - Path: Assets/Art/Models/Modulari/SM_Pillar09.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b342605bc4e13478bb6ca26c1383613d' -> (Import Result ID: '747991c043e3a35fa9506fb0aeb2e589') in 0.091 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f88bda598d44799f279419774f33ede1 DependenciesID=7473cfb42d5bc6c1d02044710b5e5c0c StaticDependenciesID=949fbecd13a314a960ce9df79023517e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 29
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.3133311Z
+  Time since last request: 0.0025999 seconds.
+  importAddress: GUID: d68077229b939446e9b569ba68728834 - Path: Assets/Art/Models/Modulari/SM_Wall02.obj - Importer: PreviewImporter
+Importing 'GUID: d68077229b939446e9b569ba68728834 - Path: Assets/Art/Models/Modulari/SM_Wall02.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d68077229b939446e9b569ba68728834' -> (Import Result ID: '6050f1947b15184aba254c753778ee67') in 0.146 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6883092d35de0de072eda2163612308e DependenciesID=5e6aa44d317505df03dd19c786669f0f StaticDependenciesID=13f68e255fc85aae217c31d9e9038408 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 39
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.4780437Z
+  Time since last request: 0.0019514 seconds.
+  importAddress: GUID: 2b6eefadeffe647f58955646a59db005 - Path: Assets/Art/Models/Modulari/SM_OuterWall01.obj - Importer: PreviewImporter
+Importing 'GUID: 2b6eefadeffe647f58955646a59db005 - Path: Assets/Art/Models/Modulari/SM_OuterWall01.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2b6eefadeffe647f58955646a59db005' -> (Import Result ID: '3a2462f4fc06f755ae26d2f1d5a9441e') in 0.076 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c45610062221a2f6599702eee8016b59 DependenciesID=3a4e24873576beea70a8eb8f7caaa056 StaticDependenciesID=4359d5dd0b91cecbb9b6896a687f6282 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.5681999Z
+  Time since last request: 0.0022407 seconds.
+  importAddress: GUID: e6d50244537fd4ed99502750fcc897b7 - Path: Assets/Art/Models/Modulari/SM_RailingPillar.obj - Importer: PreviewImporter
+Importing 'GUID: e6d50244537fd4ed99502750fcc897b7 - Path: Assets/Art/Models/Modulari/SM_RailingPillar.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e6d50244537fd4ed99502750fcc897b7' -> (Import Result ID: '30c0ad21735a7ac795046ad816ac6fe4') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c186d7e6bab6f0cb63a8e85b3a31ba88 DependenciesID=60c7013c9209d1540012d5c18cea3943 StaticDependenciesID=fd121db76986b70765f751372e5b709d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.6207229Z
+  Time since last request: 0.0028428 seconds.
+  importAddress: GUID: dcee0ff6ad3df40a08a40b0e0a16c08b - Path: Assets/Art/Models/Modulari/SM_Door01Part01.obj - Importer: PreviewImporter
+Importing 'GUID: dcee0ff6ad3df40a08a40b0e0a16c08b - Path: Assets/Art/Models/Modulari/SM_Door01Part01.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: dcee0ff6ad3df40a08a40b0e0a16c08b' -> (Import Result ID: 'a98d1e3358e3d337a9a1e8f3d8254f75') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e97dbcdf79680676c0c06e6992c86809 DependenciesID=cfac734987ae5f14db2232b65328c896 StaticDependenciesID=d1302d1fc9b64b51640224efb559881b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.678678Z
+  Time since last request: 0.0041565 seconds.
+  importAddress: GUID: 40c053ef7198f459d9447c85c29e50a4 - Path: Assets/Art/Models/Modulari/SM_TrimWall_Door.obj - Importer: PreviewImporter
+Importing 'GUID: 40c053ef7198f459d9447c85c29e50a4 - Path: Assets/Art/Models/Modulari/SM_TrimWall_Door.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40c053ef7198f459d9447c85c29e50a4' -> (Import Result ID: 'fa33b4b4c097576fa55ac1b5e57b1bdf') in 0.073 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=87c65bb895984daece5678cb09005c0f DependenciesID=3699701cb760fee2a8aa8d3dbbdcf982 StaticDependenciesID=e6e3bcd0bf503d42c96202edb3226ade 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.7721639Z
+  Time since last request: 0.0026391 seconds.
+  importAddress: GUID: 12e2622694fdd4162a49273ec9c56eff - Path: Assets/Art/Models/Modulari/SM_Door01Part03.obj - Importer: PreviewImporter
+Importing 'GUID: 12e2622694fdd4162a49273ec9c56eff - Path: Assets/Art/Models/Modulari/SM_Door01Part03.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 12e2622694fdd4162a49273ec9c56eff' -> (Import Result ID: 'c12dcf01fe22b53fae4d9141e8cda961') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=764e127aede03ad45f7577349faeab14 DependenciesID=b10ceb460071f92fdcf6aa24efa4f439 StaticDependenciesID=8f1e86b9ea10c65a7eedfea82226139c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.8197379Z
+  Time since last request: 0.0016637 seconds.
+  importAddress: GUID: 73dfd267c0d2d46b4970340331dd781c - Path: Assets/Art/Models/Modulari/SM_PanelArch.obj - Importer: PreviewImporter
+Importing 'GUID: 73dfd267c0d2d46b4970340331dd781c - Path: Assets/Art/Models/Modulari/SM_PanelArch.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 73dfd267c0d2d46b4970340331dd781c' -> (Import Result ID: '0d3d22c5580612dd48c6a68da9c5e643') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a2e80bf13e72258dd07463f886892ca DependenciesID=072bfe140c3d4f124d04c298515e71f8 StaticDependenciesID=beece5352cd925f5495ba42db8dd4c25 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.8844051Z
+  Time since last request: 0.0025241 seconds.
+  importAddress: GUID: 14ed9359e8c58423a984d85312e27b23 - Path: Assets/Art/Models/Modulari/SM_Door02Part04.obj - Importer: PreviewImporter
+Importing 'GUID: 14ed9359e8c58423a984d85312e27b23 - Path: Assets/Art/Models/Modulari/SM_Door02Part04.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 14ed9359e8c58423a984d85312e27b23' -> (Import Result ID: 'a81ee20e14fae1a8336c138a9333be45') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=50c5bd5b0f9db6c2eef76517163f4b92 DependenciesID=9798f411970b8bafab760a3fb9e51c3e StaticDependenciesID=a550b4b0b33fe5f68acf42309c343446 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.9264493Z
+  Time since last request: 0.0062569 seconds.
+  importAddress: GUID: 0cb0f8f6e276e4445bf1b686aeae625e - Path: Assets/Art/Models/Modulari/SM_Trim_1500_M.obj - Importer: PreviewImporter
+Importing 'GUID: 0cb0f8f6e276e4445bf1b686aeae625e - Path: Assets/Art/Models/Modulari/SM_Trim_1500_M.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0cb0f8f6e276e4445bf1b686aeae625e' -> (Import Result ID: '32048b1d3bd651d0e4459ac40a759321') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=300d5db5b2c0567dcab2edaf5ad02cf6 DependenciesID=293bf3235a46190f505f06cb6c64db9a StaticDependenciesID=016d9f55e986c361e932bb71aba77419 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:53.9797658Z
+  Time since last request: 0.0024869 seconds.
+  importAddress: GUID: 05cd210ff8e4e4886a027f079c9e720e - Path: Assets/Art/Models/Modulari/SM_Seats02.obj - Importer: PreviewImporter
+Importing 'GUID: 05cd210ff8e4e4886a027f079c9e720e - Path: Assets/Art/Models/Modulari/SM_Seats02.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 05cd210ff8e4e4886a027f079c9e720e' -> (Import Result ID: '9f28ca3cace06088e3604d5ecccb6922') in 0.075 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c3eff8d90abac2da3927443fd746e8a DependenciesID=55617fc6f2b726734679a4e4577e1f6f StaticDependenciesID=dd199014eaa7c1cc237b12874533f988 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T11:49:54.0675192Z
+  Time since last request: 0.002536 seconds.
+  importAddress: GUID: ddea0181490c041088b8c8282cf903ea - Path: Assets/Art/Models/Modulari/SM_RoundColumn04.obj - Importer: PreviewImporter
+Importing 'GUID: ddea0181490c041088b8c8282cf903ea - Path: Assets/Art/Models/Modulari/SM_RoundColumn04.obj - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ddea0181490c041088b8c8282cf903ea' -> (Import Result ID: '8f086c534b7ce693153a15c7fd864d6a') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=08ae10d73185712a28dd1d89f149ec6c DependenciesID=7601c151556e2a1a97a5a30324884aee StaticDependenciesID=a0ca4b3b21b5666b9e593b641b5b2fe8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

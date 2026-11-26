@@ -1,0 +1,437 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.3f1 (45d8eee7de74) revision 4577518'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente" at "2026-11-26T14:08:50.5794589Z"
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'it' Physical Memory: 16021 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-26T14:08:50Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 3696, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              74e24f772fda44fc930709f009fa7826
+  Correlation Id:          78a2c1dd1729015acb1ff6e7c1632978
+  External correlation Id: 1662553410259765973
+  Machine Id:              RPWx0NtOmrDULNYiTG7/w8BRvQI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Studente" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente-notifications" at "2026-11-26T14:08:50.6402924Z"
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW17
+-projectPath
+C:/Users/Studente/Desktop/Hackaton/My project (1)
+-logFile
+Logs/AssetImportWorkerHW17.log
+-srvPort
+64278
+-parentPid
+26664
+-analyticsCloudUserId
+6872917771387
+-analyticsLocalProjectId
+b1e0d3b65ee3f1940bc7acadede04672
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+9eb4660dcdbf3af7adb518c05befc3a01dc33858
+-cbmMachineId
+RPWx0NtOmrDULNYiTG7/w8BRvQI=
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Studente/Desktop/Hackaton/My project (1)
+C:/Users/Studente/Desktop/Hackaton/My project (1)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [31620]  Target information:
+
+Player connection [31620]  * "[IP] 192.168.3.234 [Port] 0 [Flags] 2 [Guid] 3405371951 [EditorId] 3405371951 [Version] 1048832 [Id] WindowsEditor(7,Len-0023) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [31620] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [31620] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 1d978324219ef6f2ac32fd21dd6911e0
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 8.22 ms, found 4 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Studente/Desktop/Hackaton/My project (1)/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        Intel(R) UHD Graphics (ID=0xa7a8)
+    Vendor:          Intel
+    VRAM:            8010 MB
+    App VRAM Budget: 7354 MB
+    Driver:          32.0.101.7076
+    Unified Memory Architecture
+    Cache Coherent UMA
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56640
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001560 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.439 seconds
+Domain Reload Profiling: 947ms
+	BeginReloadAssembly (127ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (63ms)
+	LoadAllAssembliesAndSetupDomain (299ms)
+		LoadAssemblies (125ms)
+		TypeCache.Refresh (207ms)
+			TypeCache.ScanAssembly (187ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (439ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (83ms)
+			ProcessInitializeOnLoadMethodAttributes (184ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872917771387-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.685 seconds
+Domain Reload Profiling: 1602ms
+	BeginReloadAssembly (222ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (64ms)
+	LoadAllAssembliesAndSetupDomain (607ms)
+		LoadAssemblies (383ms)
+		TypeCache.Refresh (148ms)
+			TypeCache.ScanAssembly (133ms)
+		AnalyzeDomain (62ms)
+			BuildScriptInfoCaches (57ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (686ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (93ms)
+			ProcessInitializeOnLoadAttributes (249ms)
+			ProcessInitializeOnLoadMethodAttributes (80ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6633 unused Assets / (11.8 MB). Loaded Objects now: 7475.
+Memory consumption went from 336.2 MB to 324.3 MB.
+Total: 11.019200 ms (FindLiveObjects: 1.363800 ms CreateObjectMapping: 0.498100 ms MarkObjects: 5.146800 ms  DeleteObjects: 3.704700 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.002684Z
+  Time since last request: 3045662.72505160002038 seconds.
+  importAddress: GUID: 724866b1e8f7648e6935005a657f0ee5 - Path: Assets/Art/Skybox/aarfontein_sunrise_2k.hdr - Importer: PreviewImporter
+Importing 'GUID: 724866b1e8f7648e6935005a657f0ee5 - Path: Assets/Art/Skybox/aarfontein_sunrise_2k.hdr - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 724866b1e8f7648e6935005a657f0ee5' -> (Import Result ID: '139c488a6313a4b65b359e0e185d69fb') in 0.102 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8898f1f16a28957877ad3fc291f3e41f DependenciesID=0082c618ed1606a2e3db44e1274d210b StaticDependenciesID=6eb8a46419052ae6dca4ac8534194812 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.1196848Z
+  Time since last request: 0.0010022 seconds.
+  importAddress: GUID: 4d123bb05bb5246d0b80475a1e1d203e - Path: Assets/Art/Textures/Arena/ArchDetails03_MS.png - Importer: PreviewImporter
+Importing 'GUID: 4d123bb05bb5246d0b80475a1e1d203e - Path: Assets/Art/Textures/Arena/ArchDetails03_MS.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4d123bb05bb5246d0b80475a1e1d203e' -> (Import Result ID: '20d900e1f381777786167e82a3a2052e') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0bdff7c4ad530f90848bd51a3a40dd99 DependenciesID=4dcee3f6d22e54e7661de2ea41112de8 StaticDependenciesID=0c4c5d4bd1de06ee170a12feb3d14064 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.1626174Z
+  Time since last request: 0.0010086 seconds.
+  importAddress: GUID: 71904e96b61f44ef58cf2acebd8c79ce - Path: Assets/Art/Textures/Arena/Concrete01_BaseMap.jpg - Importer: PreviewImporter
+Importing 'GUID: 71904e96b61f44ef58cf2acebd8c79ce - Path: Assets/Art/Textures/Arena/Concrete01_BaseMap.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 71904e96b61f44ef58cf2acebd8c79ce' -> (Import Result ID: '31981a0b6dd8d5d0c4024a5ff2b2760a') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c9d0002eddf0500e1f78267cf274ea4c DependenciesID=9b816598a6a82bf1b3784dc197861a28 StaticDependenciesID=16d4e0760ffb6550ead4236ddf39892f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.1983035Z
+  Time since last request: 0.00081 seconds.
+  importAddress: GUID: 5311539fa90324b6180964a8eaaafeb6 - Path: Assets/Art/Textures/Arena/Concrete01_MS.png - Importer: PreviewImporter
+Importing 'GUID: 5311539fa90324b6180964a8eaaafeb6 - Path: Assets/Art/Textures/Arena/Concrete01_MS.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5311539fa90324b6180964a8eaaafeb6' -> (Import Result ID: '66ddc01cd00776ef97c10433714bb34e') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=943da6190a8b6a024e524f1701d7f03e DependenciesID=d5cb4cdf96f79b183688abaf5d31509e StaticDependenciesID=7251a2b3a8cb2e16017f59fbcb956fdf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.226579Z
+  Time since last request: 0.0008084 seconds.
+  importAddress: GUID: cc199f282d82e4ee4aff40d14aaecb4e - Path: Assets/Art/Characters/Legionario/Textures/Armor_BaseMap.jpg - Importer: PreviewImporter
+Importing 'GUID: cc199f282d82e4ee4aff40d14aaecb4e - Path: Assets/Art/Characters/Legionario/Textures/Armor_BaseMap.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cc199f282d82e4ee4aff40d14aaecb4e' -> (Import Result ID: '13ec7642858a6ab0b0cafd2e45054a21') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63b44961002f0966262e324e0be14355 DependenciesID=3c4dcf70eda9420f31c4d4d20fceb217 StaticDependenciesID=3f9d9dfcff6c7a0ae8aa9284294d6ae3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.2562665Z
+  Time since last request: 0.0009103 seconds.
+  importAddress: GUID: e74c64ba31baa464f9c439d8e65e427a - Path: Assets/Art/Textures/Arena/ArchDetails01_AO.png - Importer: PreviewImporter
+Importing 'GUID: e74c64ba31baa464f9c439d8e65e427a - Path: Assets/Art/Textures/Arena/ArchDetails01_AO.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e74c64ba31baa464f9c439d8e65e427a' -> (Import Result ID: '8d7b4fd7c6f0f04e66db5dc9d35abe4d') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=74b970647ebd9b2d6fbc34a7db841268 DependenciesID=e2bcbdbf89453a70b4f16388b99f3e4d StaticDependenciesID=ae4e03d47b9a6e24051c120e68766dae 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.287987Z
+  Time since last request: 0.0007702 seconds.
+  importAddress: GUID: 4857a94524db94ce48499f093fcf650a - Path: Assets/Art/Textures/Arena/BrickWall02_BaseMap.jpg - Importer: PreviewImporter
+Importing 'GUID: 4857a94524db94ce48499f093fcf650a - Path: Assets/Art/Textures/Arena/BrickWall02_BaseMap.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4857a94524db94ce48499f093fcf650a' -> (Import Result ID: 'd09c4cbaa949e9b63efc5bc3b9c2d0d1') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1195b51c34246708b7e643f5b6ae6623 DependenciesID=b0fb0f66f24fc65536c18bd95aaa94be StaticDependenciesID=ea8186f553e7976688ade9ce7a59942e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.3201758Z
+  Time since last request: 0.0022131 seconds.
+  importAddress: GUID: 3f584a86dd9bd4d5aabe620e6a0df4c8 - Path: Assets/Art/Textures/Arena/ArchDetails03_Normal.png - Importer: PreviewImporter
+Importing 'GUID: 3f584a86dd9bd4d5aabe620e6a0df4c8 - Path: Assets/Art/Textures/Arena/ArchDetails03_Normal.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3f584a86dd9bd4d5aabe620e6a0df4c8' -> (Import Result ID: 'e3f7796f5ca7ee6b4134c08b9c1c2df5') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=99f57b09fe29414804cee3b296badaba DependenciesID=2263f3f129db6f5b397f75309454bd03 StaticDependenciesID=efd2d2e37870843631886ca6c357aa89 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.3606731Z
+  Time since last request: 0.0000313 seconds.
+  importAddress: GUID: 5873d0c960b024909ac4d33de3d7d2f1 - Path: Assets/Art/Characters/Legionario/Textures/Body_MS.png - Importer: PreviewImporter
+Importing 'GUID: 5873d0c960b024909ac4d33de3d7d2f1 - Path: Assets/Art/Characters/Legionario/Textures/Body_MS.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5873d0c960b024909ac4d33de3d7d2f1' -> (Import Result ID: 'ced71ecb4163f0ee72e67fde02a13caa') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e634e6dec2dd757a3b9f17197477e88 DependenciesID=9f1d9f88e276d063cd70f5b76527f091 StaticDependenciesID=eba9c31599f682abb42085d7856db5f2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.3831643Z
+  Time since last request: 0.0063965 seconds.
+  importAddress: GUID: 79d9431eca60242188019f05727ac1d7 - Path: Assets/Art/Textures/Arena/Concrete02_BaseMap.jpg - Importer: PreviewImporter
+Importing 'GUID: 79d9431eca60242188019f05727ac1d7 - Path: Assets/Art/Textures/Arena/Concrete02_BaseMap.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 79d9431eca60242188019f05727ac1d7' -> (Import Result ID: '40f146bda157cd040bd8542f4c8b2ac9') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d519b3442b6b419b87feab4422596651 DependenciesID=d019997bbafbf1ecd81d4c5edfb491c6 StaticDependenciesID=11ed51a901b99cd1306858bdb9439234 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.404799Z
+  Time since last request: 0.0012345 seconds.
+  importAddress: GUID: f3d96e7bce5fa4f2596614e859ee6add - Path: Assets/Audio/SFX/sfx_stinger_discovery.wav - Importer: PreviewImporter
+Importing 'GUID: f3d96e7bce5fa4f2596614e859ee6add - Path: Assets/Audio/SFX/sfx_stinger_discovery.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f3d96e7bce5fa4f2596614e859ee6add' -> (Import Result ID: '41e4d8c020ae598d842ee21561b889a4') in 0.082 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=353947dc07d155f5fde5a3ef5de8fa63 DependenciesID=f9d4ddcbcffa8cf8f73e3db2ebeb55b4 StaticDependenciesID=f56b6b58fe5dc25c862158e3758f7b69 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.4972186Z
+  Time since last request: 0.0000413 seconds.
+  importAddress: GUID: cd7ed45ffe1c04c1382212123a060965 - Path: Assets/Art/Characters/Legionario/Textures/Body_BaseMap.jpg - Importer: PreviewImporter
+Importing 'GUID: cd7ed45ffe1c04c1382212123a060965 - Path: Assets/Art/Characters/Legionario/Textures/Body_BaseMap.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cd7ed45ffe1c04c1382212123a060965' -> (Import Result ID: '0203ac559972c3a35706eebf186c30ff') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=545a94ceb04a469eaab3ee2d31d49386 DependenciesID=f897b50402235092b941825c6ca205a3 StaticDependenciesID=8a957d2abf56e98e039b60d54c80ba32 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.5220654Z
+  Time since last request: 0.0008797 seconds.
+  importAddress: GUID: 8c16d1256ec364a66adf10290426024b - Path: Assets/Audio/SFX/sfx_step_stone_02.wav - Importer: PreviewImporter
+Importing 'GUID: 8c16d1256ec364a66adf10290426024b - Path: Assets/Audio/SFX/sfx_step_stone_02.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c16d1256ec364a66adf10290426024b' -> (Import Result ID: '766a8c87f5f211195a93fce51fd812e4') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e8494832203297825882a89abacc15a DependenciesID=d53b7b339fd46007540af6047b30f8a3 StaticDependenciesID=495d6f70d60804153926e8e2f354e927 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.5433592Z
+  Time since last request: 0.0009028 seconds.
+  importAddress: GUID: 1dcf1379a56a84c52acccd6d7aafe825 - Path: Assets/Art/Skybox/bloem_field_sunrise_2k.hdr - Importer: PreviewImporter
+Importing 'GUID: 1dcf1379a56a84c52acccd6d7aafe825 - Path: Assets/Art/Skybox/bloem_field_sunrise_2k.hdr - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1dcf1379a56a84c52acccd6d7aafe825' -> (Import Result ID: '7b213c01acd52e58c753ea9587fe16ea') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3efd3555ad95356b65df27a3a81028f3 DependenciesID=137a2160fc4b51e361bdddb6de5166d2 StaticDependenciesID=bc223517eb901051890b33ee4566724c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.5699405Z
+  Time since last request: 0.0020076 seconds.
+  importAddress: GUID: 81583687bfeb64121b5a454c91bb6d84 - Path: Assets/Art/Textures/Arena/column_BaseMap.jpg - Importer: PreviewImporter
+Importing 'GUID: 81583687bfeb64121b5a454c91bb6d84 - Path: Assets/Art/Textures/Arena/column_BaseMap.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 81583687bfeb64121b5a454c91bb6d84' -> (Import Result ID: '71a12b09cbe38fd39c6f862a6ccf5af5') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=276966d44d2ca6eeffa1011741474ac8 DependenciesID=ead6763defaf655db20935e45f976c5e StaticDependenciesID=ddda8452b9343ef4c2ecb5230e6f85c5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.5985796Z
+  Time since last request: 0.0005529 seconds.
+  importAddress: GUID: 3233e1dc319541c9bf92d6d982cca1dd - Path: Assets/Art/Characters/Legionario_DaCorreggere/Textures/Armor_BaseMap.jpg - Importer: PreviewImporter
+Importing 'GUID: 3233e1dc319541c9bf92d6d982cca1dd - Path: Assets/Art/Characters/Legionario_DaCorreggere/Textures/Armor_BaseMap.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3233e1dc319541c9bf92d6d982cca1dd' -> (Import Result ID: '469023a70f6b1b9e1cda534053c65616') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2d672962a8b4c1bcd84248355bcef9f8 DependenciesID=f64f66af5a9365cf4891dba21aa37ed3 StaticDependenciesID=46fb9ca558bdbf7d3cb0d28ac12f9467 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.6292684Z
+  Time since last request: 0.0008781 seconds.
+  importAddress: GUID: 17d16b1f6ec8d4e54be1409dd2d92884 - Path: Assets/Art/Textures/Arena/Concrete02_MS.png - Importer: PreviewImporter
+Importing 'GUID: 17d16b1f6ec8d4e54be1409dd2d92884 - Path: Assets/Art/Textures/Arena/Concrete02_MS.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 17d16b1f6ec8d4e54be1409dd2d92884' -> (Import Result ID: 'a063a314a23d12e8a05b04e19208fde4') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=428af18f41126f629125542a91c7da5b DependenciesID=a2975f0c8f3b20a021b05bffb687ccdf StaticDependenciesID=49538ce7d0ed68a0d817b8e23fc726c1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.6583079Z
+  Time since last request: 0.0008179 seconds.
+  importAddress: GUID: 547f25252160c4fa6b1545699c668ccd - Path: Assets/UI/Sprites/icon_star.png - Importer: PreviewImporter
+Importing 'GUID: 547f25252160c4fa6b1545699c668ccd - Path: Assets/UI/Sprites/icon_star.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 547f25252160c4fa6b1545699c668ccd' -> (Import Result ID: 'c9aa87887b21b00a17a4fe7538a892e8') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7465c33696e9e510f88cf51917ed5f61 DependenciesID=9842413b8294c6ebb61c7d901481c8cb StaticDependenciesID=cfd168c9e82837621875519e5240ff53 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.7054507Z
+  Time since last request: 0.0007956 seconds.
+  importAddress: GUID: 2180f0d43cbde4df49e7f7620ac68bf9 - Path: Assets/Audio/SFX/sfx_step_stone_03.wav - Importer: PreviewImporter
+Importing 'GUID: 2180f0d43cbde4df49e7f7620ac68bf9 - Path: Assets/Audio/SFX/sfx_step_stone_03.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2180f0d43cbde4df49e7f7620ac68bf9' -> (Import Result ID: '8867fc2387ae8618c1a437140d019a5a') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b29de52048a3c20c69d744088d143bc7 DependenciesID=b566144b63deaeac4b31a15ae2d6ae41 StaticDependenciesID=1339696ec35fc799be006b4cce774ff2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.7381615Z
+  Time since last request: 0.0021245 seconds.
+  importAddress: GUID: ac3838a5b6f65436492b76fa1a297176 - Path: Assets/Art/Textures/Arena/ArchDetails01_Normal.png - Importer: PreviewImporter
+Importing 'GUID: ac3838a5b6f65436492b76fa1a297176 - Path: Assets/Art/Textures/Arena/ArchDetails01_Normal.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ac3838a5b6f65436492b76fa1a297176' -> (Import Result ID: 'd8471341744b7b0b0f7b81d423d406bc') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6d2d4984520e2ae0b57a838d34a49ff DependenciesID=146b91666f1dd07885bf0fe09f10c341 StaticDependenciesID=c4c00beb31f782f16cde009548ab961b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.765857Z
+  Time since last request: 0.0008201 seconds.
+  importAddress: GUID: 2bdc6e63b904a4c95b56aa5822254098 - Path: Assets/Art/Characters/Legionario/Textures/Armor_MS.png - Importer: PreviewImporter
+Importing 'GUID: 2bdc6e63b904a4c95b56aa5822254098 - Path: Assets/Art/Characters/Legionario/Textures/Armor_MS.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2bdc6e63b904a4c95b56aa5822254098' -> (Import Result ID: '4d14732fcc2f2c2c208dcf98708a9082') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f66f260b635527e39a52ebbe10966c1 DependenciesID=d027c435c32029f0fe09323b6e38138b StaticDependenciesID=5e4d98f5d1c4acb12e44b686d00291b5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.7931184Z
+  Time since last request: 0.0012271 seconds.
+  importAddress: GUID: ab5f660a5b0c042a188b6456038c5463 - Path: Assets/Art/Textures/Arena/ArchDetails03_BaseMap.jpg - Importer: PreviewImporter
+Importing 'GUID: ab5f660a5b0c042a188b6456038c5463 - Path: Assets/Art/Textures/Arena/ArchDetails03_BaseMap.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ab5f660a5b0c042a188b6456038c5463' -> (Import Result ID: '8f6dcae6e38c3350d17fb067a1717f30') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ad0671444997d60577b1810fa6733a0 DependenciesID=524afa8ca6e0bc910338d91abecc28f7 StaticDependenciesID=4b55f7f6f4985229fe46350f31498b8f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-26T14:10:01.8406251Z
+  Time since last request: 0.0015649 seconds.
+  importAddress: GUID: fa06f70c745c4dc78546442a6f10cc49 - Path: Assets/Art/Characters/Legionario_DaCorreggere/Legionario.fbx - Importer: PreviewImporter
+Importing 'GUID: fa06f70c745c4dc78546442a6f10cc49 - Path: Assets/Art/Characters/Legionario_DaCorreggere/Legionario.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fa06f70c745c4dc78546442a6f10cc49' -> (Import Result ID: '90da4a0bfa1882c3fa4c8c76231c29c7') in 0.829 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5744e8ead92cecccf0ff6fd01033c31a DependenciesID=20ee17ce52c971b8dbda02a8f9d986e1 StaticDependenciesID=409945814ccf7cbc9abcfa0f107305d7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 186
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
