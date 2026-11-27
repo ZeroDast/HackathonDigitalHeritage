@@ -1,17 +1,25 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
-/// <summary>Raccoglie un oggetto inquadrato e lo tiene davanti alla camera in prima persona.</summary>
+/// <summary>Usa gli oggetti inquadrati e trasporta i raccoglibili davanti alla camera in prima persona.</summary>
 [DisallowMultipleComponent]
 [DefaultExecutionOrder(PlayerCarry.AfterCameraRotation)]
 public sealed class PlayerCarry : MonoBehaviour
 {
     // Il controller in prima persona aggiorna la rotazione della camera in LateUpdate.
     const int AfterCameraRotation = 100;
+    const int InteractionBufferCapacity = 16;
+    const string InteractionKeyPrompt = "Premi E";
 
     [SerializeField] Transform holdPoint;
-    [SerializeField, Min(0f), Tooltip("Distanza massima per raccogliere o consegnare un oggetto.")] float pickupDistance = 2.2f;
+    [SerializeField, Min(0f), Tooltip("Distanza massima per interagire, raccogliere o consegnare un oggetto.")] float pickupDistance = 2.2f;
+    [SerializeField] GameObject actionPromptRoot;
+    [SerializeField] Text actionPromptText;
 
+    readonly RaycastHit[] rayHits = new RaycastHit[InteractionBufferCapacity];
+    Collider[] nearbyColliders = new Collider[InteractionBufferCapacity];
     Camera viewCamera;
 
     void Awake()
@@ -21,19 +29,74 @@ public sealed class PlayerCarry : MonoBehaviour
 
     void LateUpdate()
     {
-        if (!holdPoint || !viewCamera || !viewCamera.isActiveAndEnabled || Time.timeScale == 0f) return;
-        if (Keyboard.current?.eKey.wasPressedThisFrame != true) return;
-
-        if (holdPoint.childCount != 0)
+        if (!holdPoint || !viewCamera || !viewCamera.isActiveAndEnabled)
         {
-            TryDeliver(holdPoint.GetChild(0).GetComponent<Carryable>());
+            SetActionPrompt(null);
             return;
         }
 
-        Ray ray = viewCamera.ScreenPointToRay(viewCamera.pixelRect.center);
-        Transform item = FindTarget(ray);
-        if (!item) return;
+        bool pressed = Keyboard.current?.eKey.wasPressedThisFrame == true;
+        if (!pressed && !actionPromptText) return;
 
+        if (InfoPoint.Current)
+        {
+            if (pressed) InfoPoint.Current.Close();
+            SetActionPrompt(pressed ? null : "Premi E per chiudere");
+            return;
+        }
+        if (Time.timeScale == 0f)
+        {
+            SetActionPrompt(null);
+            return;
+        }
+
+        bool holdingItem = holdPoint.childCount != 0;
+        Carryable heldItem = holdingItem ? holdPoint.GetChild(0).GetComponent<Carryable>() : null;
+        Component target = FindNearbyTarget(heldItem);
+        if (!target)
+        {
+            Ray ray = viewCamera.ScreenPointToRay(viewCamera.pixelRect.center);
+            target = FindTarget(ray);
+            if (holdingItem && !(target is Interactable)) target = null;
+        }
+
+        if (!pressed)
+        {
+            SetActionPrompt(PromptFor(target));
+            return;
+        }
+
+        if (target is ItemSocket socket) socket.TryPlaceHeld(heldItem);
+        else if (target is Interactable interactable) interactable.Use();
+        else if (target) PickUp(target.transform);
+
+        SetActionPrompt(null);
+    }
+
+    void OnDisable() => SetActionPrompt(null);
+
+    void SetActionPrompt(string message)
+    {
+        string text = message ?? string.Empty;
+        if (actionPromptText && actionPromptText.text != text) actionPromptText.text = text;
+
+        bool visible = actionPromptText && text.Length != 0;
+        if (actionPromptRoot && actionPromptRoot.activeSelf != visible) actionPromptRoot.SetActive(visible);
+    }
+
+    static string PromptFor(Component target)
+    {
+        if (!target) return null;
+        if (target is ItemSocket socket) return socket.PlacementPrompt;
+        if (!(target is Interactable interactable)) return "Premi E per raccogliere";
+
+        string prompt = interactable.prompt;
+        if (string.IsNullOrWhiteSpace(prompt)) return "Premi E per interagire";
+        return prompt.StartsWith(InteractionKeyPrompt, StringComparison.OrdinalIgnoreCase) ? prompt : $"{InteractionKeyPrompt} · {prompt}";
+    }
+
+    void PickUp(Transform item)
+    {
         foreach (var collectible in item.GetComponentsInChildren<Collectible>())
             collectible.enabled = false;
 
@@ -50,44 +113,75 @@ public sealed class PlayerCarry : MonoBehaviour
         item.SetLocalPositionAndRotation(Vector3.zero, Quaternion.identity);
     }
 
-    void TryDeliver(Carryable item)
+    Component FindNearbyTarget(Carryable item)
     {
-        if (!item) return;
-
         Vector3 origin = viewCamera.transform.position;
         ItemSocket nearestSocket = null;
-        float nearestDistance = float.PositiveInfinity;
-        foreach (var collider in Physics.OverlapSphere(origin, pickupDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide))
+        Interactable nearestFollowUp = null;
+        float nearestPlacementDistance = float.PositiveInfinity;
+        float nearestFollowUpDistance = float.PositiveInfinity;
+        int count = Physics.OverlapSphereNonAlloc(origin, pickupDistance, nearbyColliders, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide);
+        var candidates = nearbyColliders;
+        if (count == candidates.Length)
         {
-            var socket = collider.GetComponentInParent<ItemSocket>();
-            if (!socket || !socket.CanPlaceHeld(item)) continue;
-
-            float distance = (collider.ClosestPoint(origin) - origin).sqrMagnitude;
-            if (distance >= nearestDistance) continue;
-
-            nearestSocket = socket;
-            nearestDistance = distance;
+            candidates = Physics.OverlapSphere(origin, pickupDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide);
+            count = candidates.Length;
+            nearbyColliders = new Collider[count + InteractionBufferCapacity];
         }
 
-        if (nearestSocket) nearestSocket.TryPlaceHeld(item);
+        for (int index = 0; index < count; index++)
+        {
+            Collider collider = candidates[index];
+            var socket = collider.GetComponentInParent<ItemSocket>();
+            if (!socket) continue;
+
+            var followUp = socket.FollowUpInteraction;
+            bool canPlace = socket.CanPlaceHeld(item);
+            if (!canPlace && !followUp) continue;
+
+            float distance = (collider.ClosestPoint(origin) - origin).sqrMagnitude;
+            if (canPlace && distance < nearestPlacementDistance)
+            {
+                nearestSocket = socket;
+                nearestPlacementDistance = distance;
+            }
+            if (followUp && distance < nearestFollowUpDistance)
+            {
+                nearestFollowUp = followUp;
+                nearestFollowUpDistance = distance;
+            }
+        }
+
+        return nearestSocket ? nearestSocket : (Component)nearestFollowUp;
     }
 
-    Transform FindTarget(Ray ray)
+    Component FindTarget(Ray ray)
     {
-        Transform target = null;
+        Component target = null;
         float nearestDistance = pickupDistance;
-
-        foreach (var hit in Physics.RaycastAll(ray, pickupDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide))
+        int count = Physics.RaycastNonAlloc(ray, rayHits, pickupDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide);
+        var hits = rayHits;
+        if (count == hits.Length)
         {
+            hits = Physics.RaycastAll(ray, pickupDistance, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Collide);
+            count = hits.Length;
+        }
+
+        for (int index = 0; index < count; index++)
+        {
+            RaycastHit hit = hits[index];
             Collider collider = hit.collider;
             if (hit.distance > nearestDistance || collider.transform.IsChildOf(transform)) continue;
 
             var carryable = collider.GetComponentInParent<Carryable>();
             var collectible = collider.GetComponentInParent<Collectible>();
+            var interactable = collider.GetComponentInParent<Interactable>();
             if (carryable && carryable.isActiveAndEnabled)
-                target = carryable.transform;
+                target = carryable;
             else if (collectible && collectible.isActiveAndEnabled)
-                target = collectible.transform;
+                target = collectible;
+            else if (interactable && interactable.CanUse)
+                target = interactable;
             else if (collider.isTrigger)
                 continue;
             else

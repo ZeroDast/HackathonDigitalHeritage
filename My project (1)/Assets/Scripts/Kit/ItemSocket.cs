@@ -24,8 +24,13 @@ using UnityEngine.Events;
 /// <summary>Punto dove posare un oggetto (es. l'altare per l'offerta). Collega Interactable.onInteract -> ItemSocket.TryPlace.</summary>
 public class ItemSocket : MonoBehaviour
 {
+    const string DefaultPlacementPrompt = "Premi E per posizionare";
+
     [Tooltip("Nome dell'oggetto che va posato qui (lo stesso scritto sul Collectible, es. Lucerna)")] public string requiredItemName;
     [SerializeField, Tooltip("Oggetto trasportabile da consegnare direttamente dalla mano.")] Carryable requiredCarriedItem;
+    [SerializeField, Tooltip("Scritta visualizzata quando si può posare l'oggetto in mano.")] string placementPrompt = DefaultPlacementPrompt;
+    [SerializeField, Tooltip("Punto in cui viene posato l'oggetto che il giocatore ha in mano.")] Transform placementPoint;
+    [SerializeField, Tooltip("Interazione disponibile vicino a questo punto dopo aver posato l'oggetto.")] Interactable followUpInteraction;
     [Tooltip("Se attivo, l'oggetto esce dall'inventario quando viene posato")] public bool consumeItem = true;
     [Tooltip("Oggetto che compare quando l'offerta e' posata (es. la lucerna sull'altare)")] public GameObject placedVisual;
     [Tooltip("Obiettivo da far avanzare quando l'oggetto e' posato (facoltativo)")] public Objective objective;
@@ -35,8 +40,14 @@ public class ItemSocket : MonoBehaviour
 
     bool placed;
     public bool IsPlaced => placed;
+    public string PlacementPrompt => string.IsNullOrWhiteSpace(placementPrompt) ? DefaultPlacementPrompt : placementPrompt;
+    public Interactable FollowUpInteraction => placed && followUpInteraction && followUpInteraction.CanUse ? followUpInteraction : null;
 
-    void Awake() { if (placedVisual) placedVisual.SetActive(false); }
+    void Awake()
+    {
+        if (placedVisual) placedVisual.SetActive(false);
+        if (followUpInteraction) followUpInteraction.enabled = false;
+    }
 
     /// <summary>Prova a posare l'oggetto richiesto. Collegalo a Interactable.onInteract.</summary>
     public void TryPlace()
@@ -52,7 +63,7 @@ public class ItemSocket : MonoBehaviour
 
     public bool CanPlaceHeld(Carryable item)
     {
-        return isActiveAndEnabled && !placed && placedVisual && item && item == requiredCarriedItem;
+        return isActiveAndEnabled && !placed && (placedVisual || placementPoint) && item && item == requiredCarriedItem;
     }
 
     public void TryPlaceHeld(Carryable item)
@@ -63,15 +74,24 @@ public class ItemSocket : MonoBehaviour
     void CompletePlacement(GameObject heldItem = null)
     {
         placed = true;
-        if (heldItem)
+        if (heldItem && placementPoint)
         {
-            heldItem.SetActive(false);
-            heldItem.transform.SetParent(null, true);
-            Destroy(heldItem);
+            heldItem.transform.SetParent(placementPoint, true);
+            heldItem.transform.SetLocalPositionAndRotation(Vector3.zero, Quaternion.identity);
         }
+        else
+        {
+            if (heldItem)
+            {
+                heldItem.SetActive(false);
+                heldItem.transform.SetParent(null, true);
+                Destroy(heldItem);
+            }
 
-        if (placedVisual) placedVisual.SetActive(true);
+            if (placedVisual) placedVisual.SetActive(true);
+        }
         var interactable = GetComponent<Interactable>(); if (interactable) interactable.enabled = false; // niente piu' prompt
+        if (followUpInteraction) followUpInteraction.enabled = true;
         KitAudio.Play(placeSound, transform.position);
         if (objective) objective.AddProgress();
         onPlaced.Invoke();
