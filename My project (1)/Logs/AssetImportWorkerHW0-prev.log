@@ -1,21 +1,21 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.6/staging' branch; Version is '6000.6.3f1 (45d8eee7de74) revision 4577518'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente" at "2026-11-27T09:55:03.5744763Z"
 OS: 'Windows 11  (10.0.26200) Professional' Language: 'it' Physical Memory: 16021 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-11-27T09:55:03Z
+Date: 2026-11-27T10:00:09Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente" at "2026-11-27T10:00:09.2089435Z"
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 13128, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              2f748984f2ba484f8d58be53503e9d92
+  Session Id:              3e865900578d41acb54f226f0ff3a7d0
   Correlation Id:          bd8b41ee4f4f5a5a58408d99d19cff9c
-  External correlation Id: 1551533623895377768
+  External correlation Id: 7185983988488492980
   Machine Id:              RPWx0NtOmrDULNYiTG7/w8BRvQI=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Studente" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente-notifications" at "2026-11-27T09:55:03.6133529Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente-notifications" at "2026-11-27T10:00:09.2490073Z"
 [Licensing::Module] Licensing Background thread has ended after 0.04s
 
 COMMAND LINE ARGUMENTS:
@@ -30,9 +30,9 @@ C:/Users/Studente/Documents/GitHub/HackathonDigitalHeritage/My project (1)
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-49669
+63919
 -parentPid
-15156
+16064
 -analyticsCloudUserId
 anonymous
 -analyticsLocalProjectId
@@ -94,12 +94,12 @@ C:/Users/Studente/Documents/GitHub/HackathonDigitalHeritage/My project (1)
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [30128]  Target information:
+Player connection [26596]  Target information:
 
-Player connection [30128]  * "[IP] 192.168.3.234 [Port] 0 [Flags] 2 [Guid] 4100849490 [EditorId] 4100849490 [Version] 1048832 [Id] WindowsEditor(7,Len-0023) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [26596]  * "[IP] 192.168.3.234 [Port] 0 [Flags] 2 [Guid] 2227627159 [EditorId] 2227627159 [Version] 1048832 [Id] WindowsEditor(7,Len-0023) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [30128] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [30128] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [26596] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [26596] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -114,7 +114,7 @@ Initialising UDS system complete:
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
-Refreshing native plugins compatible for Editor in 3.53 ms, found 4 plugins.
+Refreshing native plugins compatible for Editor in 3.72 ms, found 4 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -142,7 +142,7 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56228
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56220
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
@@ -157,23 +157,22 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.590 seconds
-Domain Reload Profiling: 1203ms
-	BeginReloadAssembly (135ms)
-	RebuildCommonClasses (5ms)
+- Finished resetting the current domain, in  0.500 seconds
+Domain Reload Profiling: 1043ms
+	BeginReloadAssembly (139ms)
+	RebuildCommonClasses (4ms)
 	RebuildNativeTypeToScriptingClass (15ms)
-	initialDomainReloadingComplete (71ms)
-	LoadAllAssembliesAndSetupDomain (385ms)
-		LoadAssemblies (133ms)
-		TypeCache.Refresh (275ms)
-			TypeCache.ScanAssembly (260ms)
+	initialDomainReloadingComplete (66ms)
+	LoadAllAssembliesAndSetupDomain (317ms)
+		LoadAssemblies (135ms)
+		TypeCache.Refresh (225ms)
+			TypeCache.ScanAssembly (208ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (591ms)
+	FinalizeReload (501ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (144ms)
-			ProcessInitializeOnLoadAttributes (102ms)
-			ProcessInitializeOnLoadMethodAttributes (250ms)
+			BeforeProcessingInitializeOnLoad (102ms)
+			ProcessInitializeOnLoadAttributes (89ms)
+			ProcessInitializeOnLoadMethodAttributes (209ms)
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
@@ -207,46 +206,271 @@ Native extension for WebGL target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.753 seconds
-Domain Reload Profiling: 1678ms
-	BeginReloadAssembly (226ms)
+- Finished resetting the current domain, in  0.717 seconds
+Domain Reload Profiling: 1649ms
+	BeginReloadAssembly (191ms)
 		DisableScriptedObjects (8ms)
-		CreateAndSetChildDomain (40ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (54ms)
-	LoadAllAssembliesAndSetupDomain (623ms)
-		LoadAssemblies (334ms)
-		TypeCache.Refresh (170ms)
-			TypeCache.ScanAssembly (152ms)
-		AnalyzeDomain (82ms)
-			BuildScriptInfoCaches (72ms)
-			ResolveRequiredComponents (8ms)
-	FinalizeReload (754ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (49ms)
+	LoadAllAssembliesAndSetupDomain (668ms)
+		LoadAssemblies (358ms)
+		TypeCache.Refresh (178ms)
+			TypeCache.ScanAssembly (163ms)
+		AnalyzeDomain (81ms)
+			BuildScriptInfoCaches (76ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (718ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (100ms)
-			ProcessInitializeOnLoadAttributes (263ms)
-			ProcessInitializeOnLoadMethodAttributes (95ms)
-			AfterProcessingInitializeOnLoad (7ms)
-		AwakeInstancesAfterBackupRestoration (7ms)
+			BeforeProcessingInitializeOnLoad (94ms)
+			ProcessInitializeOnLoadAttributes (283ms)
+			ProcessInitializeOnLoadMethodAttributes (89ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
 Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7038 unused Assets / (12.0 MB). Loaded Objects now: 7882.
-Memory consumption went from 347.2 MB to 335.2 MB.
-Total: 12.725200 ms (FindLiveObjects: 1.282200 ms CreateObjectMapping: 0.968800 ms MarkObjects: 6.214800 ms  DeleteObjects: 3.873100 ms)
+Unloading 7038 unused Assets / (10.2 MB). Loaded Objects now: 7882.
+Memory consumption went from 345.0 MB to 334.8 MB.
+Total: 8.504400 ms (FindLiveObjects: 0.915000 ms CreateObjectMapping: 0.499900 ms MarkObjects: 4.344100 ms  DeleteObjects: 2.468800 ms)
 
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 61 unused Assets / (5.5 MB). Loaded Objects now: 7882.
-Memory consumption went from 339.3 MB to 333.8 MB.
-Total: 6.395400 ms (FindLiveObjects: 0.489600 ms CreateObjectMapping: 0.188600 ms MarkObjects: 4.237700 ms  DeleteObjects: 1.209400 ms)
+Memory consumption went from 337.0 MB to 331.5 MB.
+Total: 7.861100 ms (FindLiveObjects: 0.907600 ms CreateObjectMapping: 0.179200 ms MarkObjects: 4.879400 ms  DeleteObjects: 1.616200 ms)
 
 Prepare: number of updated asset objects reloaded= 0
-Editor requested this worker to shutdown with reason: Editor is closing down
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:00:14.0995275Z
+  Time since last request: 3117076.68287929985672 seconds.
+  importAddress: GUID: 7436b2aad1c1c4345b866a2cf48e5ea4 - Path: Assets/Prefabs/nuovi - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7436b2aad1c1c4345b866a2cf48e5ea4 - Path: Assets/Prefabs/nuovi - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7436b2aad1c1c4345b866a2cf48e5ea4' -> (Import Result ID: 'ea408950308e51eb06a900e0ca53ad5b') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e62752a0b31a3a172a8399c3f59f165 DependenciesID=dd7ba21afd4aefdcc5d793a52c332c58 StaticDependenciesID=6db38353b19a0d92f6ce97695fdc4cd8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 61 unused Assets / (5.4 MB). Loaded Objects now: 7884.
+Memory consumption went from 340.3 MB to 334.9 MB.
+Total: 8.352000 ms (FindLiveObjects: 0.886600 ms CreateObjectMapping: 0.224700 ms MarkObjects: 5.546700 ms  DeleteObjects: 1.412200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:04:55.5889762Z
+  Time since last request: 281.40466550000002 seconds.
+  importAddress: GUID: 7436b2aad1c1c4345b866a2cf48e5ea4 - Path: Assets/Prefabs/nuovi - Importer: PreviewImporter
+Importing 'GUID: 7436b2aad1c1c4345b866a2cf48e5ea4 - Path: Assets/Prefabs/nuovi - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7436b2aad1c1c4345b866a2cf48e5ea4' -> (Import Result ID: '9800a184eb962a1313b08ec99f7b2e48') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6970a18db4409e63e907b6f86269e50a DependenciesID=665aac912e247deccf34599a2bf0a0e8 StaticDependenciesID=98c08e651585f46dfca1594c5be4f2f0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:04:59.6638105Z
+  Time since last request: 4.0579623 seconds.
+  importAddress: GUID: 424019eef6bc04146bd4ab89179a34a0 - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/Fountain 8 (fbx).FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 424019eef6bc04146bd4ab89179a34a0 - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/Fountain 8 (fbx).FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 424019eef6bc04146bd4ab89179a34a0' -> (Import Result ID: '6b4fba8d405d61c5249b7496957690ae') in 0.116 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f45a205e244d0ea5f5bdad6203a94d6e DependenciesID=6ce54f33881edaab43735ad8df9c13cc StaticDependenciesID=77d175aa2b2254db89b2cb5ed0280282 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 32
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:04:59.7930298Z
+  Time since last request: 0.0005014 seconds.
+  importAddress: GUID: 110c62ec477d22f488489d7ff2775a86 - Path: Assets/Prefabs/nuovi/Fountain_08_fbx - Importer: PreviewImporter
+Importing 'GUID: 110c62ec477d22f488489d7ff2775a86 - Path: Assets/Prefabs/nuovi/Fountain_08_fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 110c62ec477d22f488489d7ff2775a86' -> (Import Result ID: 'f355a182a7bf5a08935d07aa43dbb35d') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=661df62642b59e6ed8aad96d20b743cb DependenciesID=ef18a4dbef1f69759b7c813681d6ed5f StaticDependenciesID=f7506cf890afeb337598cde5b06b6d82 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:04:59.8071359Z
+  Time since last request: 0.0007494 seconds.
+  importAddress: GUID: 110c62ec477d22f488489d7ff2775a86 - Path: Assets/Prefabs/nuovi/Fountain_08_fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 110c62ec477d22f488489d7ff2775a86 - Path: Assets/Prefabs/nuovi/Fountain_08_fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 110c62ec477d22f488489d7ff2775a86' -> (Import Result ID: '62737087a81199c807c20143a93fc753') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8904018203e57da635fa6aea16076ce DependenciesID=5d9ff26e23d06c359b17253fe9cb3072 StaticDependenciesID=06f6cf3dc19787509f01dfe190974e1b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:04:59.8584711Z
+  Time since last request: 0.0304591 seconds.
+  importAddress: GUID: 424019eef6bc04146bd4ab89179a34a0 - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/Fountain 8 (fbx).FBX - Importer: PreviewImporter
+Importing 'GUID: 424019eef6bc04146bd4ab89179a34a0 - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/Fountain 8 (fbx).FBX - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 424019eef6bc04146bd4ab89179a34a0' -> (Import Result ID: 'ae541ee5aa42e153bef8b316335f6cd0') in 2.530 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a5a1ba0e669a1dfddc381aadb2abab8 DependenciesID=85ad62d2c7367c9095a2120113074dcd StaticDependenciesID=138a28554fa6758e10170a6a649d8614 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 34
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:05:25.8768406Z
+  Time since last request: 23.4726106 seconds.
+  importAddress: GUID: e0c68396df47d1d43bd8204cd0317423 - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/TEX - Importer: PreviewImporter
+Importing 'GUID: e0c68396df47d1d43bd8204cd0317423 - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/TEX - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e0c68396df47d1d43bd8204cd0317423' -> (Import Result ID: '443ec222b9f41f07087329867f5cbd98') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c70b9cb7adaea27d2824f70880d0f9e3 DependenciesID=8f99857db1c85850ce233d6778753dfc StaticDependenciesID=3c196476b42462815a6ac1f4d2f093d0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:05:25.95981Z
+  Time since last request: 0.0658246 seconds.
+  importAddress: GUID: c1edf86c9528c2642a0bbe37ee7cc44f - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/TEX/Granite.jpg - Importer: PreviewImporter
+Importing 'GUID: c1edf86c9528c2642a0bbe37ee7cc44f - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/TEX/Granite.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c1edf86c9528c2642a0bbe37ee7cc44f' -> (Import Result ID: '05aeca89526882ebe9bc18da6373e7eb') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5abe32cd401a8ad148fd0cdd809e3694 DependenciesID=56226505db171cb2e07be28bdec10eaf StaticDependenciesID=d6f8bce9b2c8ef14e39017abaee50d35 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.62 ms, found 4 plugins.
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 61 unused Assets / (5.6 MB). Loaded Objects now: 8044.
+Memory consumption went from 359.4 MB to 353.8 MB.
+Total: 14.761200 ms (FindLiveObjects: 0.865500 ms CreateObjectMapping: 1.036900 ms MarkObjects: 10.381700 ms  DeleteObjects: 1.975900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:05:40.0401222Z
+  Time since last request: 14.0413884 seconds.
+  importAddress: GUID: 79a99130d8f8f7849926cb763c443dba - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/TEX/Fountain.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 79a99130d8f8f7849926cb763c443dba - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/TEX/Fountain.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 79a99130d8f8f7849926cb763c443dba' -> (Import Result ID: 'ac64b42938b7a7ab7567a9a8a7b366e0') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a4e90c911540b2cd768fb377f856f5b0 DependenciesID=195f410fee8b04ee45ef723aa92d9e32 StaticDependenciesID=291aa116894042273d825386011d05db 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 61 unused Assets / (5.5 MB). Loaded Objects now: 8044.
+Memory consumption went from 361.0 MB to 355.6 MB.
+Total: 9.155700 ms (FindLiveObjects: 0.638200 ms CreateObjectMapping: 0.196100 ms MarkObjects: 6.432300 ms  DeleteObjects: 1.588300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:06:01.7843007Z
+  Time since last request: 21.7316098 seconds.
+  importAddress: GUID: 79a99130d8f8f7849926cb763c443dba - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/TEX/Fountain.mat - Importer: PreviewImporter
+Importing 'GUID: 79a99130d8f8f7849926cb763c443dba - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/TEX/Fountain.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 79a99130d8f8f7849926cb763c443dba' -> (Import Result ID: 'f6ca03a981a3b6726f16582cd9223aa0') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=185dee4b9196847104cfb9f0bf492e7c DependenciesID=9fed1bbf8f09dd445d3b615b91a88db8 StaticDependenciesID=52a733005da1df894b9f00fe3d897d5b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:06:02.6026596Z
+  Time since last request: 0.7949917 seconds.
+  importAddress: GUID: 79a99130d8f8f7849926cb763c443dba - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/TEX/Fountain.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 79a99130d8f8f7849926cb763c443dba - Path: Assets/Prefabs/nuovi/Fountain_08_fbx/TEX/Fountain.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 79a99130d8f8f7849926cb763c443dba' -> (Import Result ID: '824f96c8063e9a2ddd370e18876f0dc9') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec4136cce3361db494d6f5e745fdd9ee DependenciesID=33529521640b84f482a3dff1826e5195 StaticDependenciesID=9a601037aaf4ac23ccd43ddd20be16e0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 61 unused Assets / (5.4 MB). Loaded Objects now: 8044.
+Memory consumption went from 359.4 MB to 354.0 MB.
+Total: 14.097400 ms (FindLiveObjects: 0.741100 ms CreateObjectMapping: 0.243600 ms MarkObjects: 10.174500 ms  DeleteObjects: 2.474300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:36:37.3955532Z
+  Time since last request: 1834.77842390000001 seconds.
+  importAddress: GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'b8cebd5285899cae4bec41bc590401a7') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=017dceceff4691fd25a2a41fa40720f1 DependenciesID=53582cc9aecb51f90ac426d68b231965 StaticDependenciesID=249f93ccf1dd3a8b6641587f448481e2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 61 unused Assets / (5.5 MB). Loaded Objects now: 8044.
+Memory consumption went from 361.0 MB to 355.5 MB.
+Total: 9.015800 ms (FindLiveObjects: 0.560900 ms CreateObjectMapping: 0.186300 ms MarkObjects: 5.916800 ms  DeleteObjects: 2.017100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:37:48.4092336Z
+  Time since last request: 70.9817553 seconds.
+  importAddress: GUID: e5d35d2388bbf4df0ae41a1a8ee20a94 - Path: Assets/Prefabs/Personaggio/PF_Legionario.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e5d35d2388bbf4df0ae41a1a8ee20a94 - Path: Assets/Prefabs/Personaggio/PF_Legionario.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e5d35d2388bbf4df0ae41a1a8ee20a94' -> (Import Result ID: '43fed18f10d6401637e970d0d6f6062c') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=65fc3ba3d2e041560021425f95c63d9c DependenciesID=3b09c023c4add1834d3806ccd708f8f1 StaticDependenciesID=4a6fce691188b990d8bd77d1f2b6ab27 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 356
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 61 unused Assets / (5.4 MB). Loaded Objects now: 8044.
+Memory consumption went from 361.4 MB to 356.0 MB.
+Total: 8.916600 ms (FindLiveObjects: 0.511100 ms CreateObjectMapping: 0.160600 ms MarkObjects: 6.409600 ms  DeleteObjects: 1.550600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:39:38.8497497Z
+  Time since last request: 110.37653349999999 seconds.
+  importAddress: GUID: f5c6bb79cda9e4417bc4b06a28794c77 - Path: Assets/Art/Characters/Legionario/Textures/Armor_AO.png - Importer: PreviewImporter
+Importing 'GUID: f5c6bb79cda9e4417bc4b06a28794c77 - Path: Assets/Art/Characters/Legionario/Textures/Armor_AO.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f5c6bb79cda9e4417bc4b06a28794c77' -> (Import Result ID: 'de501a42ddeae7a05abe6812fac7742b') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cdf7e37b2e210d14927172ba24c47056 DependenciesID=6765fd58fe51179c46873ecad9e7ca88 StaticDependenciesID=37dd762a12e183a2e4fd68509c8064b7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:39:38.8842286Z
+  Time since last request: 0.0021493 seconds.
+  importAddress: GUID: a73da464766be4013b27b3c790ce9ab5 - Path: Assets/Art/Characters/Legionario/Textures/Sword_Normal.png - Importer: PreviewImporter
+Importing 'GUID: a73da464766be4013b27b3c790ce9ab5 - Path: Assets/Art/Characters/Legionario/Textures/Sword_Normal.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a73da464766be4013b27b3c790ce9ab5' -> (Import Result ID: 'efef9524a3dfade06647076ac0b47c44') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1fe94a6d2cc018ee08a7be88d1c8697 DependenciesID=9ead94ee9925f8a2afe059c40759bb7a StaticDependenciesID=303d471277fac3065ed11a40f4e771a5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:39:38.9410128Z
+  Time since last request: 0.0000278 seconds.
+  importAddress: GUID: 54a5b8fbffc5141d09b70489def26802 - Path: Assets/Art/Characters/Legionario/Textures/Shield_Normal.png - Importer: PreviewImporter
+Importing 'GUID: 54a5b8fbffc5141d09b70489def26802 - Path: Assets/Art/Characters/Legionario/Textures/Shield_Normal.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 54a5b8fbffc5141d09b70489def26802' -> (Import Result ID: 'f9eff20a68245285ec71ce8ee1914aa6') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3e6f0f4ec584db63c4a10135af5752a6 DependenciesID=4aa0e9267a6b3599012d679a2323908f StaticDependenciesID=b7879e2c182847bb3fb6b65cabbbb0c1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:39:38.9787825Z
+  Time since last request: 0.0012493 seconds.
+  importAddress: GUID: a2e298a6d6beb4a62a79c8504b8b6540 - Path: Assets/Art/Characters/Legionario/Textures/Body_AO.png - Importer: PreviewImporter
+Importing 'GUID: a2e298a6d6beb4a62a79c8504b8b6540 - Path: Assets/Art/Characters/Legionario/Textures/Body_AO.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a2e298a6d6beb4a62a79c8504b8b6540' -> (Import Result ID: '5c378ee00995d9b3522edc5b13f36b53') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90af3a5db8eca4426173c9e637488045 DependenciesID=bc67a4a86b6d55b06f8482824ae5b392 StaticDependenciesID=e0174b66b01dfc1d2b718b063bab441d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:39:39.006703Z
+  Time since last request: 0.0014076 seconds.
+  importAddress: GUID: c127548770a834214be27768f675e19a - Path: Assets/Art/Characters/Legionario/Textures/Shield_AO.png - Importer: PreviewImporter
+Importing 'GUID: c127548770a834214be27768f675e19a - Path: Assets/Art/Characters/Legionario/Textures/Shield_AO.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c127548770a834214be27768f675e19a' -> (Import Result ID: '1fc77809189ed94532fe48830fc057c6') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e04a8dac426d2b283c73d59b846d3df2 DependenciesID=55e5df7606992c4b6a99598f1cf15895 StaticDependenciesID=22cd22e331b9885a930859f9d4ba3c1d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T10:39:39.0377337Z
+  Time since last request: 0.0012841 seconds.
+  importAddress: GUID: dce060613dc7b451fb549fc2b11e32d2 - Path: Assets/Art/Characters/Legionario/Textures/Sword_AO.png - Importer: PreviewImporter
+Importing 'GUID: dce060613dc7b451fb549fc2b11e32d2 - Path: Assets/Art/Characters/Legionario/Textures/Sword_AO.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: dce060613dc7b451fb549fc2b11e32d2' -> (Import Result ID: '7dad09c86012ff5ac62e76cdb666b6b2') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fab91e344b4ec27f96af5348b2997421 DependenciesID=e700b5ab00cb039719839473b6c4d40e StaticDependenciesID=1257a2e1bee5b355facc36b513d35f71 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server
 Process exiting
