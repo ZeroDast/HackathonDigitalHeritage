@@ -22952,6 +22952,83 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.6005867, y: 10.000006, z: 14.500004}
   m_Center: {x: 0.300295, y: -5.000002, z: 7.2499967}
+--- !u!1001 &2020547591
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.6718
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.6718
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.6718
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -9.31
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.448
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -18.85
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 920501ad5d64a6b42be53dc7e26cb236, type: 2}
+    - target: {fileID: 919132149155446097, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_Name
+      value: Walnut_tkwmbfiiw_Low
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 441ad8018db800f4a93281a6f5189e3d, type: 3}
 --- !u!1001 &2022538478
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26817,3 +26894,4 @@ SceneRoots:
   - {fileID: 500820652}
   - {fileID: 1421043548}
   - {fileID: 390774819}
+  - {fileID: 2020547591}
