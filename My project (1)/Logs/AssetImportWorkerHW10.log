@@ -1,0 +1,1061 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente" at "2026-11-27T15:31:39.2658192Z"
+Built from '6000.6/staging' branch; Version is '6000.6.3f1 (45d8eee7de74) revision 4577518'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'it' Physical Memory: 16021 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-27T15:31:39Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 13128, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              3e44a5e3b5e74052a1066bc71cda1113
+  Correlation Id:          bd8b41ee4f4f5a5a58408d99d19cff9c
+  External correlation Id: 9121176045179164782
+  Machine Id:              RPWx0NtOmrDULNYiTG7/w8BRvQI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Studente" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente-notifications" at "2026-11-27T15:31:39.3317265Z"
+[Licensing::Module] Licensing Background thread has ended after 0.07s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW10
+-projectPath
+C:/Users/Studente/Documents/GitHub/HackathonDigitalHeritage/My project (1)
+-logFile
+Logs/AssetImportWorkerHW10.log
+-srvPort
+63919
+-parentPid
+16064
+-analyticsCloudUserId
+6872903667934
+-analyticsLocalProjectId
+b1e0d3b65ee3f1940bc7acadede04672
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+bf9b2cdb11f148100be4c7f0f235a08a9cc73bd9
+-cbmMachineId
+RPWx0NtOmrDULNYiTG7/w8BRvQI=
+-licensingIpc
+LicenseClient-Studente
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Studente/Documents/GitHub/HackathonDigitalHeritage/My project (1)
+C:/Users/Studente/Documents/GitHub/HackathonDigitalHeritage/My project (1)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [38700]  Target information:
+
+Player connection [38700]  * "[IP] 192.168.3.234 [Port] 0 [Flags] 2 [Guid] 2887098795 [EditorId] 2887098795 [Version] 1048832 [Id] WindowsEditor(7,Len-0023) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [38700] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [38700] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: fc41b8f04284937147775e14ee823a43
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 2.84 ms, found 4 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Studente/Documents/GitHub/HackathonDigitalHeritage/My project (1)/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        Intel(R) UHD Graphics (ID=0xa7a8)
+    Vendor:          Intel
+    VRAM:            8010 MB
+    App VRAM Budget: 7354 MB
+    Driver:          32.0.101.7076
+    Unified Memory Architecture
+    Cache Coherent UMA
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56520
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006250 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.688 seconds
+Domain Reload Profiling: 1232ms
+	BeginReloadAssembly (108ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (62ms)
+	LoadAllAssembliesAndSetupDomain (355ms)
+		LoadAssemblies (106ms)
+		TypeCache.Refresh (271ms)
+			TypeCache.ScanAssembly (256ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (689ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (86ms)
+			ProcessInitializeOnLoadAttributes (88ms)
+			ProcessInitializeOnLoadMethodAttributes (435ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872903667934-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.675 seconds
+Domain Reload Profiling: 1670ms
+	BeginReloadAssembly (189ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (708ms)
+		LoadAssemblies (456ms)
+		TypeCache.Refresh (148ms)
+			TypeCache.ScanAssembly (134ms)
+		AnalyzeDomain (73ms)
+			BuildScriptInfoCaches (67ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (675ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (84ms)
+			ProcessInitializeOnLoadAttributes (239ms)
+			ProcessInitializeOnLoadMethodAttributes (74ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7040 unused Assets / (11.4 MB). Loaded Objects now: 7884.
+Memory consumption went from 344.1 MB to 332.8 MB.
+Total: 8.728000 ms (FindLiveObjects: 1.081400 ms CreateObjectMapping: 0.833500 ms MarkObjects: 4.232300 ms  DeleteObjects: 2.300400 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.794 seconds
+Domain Reload Profiling: 2015ms
+	BeginReloadAssembly (331ms)
+		DisableScriptedObjects (12ms)
+		CreateAndSetChildDomain (65ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (92ms)
+	LoadAllAssembliesAndSetupDomain (770ms)
+		LoadAssemblies (486ms)
+		TypeCache.Refresh (19ms)
+		AnalyzeDomain (229ms)
+			BuildScriptInfoCaches (221ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (795ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (101ms)
+			ProcessInitializeOnLoadAttributes (282ms)
+			ProcessInitializeOnLoadMethodAttributes (90ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (18ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (9.6 MB). Loaded Objects now: 7936.
+Memory consumption went from 352.1 MB to 342.6 MB.
+Total: 10.328100 ms (FindLiveObjects: 2.138300 ms CreateObjectMapping: 0.504600 ms MarkObjects: 4.761900 ms  DeleteObjects: 2.617600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.927 seconds
+Domain Reload Profiling: 2043ms
+	BeginReloadAssembly (273ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (59ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (84ms)
+	LoadAllAssembliesAndSetupDomain (728ms)
+		LoadAssemblies (450ms)
+		TypeCache.Refresh (16ms)
+		AnalyzeDomain (210ms)
+			BuildScriptInfoCaches (200ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (929ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (196ms)
+			ProcessInitializeOnLoadAttributes (343ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (8.6 MB). Loaded Objects now: 7939.
+Memory consumption went from 354.2 MB to 345.7 MB.
+Total: 13.005400 ms (FindLiveObjects: 1.556500 ms CreateObjectMapping: 0.475000 ms MarkObjects: 5.955100 ms  DeleteObjects: 4.682000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.660 seconds
+Domain Reload Profiling: 1600ms
+	BeginReloadAssembly (254ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (61ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (62ms)
+	LoadAllAssembliesAndSetupDomain (601ms)
+		LoadAssemblies (386ms)
+		TypeCache.Refresh (14ms)
+		AnalyzeDomain (176ms)
+			BuildScriptInfoCaches (170ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (661ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (96ms)
+			ProcessInitializeOnLoadAttributes (256ms)
+			ProcessInitializeOnLoadMethodAttributes (79ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7037 unused Assets / (8.8 MB). Loaded Objects now: 7941.
+Memory consumption went from 357.8 MB to 349.0 MB.
+Total: 8.267000 ms (FindLiveObjects: 0.931500 ms CreateObjectMapping: 0.407100 ms MarkObjects: 4.474800 ms  DeleteObjects: 2.170300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:40:34.9136155Z
+  Time since last request: 3137497.49696729984134 seconds.
+  importAddress: GUID: 73e2b474b84e03a4fbd062b3be38a149 - Path: Assets/Prefabs/nuovi/Librerie/LibreriaPiccola.prefab - Importer: PreviewImporter
+Importing 'GUID: 73e2b474b84e03a4fbd062b3be38a149 - Path: Assets/Prefabs/nuovi/Librerie/LibreriaPiccola.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 73e2b474b84e03a4fbd062b3be38a149' -> (Import Result ID: '3b460aba9e136357444af41608d12d57') in 3.517 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6957d3a9d8c24085f6d989284cc6d460 DependenciesID=df3df35033aaa303ac5f273ad382634c StaticDependenciesID=b7cbc59fbe7ac64142a0c97129366105 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 46
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.853 seconds
+Domain Reload Profiling: 1999ms
+	BeginReloadAssembly (320ms)
+		DisableScriptedObjects (25ms)
+		CreateAndSetChildDomain (82ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (83ms)
+	LoadAllAssembliesAndSetupDomain (713ms)
+		LoadAssemblies (445ms)
+		TypeCache.Refresh (16ms)
+		AnalyzeDomain (213ms)
+			BuildScriptInfoCaches (205ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (854ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (148ms)
+			ProcessInitializeOnLoadAttributes (302ms)
+			ProcessInitializeOnLoadMethodAttributes (111ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
+Refreshing native plugins compatible for Editor in 2.25 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (8.4 MB). Loaded Objects now: 7977.
+Memory consumption went from 367.2 MB to 358.8 MB.
+Total: 11.802200 ms (FindLiveObjects: 0.763900 ms CreateObjectMapping: 0.440200 ms MarkObjects: 6.224500 ms  DeleteObjects: 4.009700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.724 seconds
+Domain Reload Profiling: 1671ms
+	BeginReloadAssembly (250ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (52ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (603ms)
+		LoadAssemblies (358ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (183ms)
+			BuildScriptInfoCaches (176ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (724ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (97ms)
+			ProcessInitializeOnLoadAttributes (282ms)
+			ProcessInitializeOnLoadMethodAttributes (95ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Refreshing native plugins compatible for Editor in 2.17 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7037 unused Assets / (8.0 MB). Loaded Objects now: 7979.
+Memory consumption went from 368.7 MB to 360.7 MB.
+Total: 8.054500 ms (FindLiveObjects: 0.809300 ms CreateObjectMapping: 0.334600 ms MarkObjects: 4.489700 ms  DeleteObjects: 2.141400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.649 seconds
+Domain Reload Profiling: 2329ms
+	BeginReloadAssembly (389ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (59ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (155ms)
+	LoadAllAssembliesAndSetupDomain (1084ms)
+		LoadAssemblies (816ms)
+		TypeCache.Refresh (31ms)
+		AnalyzeDomain (297ms)
+			BuildScriptInfoCaches (290ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (650ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (93ms)
+			ProcessInitializeOnLoadAttributes (235ms)
+			ProcessInitializeOnLoadMethodAttributes (86ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (8.8 MB). Loaded Objects now: 7983.
+Memory consumption went from 370.1 MB to 361.3 MB.
+Total: 8.397200 ms (FindLiveObjects: 0.728000 ms CreateObjectMapping: 0.363800 ms MarkObjects: 4.763100 ms  DeleteObjects: 2.281600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.49 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7027 unused Assets / (7.6 MB). Loaded Objects now: 7983.
+Memory consumption went from 371.6 MB to 364.0 MB.
+Total: 16.112900 ms (FindLiveObjects: 1.997600 ms CreateObjectMapping: 0.708800 ms MarkObjects: 6.512300 ms  DeleteObjects: 6.350500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.844 seconds
+Domain Reload Profiling: 1990ms
+	BeginReloadAssembly (295ms)
+		DisableScriptedObjects (15ms)
+		CreateAndSetChildDomain (64ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (86ms)
+	LoadAllAssembliesAndSetupDomain (741ms)
+		LoadAssemblies (435ms)
+		TypeCache.Refresh (17ms)
+		AnalyzeDomain (226ms)
+			BuildScriptInfoCaches (217ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (845ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (120ms)
+			ProcessInitializeOnLoadAttributes (345ms)
+			ProcessInitializeOnLoadMethodAttributes (99ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (24ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (8.2 MB). Loaded Objects now: 7986.
+Memory consumption went from 372.9 MB to 364.7 MB.
+Total: 12.794200 ms (FindLiveObjects: 1.537000 ms CreateObjectMapping: 0.412200 ms MarkObjects: 5.152100 ms  DeleteObjects: 5.421700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7027 unused Assets / (7.8 MB). Loaded Objects now: 7986.
+Memory consumption went from 374.4 MB to 366.6 MB.
+Total: 13.742600 ms (FindLiveObjects: 0.809500 ms CreateObjectMapping: 0.385000 ms MarkObjects: 9.045800 ms  DeleteObjects: 3.148000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.774 seconds
+Domain Reload Profiling: 1869ms
+	BeginReloadAssembly (281ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (65ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (95ms)
+	LoadAllAssembliesAndSetupDomain (692ms)
+		LoadAssemblies (428ms)
+		TypeCache.Refresh (14ms)
+		AnalyzeDomain (210ms)
+			BuildScriptInfoCaches (202ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (775ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (108ms)
+			ProcessInitializeOnLoadAttributes (280ms)
+			ProcessInitializeOnLoadMethodAttributes (110ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (8.1 MB). Loaded Objects now: 7989.
+Memory consumption went from 375.7 MB to 367.6 MB.
+Total: 11.218500 ms (FindLiveObjects: 0.881500 ms CreateObjectMapping: 0.376000 ms MarkObjects: 5.435800 ms  DeleteObjects: 4.199000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.91 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7027 unused Assets / (7.7 MB). Loaded Objects now: 7989.
+Memory consumption went from 377.2 MB to 369.5 MB.
+Total: 11.577400 ms (FindLiveObjects: 2.236300 ms CreateObjectMapping: 0.788000 ms MarkObjects: 5.162400 ms  DeleteObjects: 3.047800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.745 seconds
+Domain Reload Profiling: 1820ms
+	BeginReloadAssembly (266ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (57ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (72ms)
+	LoadAllAssembliesAndSetupDomain (714ms)
+		LoadAssemblies (437ms)
+		TypeCache.Refresh (20ms)
+		AnalyzeDomain (209ms)
+			BuildScriptInfoCaches (200ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (746ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			BeforeProcessingInitializeOnLoad (106ms)
+			ProcessInitializeOnLoadAttributes (263ms)
+			ProcessInitializeOnLoadMethodAttributes (94ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (7.8 MB). Loaded Objects now: 7992.
+Memory consumption went from 378.9 MB to 371.1 MB.
+Total: 19.322900 ms (FindLiveObjects: 2.555600 ms CreateObjectMapping: 1.071000 ms MarkObjects: 10.590500 ms  DeleteObjects: 4.698700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.705 seconds
+Domain Reload Profiling: 1692ms
+	BeginReloadAssembly (257ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (58ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (630ms)
+		LoadAssemblies (372ms)
+		TypeCache.Refresh (14ms)
+		AnalyzeDomain (211ms)
+			BuildScriptInfoCaches (204ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (706ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (93ms)
+			ProcessInitializeOnLoadAttributes (236ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (37ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7037 unused Assets / (8.6 MB). Loaded Objects now: 7994.
+Memory consumption went from 381.3 MB to 372.8 MB.
+Total: 10.933000 ms (FindLiveObjects: 1.015100 ms CreateObjectMapping: 0.419800 ms MarkObjects: 6.009500 ms  DeleteObjects: 3.151300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.17 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.5 MB). Loaded Objects now: 7994.
+Memory consumption went from 377.9 MB to 372.3 MB.
+Total: 11.309300 ms (FindLiveObjects: 0.732300 ms CreateObjectMapping: 0.214500 ms MarkObjects: 7.207100 ms  DeleteObjects: 2.759900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:12:22.3139904Z
+  Time since last request: 1903.86293879999994 seconds.
+  importAddress: GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: PreviewImporter
+Importing 'GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1809b35b6a0fe104da8a31adf395cc5c' -> (Import Result ID: '79d61ed8b6606b53cb384b831f54c1e4') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7a5b4716948de2d28570a2fe2b108e4e DependenciesID=41ab7e3ef130c6c93be80b44e684d52d StaticDependenciesID=6623772f206fcf23a4ee8dda8d6df101 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:13:35.0104274Z
+  Time since last request: 72.6130514 seconds.
+  importAddress: GUID: 5c30fc2cd4bd0a641aa9cb3ece16dc6a - Path: Assets/Prefabs/nuovi/tartaruga/tartaruga.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5c30fc2cd4bd0a641aa9cb3ece16dc6a - Path: Assets/Prefabs/nuovi/tartaruga/tartaruga.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5c30fc2cd4bd0a641aa9cb3ece16dc6a' -> (Import Result ID: 'df2f3e00b17732ab0254faca84bd76ad') in 0.116 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=351ef3a8cf1f77bccc595cd8f0450034 DependenciesID=d60a09f1b8f4847ef1bba89f4604f12f StaticDependenciesID=e3f78e916abd7ce7457083d640d03b30 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 15.86 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.4 MB). Loaded Objects now: 7996.
+Memory consumption went from 367.0 MB to 361.5 MB.
+Total: 22.598600 ms (FindLiveObjects: 1.729500 ms CreateObjectMapping: 0.715100 ms MarkObjects: 16.742800 ms  DeleteObjects: 2.876300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:03.927672Z
+  Time since last request: 1408.79120979999993 seconds.
+  importAddress: GUID: 421cff41517af4b429126b2472882c8e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_meshes/SM_frame_02.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 421cff41517af4b429126b2472882c8e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_meshes/SM_frame_02.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 421cff41517af4b429126b2472882c8e' -> (Import Result ID: '3b2eb7d06d694913f39a33239f37ffcf') in 0.198 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8547fe97fe68619eb3535d212260cd7c DependenciesID=7099df67e993563b781a38d2211b9432 StaticDependenciesID=ae64bee002719d515361467977752d39 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.1437241Z
+  Time since last request: 0.0014976 seconds.
+  importAddress: GUID: 26d172eafe24fcd4a8afa189a0758123 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_BaseColor.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 26d172eafe24fcd4a8afa189a0758123 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_BaseColor.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 26d172eafe24fcd4a8afa189a0758123' -> (Import Result ID: '0ea9eda8b22bf6c904227460b09b4d70') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=49abc8d2fb684d1f8c89103a9c1c5c5f DependenciesID=7188dd89233425571e802d25d04e8e8c StaticDependenciesID=487f068c4365eea61714ff1f054138db 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.2303485Z
+  Time since last request: 0.0010773 seconds.
+  importAddress: GUID: af5833c2053a28b4bb77a87ba65064d7 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/picture_frames_demonstration.tbscene - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: af5833c2053a28b4bb77a87ba65064d7 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/picture_frames_demonstration.tbscene - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: af5833c2053a28b4bb77a87ba65064d7' -> (Import Result ID: '1f0277ae82c15830ae33ed9be3cac9de') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c363dc2d0fe2ae8763882ec4f65ad3c5 DependenciesID=c0c3d63150fbc1ba01219d0d92dfe6db StaticDependenciesID=e6b60d8ebb491a4617ffddbef127804c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.2533801Z
+  Time since last request: 0.0011863 seconds.
+  importAddress: GUID: d180c12215a790d45882f8a03efde63e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d180c12215a790d45882f8a03efde63e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d180c12215a790d45882f8a03efde63e' -> (Import Result ID: '203da9252196e85ea8dc0403bc4835c3') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a62601f24da7b7e11008ed10e8a96e50 DependenciesID=e7c7ae09457509872325a9f2db45b2e8 StaticDependenciesID=e72745b4773cbe6c7877423bd48f7af2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.276097Z
+  Time since last request: 0.0009709 seconds.
+  importAddress: GUID: bc9f7e65234acdf4c801880f34866eb9 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_meshes/SM_frame_04.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bc9f7e65234acdf4c801880f34866eb9 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_meshes/SM_frame_04.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bc9f7e65234acdf4c801880f34866eb9' -> (Import Result ID: '018b7d91ed5acee4e54f4bd57afdd2ea') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=20754b32fc0f1607288032f3360cf0ea DependenciesID=3301b02605beb1a5bf224093416c3334 StaticDependenciesID=4f4f159b51240bbea107d1b0ade4e93d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.3139786Z
+  Time since last request: 0.001417 seconds.
+  importAddress: GUID: 62b369a3a42a81e4ca5efc9e2dc680e4 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/SM_frame_02.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 62b369a3a42a81e4ca5efc9e2dc680e4 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/SM_frame_02.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 62b369a3a42a81e4ca5efc9e2dc680e4' -> (Import Result ID: '074d90faa6dc24c75a9a8eefbdc29418') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=60f46071c6db22654624e97db8b9b53b DependenciesID=c6331363a073245fd5fa46d8165d1345 StaticDependenciesID=bcebbc1a446aa6af4bb06af074c689a2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.3542128Z
+  Time since last request: 0.0009982 seconds.
+  importAddress: GUID: c65bf1ee494f34842bf9383a6a11786b - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c65bf1ee494f34842bf9383a6a11786b - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c65bf1ee494f34842bf9383a6a11786b' -> (Import Result ID: '4e869f2334c05e89c8674d671728c76c') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f13abc39acc23dcdcdf832ffb8c812d3 DependenciesID=52975ebad08bfd1ec50f0029cc528fd4 StaticDependenciesID=efe1edbc3c7eaf6d8e2e82d2bd4ae686 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.3762168Z
+  Time since last request: 0.0013494 seconds.
+  importAddress: GUID: 51c5546b8009cfd418ba0e20118ee3ff - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Height.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 51c5546b8009cfd418ba0e20118ee3ff - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Height.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 51c5546b8009cfd418ba0e20118ee3ff' -> (Import Result ID: 'dcf28d27ea8bb8fa9bb4aeb3da8e42cb') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d492324f4cd35e76d443bad11df5a15 DependenciesID=45fc00ec9d2339a8e724130c34a6dcb2 StaticDependenciesID=9ad49387cdb27c507c8f5f2c8b57026b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.4097217Z
+  Time since last request: 0.0018355 seconds.
+  importAddress: GUID: 23f2d0d0b7c235845b355b3631553ba2 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_maps/T_picture_frames_AlbedoTransparency.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 23f2d0d0b7c235845b355b3631553ba2 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_maps/T_picture_frames_AlbedoTransparency.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 23f2d0d0b7c235845b355b3631553ba2' -> (Import Result ID: 'a2493c6df390be02ab3c83133f6aec55') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9fc2a0b1b242e6d5a794994f949bf281 DependenciesID=eb52fe706c8cade89321d5644a387b36 StaticDependenciesID=8e15f206ad2279de35c91033f7da3ce3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.4508741Z
+  Time since last request: 0.0013639 seconds.
+  importAddress: GUID: 14e089ec4a28ae64f89fabb6c9c1d578 - Path: Assets/Prefabs/nuovi/cornici - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 14e089ec4a28ae64f89fabb6c9c1d578 - Path: Assets/Prefabs/nuovi/cornici - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 14e089ec4a28ae64f89fabb6c9c1d578' -> (Import Result ID: '2448c259b0e0c5e6e1ba91bed00849ff') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=71067adfdacc3cdaf1db33f03111a119 DependenciesID=3abdf0bdcc0918b0c661095420c7e5bb StaticDependenciesID=048e0bea41f1dfcdceb451ab289e9428 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.4795976Z
+  Time since last request: 0.0011633 seconds.
+  importAddress: GUID: 2e15a468dda37f54b8e7cb66604bfa8d - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_AO.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2e15a468dda37f54b8e7cb66604bfa8d - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_AO.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2e15a468dda37f54b8e7cb66604bfa8d' -> (Import Result ID: '924ce1f2b586a90aa57e2aa20681e5cb') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bef629668ab8d84f106c64ff8cac569a DependenciesID=5a9799fa2f95d94fef3f794cc01e87b7 StaticDependenciesID=0e2f05aac9084135b17d7ff428e53bed 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.5258745Z
+  Time since last request: 0.0017472 seconds.
+  importAddress: GUID: e994f5ba16e41ce49ac01a6bc74de4fc - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_HDRP_maps/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e994f5ba16e41ce49ac01a6bc74de4fc - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_HDRP_maps/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e994f5ba16e41ce49ac01a6bc74de4fc' -> (Import Result ID: 'bcf5cab2337595746b183f3158b51cfc') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a47e416479cab6cbcc4e68ac336c27fe DependenciesID=018c00359011f9c66b8a37f38fccd22b StaticDependenciesID=f1a8810611e1cb56267bce07d3b68ae3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.5679294Z
+  Time since last request: 0.0014243 seconds.
+  importAddress: GUID: 4d95e05e06033f649837a0e6b188e419 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Roughness.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4d95e05e06033f649837a0e6b188e419 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Roughness.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4d95e05e06033f649837a0e6b188e419' -> (Import Result ID: 'df6ca7ec1356309277dc1ebc7f9107bd') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=24630429f3903b2ded4bbc5c3aa547c4 DependenciesID=b98812967b5357b304c0ceada22940b5 StaticDependenciesID=e04c7f0d7dd332989ed1816d48bc2291 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.6024143Z
+  Time since last request: 0.0018383 seconds.
+  importAddress: GUID: 8c2ebb266a79d51469f93162ee0b8992 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unreal_engine_maps - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8c2ebb266a79d51469f93162ee0b8992 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unreal_engine_maps - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8c2ebb266a79d51469f93162ee0b8992' -> (Import Result ID: '21e8816cf20d18de5b032ccf086bfd64') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=23af9671cd5fbde3227d88e82ed2b5b4 DependenciesID=0d542813c9939e2eacf99478b17660dc StaticDependenciesID=d0be1629c542882c4efed5bafcd91e7c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.6264891Z
+  Time since last request: 0.0005621 seconds.
+  importAddress: GUID: b23d930fe17b2464086d0b9bbf867852 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unreal_engine_maps/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b23d930fe17b2464086d0b9bbf867852 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unreal_engine_maps/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b23d930fe17b2464086d0b9bbf867852' -> (Import Result ID: 'cb780b2072b4199ade5b31e85c17638a') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=812c3f3b5c0e5581a6325a3dc50df6d3 DependenciesID=f5ac58e5acd0c6de51a851aa9b169973 StaticDependenciesID=242edd2cb37a5fbc45f4ec72df4a5183 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.6623419Z
+  Time since last request: 0.0013448 seconds.
+  importAddress: GUID: aac8053659fc17f4ea0ef7503c39f81c - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Height.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: aac8053659fc17f4ea0ef7503c39f81c - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Height.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: aac8053659fc17f4ea0ef7503c39f81c' -> (Import Result ID: 'aacce52f452223e0b55479c09da04be9') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=02bc3dedde318391cb94877879f8dc41 DependenciesID=9b89b1c57462f47b3a31431cdde144e0 StaticDependenciesID=5d716048b51774830fe536c7860c95f8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.6989154Z
+  Time since last request: 0.0009627 seconds.
+  importAddress: GUID: 085a0fac7b3aa4b45bcc568af919ffe8 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unreal_engine_maps/T_picture_frames_OcclusionRoughnessMetallic.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 085a0fac7b3aa4b45bcc568af919ffe8 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unreal_engine_maps/T_picture_frames_OcclusionRoughnessMetallic.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 085a0fac7b3aa4b45bcc568af919ffe8' -> (Import Result ID: 'cf9c2ef9451b560d29d52efbd44603a9') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a4bbcb798714af7f2acd751504b7392 DependenciesID=50d98db22de911b5a3cc9913270b4516 StaticDependenciesID=9926b85e93d52e18c4bd9d2663e8b46e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.7317973Z
+  Time since last request: 0.0010813 seconds.
+  importAddress: GUID: f84605e716a3bd44996179b6ee7330c2 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_HDRP_maps/T_picture_frames_BaseColor.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f84605e716a3bd44996179b6ee7330c2 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_HDRP_maps/T_picture_frames_BaseColor.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f84605e716a3bd44996179b6ee7330c2' -> (Import Result ID: 'a58126c649ee40e85169a2198c61f532') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=282fd445f6820a47845893a0b08cddeb DependenciesID=eb551019ccfa5739e299c07314433b8b StaticDependenciesID=c4a43ec0042a6ab92d377653a8202ac2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.7677347Z
+  Time since last request: 0.0007266 seconds.
+  importAddress: GUID: d03080ee1b14f1f4ebbf3737dff12022 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d03080ee1b14f1f4ebbf3737dff12022 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d03080ee1b14f1f4ebbf3737dff12022' -> (Import Result ID: 'd884383ab4dad2a09ae76118b76c81e1') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=553af9bd8f9b808b9a997a4c645bcccb DependenciesID=de7dc464f0551e85adbb55c5f3d2b978 StaticDependenciesID=6638e2baae4a9020239523804c002f9c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:16.1055429Z
+  Time since last request: 11.312752 seconds.
+  importAddress: GUID: 51c5546b8009cfd418ba0e20118ee3ff - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Height.tga - Importer: PreviewImporter
+Importing 'GUID: 51c5546b8009cfd418ba0e20118ee3ff - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Height.tga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 51c5546b8009cfd418ba0e20118ee3ff' -> (Import Result ID: 'aaa9570b18ba087693618117324859e5') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=62c2a2499722c470e96ef9badc50253f DependenciesID=fb09deda967f83edcccd8895561b132c StaticDependenciesID=e87668ee2baa196152e29447c140c94c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:16.1539048Z
+  Time since last request: 0.0015776 seconds.
+  importAddress: GUID: 86e08b8a9bf37e14daedfba377af237d - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Normal.tga - Importer: PreviewImporter
+Importing 'GUID: 86e08b8a9bf37e14daedfba377af237d - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Normal.tga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 86e08b8a9bf37e14daedfba377af237d' -> (Import Result ID: '7ef4e8891053e32a9b7200b0155499e4') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ee832a3be5193edcce342703497da1b DependenciesID=9e764ce49dd66ee2b8e67746d8f1e2c2 StaticDependenciesID=a1a32c4a7283412a9e359aab1ee4e496 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:38.5043812Z
+  Time since last request: 22.284232 seconds.
+  importAddress: GUID: aac8053659fc17f4ea0ef7503c39f81c - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Height.tga - Importer: PreviewImporter
+Importing 'GUID: aac8053659fc17f4ea0ef7503c39f81c - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Height.tga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: aac8053659fc17f4ea0ef7503c39f81c' -> (Import Result ID: '6b0fdfaa2a822b92e4675f009cad681b') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b99c37151f1f9a3cb4c0bafb9f0f2aaa DependenciesID=9cf46f5b9798193a788fbb40fcb8283f StaticDependenciesID=902462d413ca9da16396aa055b368994 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

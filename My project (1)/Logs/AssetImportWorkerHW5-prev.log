@@ -1132,3 +1132,1457 @@ Memory consumption went from 389.3 MB to 381.5 MB.
 Total: 10.561100 ms (FindLiveObjects: 2.002300 ms CreateObjectMapping: 0.784500 ms MarkObjects: 4.951700 ms  DeleteObjects: 2.534400 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.6 MB). Loaded Objects now: 8035.
+Memory consumption went from 385.9 MB to 380.4 MB.
+Total: 11.569800 ms (FindLiveObjects: 0.790400 ms CreateObjectMapping: 1.107900 ms MarkObjects: 7.731500 ms  DeleteObjects: 1.600900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.4 MB). Loaded Objects now: 8035.
+Memory consumption went from 387.4 MB to 381.9 MB.
+Total: 8.149000 ms (FindLiveObjects: 0.807500 ms CreateObjectMapping: 0.177100 ms MarkObjects: 5.115200 ms  DeleteObjects: 1.614100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:54:51.5132176Z
+  Time since last request: 728.98701779999999 seconds.
+  importAddress: GUID: 8d6194dc8da333f49b13cd54191d9b54 - Path: Assets/Prefabs/nuovi/textures/Turtle3_u1_v1_normal.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8d6194dc8da333f49b13cd54191d9b54 - Path: Assets/Prefabs/nuovi/textures/Turtle3_u1_v1_normal.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8d6194dc8da333f49b13cd54191d9b54' -> (Import Result ID: '41d64005bddaebb2c0d0052b388c5bfb') in 0.176 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=984a46e0b0e84eb38b9226c8d0bf5359 DependenciesID=c82153bd024f789833848d255464adee StaticDependenciesID=9f308ee40f77e52d7e1441ffda946378 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:54:51.7153495Z
+  Time since last request: 0.0015533 seconds.
+  importAddress: GUID: 38987d24357aa2344881a35ef1fedfad - Path: Assets/Prefabs/nuovi/textures/Turtle3_u1_v1_diffuse_2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 38987d24357aa2344881a35ef1fedfad - Path: Assets/Prefabs/nuovi/textures/Turtle3_u1_v1_diffuse_2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 38987d24357aa2344881a35ef1fedfad' -> (Import Result ID: '6337fc3f9193e405ebcc0da6a67e2dc8') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c2bcf8cfcdcb54bc872b897ed8e8208d DependenciesID=86ca1d479acf7fe7d0f902a9649649c9 StaticDependenciesID=3b0022de7a646ad77e6bd88dc4365bbe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:54:51.7592053Z
+  Time since last request: 0.0018942 seconds.
+  importAddress: GUID: 7baabc9196e021744a59dada50d13032 - Path: Assets/Prefabs/nuovi/textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7baabc9196e021744a59dada50d13032 - Path: Assets/Prefabs/nuovi/textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7baabc9196e021744a59dada50d13032' -> (Import Result ID: '902a1d0b12cbd66d0c87ccc0aba827ee') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f6f6f8953b57b496dab62ae41f4e671 DependenciesID=662dbf84339164a7c1ae136871982797 StaticDependenciesID=0b58433db00a1e6c13b3fb4b236ae67b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.14 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.5 MB). Loaded Objects now: 8035.
+Memory consumption went from 381.8 MB to 376.3 MB.
+Total: 15.547000 ms (FindLiveObjects: 1.772700 ms CreateObjectMapping: 0.448500 ms MarkObjects: 10.494500 ms  DeleteObjects: 2.435200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:54:56.7377056Z
+  Time since last request: 4.9573343 seconds.
+  importAddress: GUID: c93193b628573f44f97a42df9b0e7c4d - Path: Assets/Prefabs/nuovi/tarataruga - Importer: PreviewImporter
+Importing 'GUID: c93193b628573f44f97a42df9b0e7c4d - Path: Assets/Prefabs/nuovi/tarataruga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c93193b628573f44f97a42df9b0e7c4d' -> (Import Result ID: '1b6c92724c09ce4b8adc148e2b6b640b') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34510878ad6144d50c26094b554c950b DependenciesID=c8b9e6ee2a1c603755dd4f734f8cdd8f StaticDependenciesID=6fe2ed7264014c3338c11bda85ed3943 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:55:16.7702442Z
+  Time since last request: 20.0142302 seconds.
+  importAddress: GUID: 8d6194dc8da333f49b13cd54191d9b54 - Path: Assets/Prefabs/nuovi/tartaruga/textures/Turtle3_u1_v1_normal.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8d6194dc8da333f49b13cd54191d9b54 - Path: Assets/Prefabs/nuovi/tartaruga/textures/Turtle3_u1_v1_normal.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8d6194dc8da333f49b13cd54191d9b54' -> (Import Result ID: '4bf73a3649abad0c73a33f362cb4c280') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=01993d2d5cc0cd723dd9c39297abe9ae DependenciesID=5055194cffc2033442ec90390ebd1380 StaticDependenciesID=9f308ee40f77e52d7e1441ffda946378 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:55:17.8979863Z
+  Time since last request: 1.1009996 seconds.
+  importAddress: GUID: 38987d24357aa2344881a35ef1fedfad - Path: Assets/Prefabs/nuovi/tartaruga/textures/Turtle3_u1_v1_diffuse_2.png - Importer: PreviewImporter
+Importing 'GUID: 38987d24357aa2344881a35ef1fedfad - Path: Assets/Prefabs/nuovi/tartaruga/textures/Turtle3_u1_v1_diffuse_2.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 38987d24357aa2344881a35ef1fedfad' -> (Import Result ID: '91380f81f28fc9bcf1600e1da7cd7df5') in 0.092 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b108a41af62e920c54db736d5f3dfd1c DependenciesID=b39b0b37087256f3d53c55d2acff5099 StaticDependenciesID=43fccc6c6774ed0ad7eebf223b6d800e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.23 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.5 MB). Loaded Objects now: 8035.
+Memory consumption went from 381.8 MB to 376.3 MB.
+Total: 14.345800 ms (FindLiveObjects: 1.298300 ms CreateObjectMapping: 0.270400 ms MarkObjects: 9.161000 ms  DeleteObjects: 2.990700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:58:50.9811208Z
+  Time since last request: 212.97464819999999 seconds.
+  importAddress: GUID: 5c30fc2cd4bd0a641aa9cb3ece16dc6a - Path: Assets/Prefabs/nuovi/tartaruga/tartaruga.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5c30fc2cd4bd0a641aa9cb3ece16dc6a - Path: Assets/Prefabs/nuovi/tartaruga/tartaruga.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5c30fc2cd4bd0a641aa9cb3ece16dc6a' -> (Import Result ID: '8dd5b8dc39c144607dfda0d846d47843') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf70f91570b65d543ac03bf29d994ea1 DependenciesID=1b7f1377ad4633049a7ee36f5ad3a005 StaticDependenciesID=83384ea7c5d8ad2c58a36fb283fc2fb2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:59:14.0420228Z
+  Time since last request: 23.0267733 seconds.
+  importAddress: GUID: 8d6194dc8da333f49b13cd54191d9b54 - Path: Assets/Prefabs/nuovi/tartaruga/textures/Turtle3_u1_v1_normal.png - Importer: PreviewImporter
+Importing 'GUID: 8d6194dc8da333f49b13cd54191d9b54 - Path: Assets/Prefabs/nuovi/tartaruga/textures/Turtle3_u1_v1_normal.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8d6194dc8da333f49b13cd54191d9b54' -> (Import Result ID: '63c1d4b5b5f23b20b1540ca3395c3779') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ad503443fcf7228efeb95691eb093a7 DependenciesID=4d80a3ecae93479a7f66edef81bf54f3 StaticDependenciesID=5aa0bb4c97c59d6009d27b730113d3dc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:59:15.0197011Z
+  Time since last request: 0.9467787 seconds.
+  importAddress: GUID: 8d6194dc8da333f49b13cd54191d9b54 - Path: Assets/Prefabs/nuovi/tartaruga/textures/Turtle3_u1_v1_normal.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8d6194dc8da333f49b13cd54191d9b54 - Path: Assets/Prefabs/nuovi/tartaruga/textures/Turtle3_u1_v1_normal.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8d6194dc8da333f49b13cd54191d9b54' -> (Import Result ID: 'fd48a6d293dd7879dc272ef628385e2c') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=136a00b008d0b42b9bcf8818e41ffef3 DependenciesID=d0910218c3359b2fea302ef07d06bd1e StaticDependenciesID=0aac459c1ea08c971684affbcc239cbe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.4 MB). Loaded Objects now: 8035.
+Memory consumption went from 381.8 MB to 376.4 MB.
+Total: 11.461000 ms (FindLiveObjects: 1.157200 ms CreateObjectMapping: 0.287400 ms MarkObjects: 8.131800 ms  DeleteObjects: 1.562100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:23:56.1946224Z
+  Time since last request: 1481.14841380000007 seconds.
+  importAddress: GUID: 87fdc76672c481647b81b3828c5cf350 - Path: Assets/Prefabs/nuovi/leone/textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 87fdc76672c481647b81b3828c5cf350 - Path: Assets/Prefabs/nuovi/leone/textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 87fdc76672c481647b81b3828c5cf350' -> (Import Result ID: 'abfed8e51c88c3c6fd8b712cc80723e4') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d91dbaeb041e364f0f99e2e1f68ab2de DependenciesID=dfce2425468bd3f33274fd102aad6c29 StaticDependenciesID=0024e5a83bb7761de18d0305fdcd476b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:23:56.2315473Z
+  Time since last request: 0.0069919 seconds.
+  importAddress: GUID: 86fdeb4cb15453b45b39a9f7807e185e - Path: Assets/Prefabs/nuovi/leone/source - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 86fdeb4cb15453b45b39a9f7807e185e - Path: Assets/Prefabs/nuovi/leone/source - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 86fdeb4cb15453b45b39a9f7807e185e' -> (Import Result ID: '148061aec5b7a99b6ee73f6e778d87fb') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8b8b25b1ea0ecf8779562e4a36238c8 DependenciesID=e901ae8e556cffc5467847b760fac45a StaticDependenciesID=caffae7cb4c6f36a0002dc181f518cf2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:23:56.256977Z
+  Time since last request: 0.0011648 seconds.
+  importAddress: GUID: 3c634e0ce9047d1458380a8938c1bb08 - Path: Assets/Prefabs/nuovi/leone/textures/Textures/Lion_statue_remeshed_texture.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3c634e0ce9047d1458380a8938c1bb08 - Path: Assets/Prefabs/nuovi/leone/textures/Textures/Lion_statue_remeshed_texture.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3c634e0ce9047d1458380a8938c1bb08' -> (Import Result ID: '4a697a1fb13a6dfb7622433b142dae3b') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f4f4750ac8f24505896a5bec85865583 DependenciesID=b16d53a217634addc895a7136c2b0bd8 StaticDependenciesID=5b141d6aeda38a98c07e6f869355f470 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:23:56.2986747Z
+  Time since last request: 0.0022729 seconds.
+  importAddress: GUID: 8d59a4744334d91409994f625b8a50ae - Path: Assets/Prefabs/nuovi/leone/textures/Textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8d59a4744334d91409994f625b8a50ae - Path: Assets/Prefabs/nuovi/leone/textures/Textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8d59a4744334d91409994f625b8a50ae' -> (Import Result ID: 'ff6a56adbc5923b71c243c2f78918a5b') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b41fbe958dda1cfd84f64380f155dca8 DependenciesID=9bd36376844e1529ff2a262a64b267a1 StaticDependenciesID=705dae37ea46a93a94297c1fcf9bfa6b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:23:56.3261068Z
+  Time since last request: 0.0010419 seconds.
+  importAddress: GUID: b34655fd9b805d940ab492b23eb60dfc - Path: Assets/Prefabs/nuovi/leone/source/Lion_statue_decimated.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b34655fd9b805d940ab492b23eb60dfc - Path: Assets/Prefabs/nuovi/leone/source/Lion_statue_decimated.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b34655fd9b805d940ab492b23eb60dfc' -> (Import Result ID: '5a9b150e10c7bbd430031eef59ee80f4') in 0.206 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7fa9e1e1d782f3692ed644629bca993c DependenciesID=494ed7b527fc90d684677cbb43875107 StaticDependenciesID=865ba1b7e0496396b1648a916ebd5911 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:23:56.5508462Z
+  Time since last request: 0.0005201 seconds.
+  importAddress: GUID: 6318e98f4c402e74dacf7a55bea37473 - Path: Assets/Prefabs/nuovi/leone - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6318e98f4c402e74dacf7a55bea37473 - Path: Assets/Prefabs/nuovi/leone - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6318e98f4c402e74dacf7a55bea37473' -> (Import Result ID: 'e3c21467bdb276bd0f6d127d677edc0a') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a6a08fc13c0eed74a040702253b7323 DependenciesID=4cad70dda5d4071cd85d16e0b9359519 StaticDependenciesID=10c3eb5f4596fd6138832dc755cf1106 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:23:59.4605522Z
+  Time since last request: 2.8841333 seconds.
+  importAddress: GUID: 6318e98f4c402e74dacf7a55bea37473 - Path: Assets/Prefabs/nuovi/leone - Importer: PreviewImporter
+Importing 'GUID: 6318e98f4c402e74dacf7a55bea37473 - Path: Assets/Prefabs/nuovi/leone - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6318e98f4c402e74dacf7a55bea37473' -> (Import Result ID: '9c2d113cfe67a918788677a22e509d7a') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84609749138522c7ece06569e6f179d4 DependenciesID=15ceae97d6e4d18e6a88ee62dc877a81 StaticDependenciesID=d1201089e4a9bcc82edb5b6f0951319c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:24:01.807992Z
+  Time since last request: 2.3315877 seconds.
+  importAddress: GUID: 86fdeb4cb15453b45b39a9f7807e185e - Path: Assets/Prefabs/nuovi/leone/source - Importer: PreviewImporter
+Importing 'GUID: 86fdeb4cb15453b45b39a9f7807e185e - Path: Assets/Prefabs/nuovi/leone/source - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 86fdeb4cb15453b45b39a9f7807e185e' -> (Import Result ID: 'a50046a4f699eb787690ce7a8e78be53') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fbf74623d88c19a90589a2021fad0f1d DependenciesID=d9ff985c78a2903555739ce21c3f8b35 StaticDependenciesID=0157b6fafa083251a9aab85f49ff1fc4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:24:01.9709188Z
+  Time since last request: 0.1462451 seconds.
+  importAddress: GUID: b34655fd9b805d940ab492b23eb60dfc - Path: Assets/Prefabs/nuovi/leone/source/Lion_statue_decimated.fbx - Importer: PreviewImporter
+Importing 'GUID: b34655fd9b805d940ab492b23eb60dfc - Path: Assets/Prefabs/nuovi/leone/source/Lion_statue_decimated.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b34655fd9b805d940ab492b23eb60dfc' -> (Import Result ID: '207f5bec95e434b757b71f2095d7b0cc') in 1.804 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c1da5ab82a0d50621ae6ba343c2d6584 DependenciesID=79a0705532fd313d0ec570fbf3a01b5c StaticDependenciesID=3297b230bd73d2b122faaecdb5432bc4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:24:17.5145573Z
+  Time since last request: 13.7194327 seconds.
+  importAddress: GUID: 87fdc76672c481647b81b3828c5cf350 - Path: Assets/Prefabs/nuovi/leone/textures - Importer: PreviewImporter
+Importing 'GUID: 87fdc76672c481647b81b3828c5cf350 - Path: Assets/Prefabs/nuovi/leone/textures - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 87fdc76672c481647b81b3828c5cf350' -> (Import Result ID: 'e0613bf5f412e6aa59484c4fa046749e') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff1e5674e0d030207d51c568889174b1 DependenciesID=6a23038941cfa9bb83838f9327c1884b StaticDependenciesID=85cdfd858ccb93d40afd1d43ccf6e9bc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.57 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.6 MB). Loaded Objects now: 8150.
+Memory consumption went from 388.8 MB to 383.2 MB.
+Total: 39.664200 ms (FindLiveObjects: 0.946600 ms CreateObjectMapping: 0.535700 ms MarkObjects: 33.142500 ms  DeleteObjects: 4.592500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:39.1011961Z
+  Time since last request: 441.5691913 seconds.
+  importAddress: GUID: a1c7c9832fe160d498a29daefc071849 - Path: Assets/Prefabs/nuovi/lupo/texture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a1c7c9832fe160d498a29daefc071849 - Path: Assets/Prefabs/nuovi/lupo/texture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a1c7c9832fe160d498a29daefc071849' -> (Import Result ID: '76b93a35a2d9fcfc5fa5266eb8558f14') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=33fe19e68343a61657eb1a62f11516d1 DependenciesID=d24bfca3aea73a867eeb3269c02cf684 StaticDependenciesID=426f61c11a32d8c432ac4017a6f9b308 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:39.1223591Z
+  Time since last request: 0.0014513 seconds.
+  importAddress: GUID: 19e56ca0c1dcbc74e9a17a0dd40eb22c - Path: Assets/Prefabs/nuovi/lupo/texture/texture_0.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 19e56ca0c1dcbc74e9a17a0dd40eb22c - Path: Assets/Prefabs/nuovi/lupo/texture/texture_0.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 19e56ca0c1dcbc74e9a17a0dd40eb22c' -> (Import Result ID: '1e4c906e98d76cda881b493faf602650') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ecf1a045a5f42ffd1e748c0f5e7fc2d6 DependenciesID=1f3c22c77d9ca68b6b30bd0191266527 StaticDependenciesID=0f244123e03db3b48fbcea48da7a4e08 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:39.155371Z
+  Time since last request: 0.0008714 seconds.
+  importAddress: GUID: 4728f59d042f5c547a893258e1489eee - Path: Assets/Prefabs/nuovi/lupo - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4728f59d042f5c547a893258e1489eee - Path: Assets/Prefabs/nuovi/lupo - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4728f59d042f5c547a893258e1489eee' -> (Import Result ID: 'da97fcf0bf1b4a1646a8b28c9b6ec595') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a3fb11ec2fcd69b9eaad8822f16c895 DependenciesID=0628aea6afc6d0a2f33c29b35c716e21 StaticDependenciesID=612f325b170b4fcac8d2fcecaeb855f3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:39.1736675Z
+  Time since last request: 0.0028928 seconds.
+  importAddress: GUID: c0f980fcd3b56dd4b8059e62ca711afa - Path: Assets/Prefabs/nuovi/lupo/wolf_king_0726042125_refine_fbx/texture_0.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c0f980fcd3b56dd4b8059e62ca711afa - Path: Assets/Prefabs/nuovi/lupo/wolf_king_0726042125_refine_fbx/texture_0.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c0f980fcd3b56dd4b8059e62ca711afa' -> (Import Result ID: 'ff2f5162c7e5176ffd6bcab25d292453') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=58f2b9f69357eb7f692290311ec1dcdf DependenciesID=ed3cdcce6a9ab4f1d35b9eaa54e9ecb8 StaticDependenciesID=8ca1e907db11e01c9c49308d53e1c56b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:39.2062019Z
+  Time since last request: 0.0021982 seconds.
+  importAddress: GUID: a90c13ac147a9514d81f7f890c2c2d74 - Path: Assets/Prefabs/nuovi/lupo/wolf_king_0726042125_refine_fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a90c13ac147a9514d81f7f890c2c2d74 - Path: Assets/Prefabs/nuovi/lupo/wolf_king_0726042125_refine_fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a90c13ac147a9514d81f7f890c2c2d74' -> (Import Result ID: 'f3af2256482f26cade4c2dc95ee0e823') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7bbbed66a6398b789f3c65593e48e09d DependenciesID=f7780ae0cef8075e378f818ce563bfea StaticDependenciesID=0e8d4b202c07d7c0c7dbd6699dbc35c9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:40.1915189Z
+  Time since last request: 0.96206 seconds.
+  importAddress: GUID: 4728f59d042f5c547a893258e1489eee - Path: Assets/Prefabs/nuovi/lupo - Importer: PreviewImporter
+Importing 'GUID: 4728f59d042f5c547a893258e1489eee - Path: Assets/Prefabs/nuovi/lupo - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4728f59d042f5c547a893258e1489eee' -> (Import Result ID: 'a051c079323ae82b367f1822cf609490') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=adc575e91388e872992b35cc043be2e1 DependenciesID=1fa445746f7ae41fe6ac40fbde275768 StaticDependenciesID=c36b6b372bdf8c61530425f1f508fa6b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:41.8127719Z
+  Time since last request: 1.6067284 seconds.
+  importAddress: GUID: a90c13ac147a9514d81f7f890c2c2d74 - Path: Assets/Prefabs/nuovi/lupo/wolf_king_0726042125_refine_fbx - Importer: PreviewImporter
+Importing 'GUID: a90c13ac147a9514d81f7f890c2c2d74 - Path: Assets/Prefabs/nuovi/lupo/wolf_king_0726042125_refine_fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a90c13ac147a9514d81f7f890c2c2d74' -> (Import Result ID: '343728bfc730be000787e35cee7c7abd') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d5993442e1c3511514523c3b41d1d739 DependenciesID=9612eb85a197d69ad7428598e507c783 StaticDependenciesID=dff41798b9e77abcf8918af530654fff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:41.9104262Z
+  Time since last request: 0.0825816 seconds.
+  importAddress: GUID: c0f980fcd3b56dd4b8059e62ca711afa - Path: Assets/Prefabs/nuovi/lupo/wolf_king_0726042125_refine_fbx/texture_0.png - Importer: PreviewImporter
+Importing 'GUID: c0f980fcd3b56dd4b8059e62ca711afa - Path: Assets/Prefabs/nuovi/lupo/wolf_king_0726042125_refine_fbx/texture_0.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c0f980fcd3b56dd4b8059e62ca711afa' -> (Import Result ID: '2f7490a8fac2672e788b98ac793c7985') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=249a317b73d47e936b7581cfb47bffbb DependenciesID=69d4c53dc7181a5b45c66a47371a7ce1 StaticDependenciesID=f3190a2c4c02e5f67ad2168bc3b95453 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:41.9710388Z
+  Time since last request: 0.0373279 seconds.
+  importAddress: GUID: 54ac79390f9db344594a2f37649fd83e - Path: Assets/Prefabs/nuovi/lupo/wolf_king_0726042125_refine_fbx/wolf_king_0726042125_refine.fbx - Importer: PreviewImporter
+Importing 'GUID: 54ac79390f9db344594a2f37649fd83e - Path: Assets/Prefabs/nuovi/lupo/wolf_king_0726042125_refine_fbx/wolf_king_0726042125_refine.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 54ac79390f9db344594a2f37649fd83e' -> (Import Result ID: '6f7f00600cdf1b09c5b03b799bfdcbd5') in 0.070 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=462ec0feb36d57ae7fd54f68413f5aed DependenciesID=c7fb45afcfb1fb7b4d4395fcb5f18e8c StaticDependenciesID=4459a481603f0297a61dca12e77d16de 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:57.7577649Z
+  Time since last request: 15.7037811 seconds.
+  importAddress: GUID: a1c7c9832fe160d498a29daefc071849 - Path: Assets/Prefabs/nuovi/lupo/texture - Importer: PreviewImporter
+Importing 'GUID: a1c7c9832fe160d498a29daefc071849 - Path: Assets/Prefabs/nuovi/lupo/texture - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a1c7c9832fe160d498a29daefc071849' -> (Import Result ID: 'b03bbee799c3233c46eb81d3a3a9ad91') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=407f85f394351157f1f8d5995a41bf97 DependenciesID=212cdce1878f29ce1f839249d88a660b StaticDependenciesID=37aff18c0faf7b6c5032d49ed8c6fd7f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:31:57.9033705Z
+  Time since last request: 0.131706 seconds.
+  importAddress: GUID: 19e56ca0c1dcbc74e9a17a0dd40eb22c - Path: Assets/Prefabs/nuovi/lupo/texture/texture_0.png - Importer: PreviewImporter
+Importing 'GUID: 19e56ca0c1dcbc74e9a17a0dd40eb22c - Path: Assets/Prefabs/nuovi/lupo/texture/texture_0.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 19e56ca0c1dcbc74e9a17a0dd40eb22c' -> (Import Result ID: '4921df6f87528dd3088c21aeacca3b90') in 0.047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57a19f1f787199a67630409b00431105 DependenciesID=c25f3f7a81a24d48c91e56e742a55266 StaticDependenciesID=3a869df0ef4e9c627c4b6127c85cd931 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.658 seconds
+Domain Reload Profiling: 2480ms
+	BeginReloadAssembly (601ms)
+		DisableScriptedObjects (82ms)
+		CreateAndSetChildDomain (191ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (132ms)
+	LoadAllAssembliesAndSetupDomain (1055ms)
+		LoadAssemblies (786ms)
+		TypeCache.Refresh (21ms)
+		AnalyzeDomain (231ms)
+			BuildScriptInfoCaches (219ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (660ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (94ms)
+			ProcessInitializeOnLoadAttributes (230ms)
+			ProcessInitializeOnLoadMethodAttributes (81ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (8.9 MB). Loaded Objects now: 8062.
+Memory consumption went from 390.0 MB to 381.2 MB.
+Total: 10.586300 ms (FindLiveObjects: 0.815400 ms CreateObjectMapping: 0.362200 ms MarkObjects: 4.797900 ms  DeleteObjects: 4.291800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.936 seconds
+Domain Reload Profiling: 2127ms
+	BeginReloadAssembly (291ms)
+		DisableScriptedObjects (11ms)
+		CreateAndSetChildDomain (64ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (86ms)
+	LoadAllAssembliesAndSetupDomain (790ms)
+		LoadAssemblies (509ms)
+		TypeCache.Refresh (12ms)
+		AnalyzeDomain (223ms)
+			BuildScriptInfoCaches (211ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (936ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (169ms)
+			ProcessInitializeOnLoadAttributes (313ms)
+			ProcessInitializeOnLoadMethodAttributes (90ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (23ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (9.1 MB). Loaded Objects now: 8065.
+Memory consumption went from 391.6 MB to 382.5 MB.
+Total: 10.645600 ms (FindLiveObjects: 2.193200 ms CreateObjectMapping: 1.030900 ms MarkObjects: 4.694600 ms  DeleteObjects: 2.246800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.689 seconds
+Domain Reload Profiling: 1662ms
+	BeginReloadAssembly (260ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (61ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (72ms)
+	LoadAllAssembliesAndSetupDomain (615ms)
+		LoadAssemblies (387ms)
+		TypeCache.Refresh (12ms)
+		AnalyzeDomain (184ms)
+			BuildScriptInfoCaches (177ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (691ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (261ms)
+			ProcessInitializeOnLoadMethodAttributes (79ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7037 unused Assets / (10.3 MB). Loaded Objects now: 8067.
+Memory consumption went from 393.1 MB to 382.8 MB.
+Total: 9.620800 ms (FindLiveObjects: 1.714800 ms CreateObjectMapping: 0.468200 ms MarkObjects: 4.354100 ms  DeleteObjects: 2.697700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T15:40:34.9130558Z
+  Time since last request: 516.9488255 seconds.
+  importAddress: GUID: 1b86746651dfc7f418e523c91d9982cb - Path: Assets/Prefabs/nuovi/Librerie/LibreriaGrande.prefab - Importer: PreviewImporter
+Importing 'GUID: 1b86746651dfc7f418e523c91d9982cb - Path: Assets/Prefabs/nuovi/Librerie/LibreriaGrande.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1b86746651dfc7f418e523c91d9982cb' -> (Import Result ID: '25035a89f95232ff10758313f2975fb4') in 3.601 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a91efa4db24fb40fb76396687d38c3a DependenciesID=380fdd39c371366979200a07dd9bee6c StaticDependenciesID=c3a4c50d3bac69c01450b3230d0d57d6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 55
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.890 seconds
+Domain Reload Profiling: 2059ms
+	BeginReloadAssembly (322ms)
+		DisableScriptedObjects (26ms)
+		CreateAndSetChildDomain (82ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (86ms)
+	LoadAllAssembliesAndSetupDomain (732ms)
+		LoadAssemblies (450ms)
+		TypeCache.Refresh (16ms)
+		AnalyzeDomain (228ms)
+			BuildScriptInfoCaches (219ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (891ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (140ms)
+			ProcessInitializeOnLoadAttributes (319ms)
+			ProcessInitializeOnLoadMethodAttributes (99ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (41ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (9.4 MB). Loaded Objects now: 8091.
+Memory consumption went from 396.5 MB to 387.1 MB.
+Total: 16.631200 ms (FindLiveObjects: 3.173300 ms CreateObjectMapping: 0.666300 ms MarkObjects: 7.257700 ms  DeleteObjects: 5.125600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.734 seconds
+Domain Reload Profiling: 1694ms
+	BeginReloadAssembly (255ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (60ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (74ms)
+	LoadAllAssembliesAndSetupDomain (605ms)
+		LoadAssemblies (363ms)
+		TypeCache.Refresh (11ms)
+		AnalyzeDomain (191ms)
+			BuildScriptInfoCaches (184ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (735ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (103ms)
+			ProcessInitializeOnLoadAttributes (279ms)
+			ProcessInitializeOnLoadMethodAttributes (90ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7037 unused Assets / (9.2 MB). Loaded Objects now: 8093.
+Memory consumption went from 398.1 MB to 388.9 MB.
+Total: 8.697600 ms (FindLiveObjects: 0.792900 ms CreateObjectMapping: 0.462900 ms MarkObjects: 4.574400 ms  DeleteObjects: 2.590500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.662 seconds
+Domain Reload Profiling: 2337ms
+	BeginReloadAssembly (404ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (70ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (155ms)
+	LoadAllAssembliesAndSetupDomain (1065ms)
+		LoadAssemblies (796ms)
+		TypeCache.Refresh (31ms)
+		AnalyzeDomain (299ms)
+			BuildScriptInfoCaches (292ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (664ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (92ms)
+			ProcessInitializeOnLoadAttributes (234ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (8.9 MB). Loaded Objects now: 8097.
+Memory consumption went from 399.7 MB to 390.8 MB.
+Total: 8.463100 ms (FindLiveObjects: 1.069900 ms CreateObjectMapping: 0.371300 ms MarkObjects: 4.323900 ms  DeleteObjects: 2.405700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.06 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7027 unused Assets / (7.6 MB). Loaded Objects now: 8097.
+Memory consumption went from 401.3 MB to 393.7 MB.
+Total: 16.010100 ms (FindLiveObjects: 1.008400 ms CreateObjectMapping: 0.431200 ms MarkObjects: 7.417500 ms  DeleteObjects: 6.608300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.846 seconds
+Domain Reload Profiling: 2031ms
+	BeginReloadAssembly (319ms)
+		DisableScriptedObjects (15ms)
+		CreateAndSetChildDomain (68ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (79ms)
+	LoadAllAssembliesAndSetupDomain (757ms)
+		LoadAssemblies (448ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (235ms)
+			BuildScriptInfoCaches (223ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (847ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (132ms)
+			ProcessInitializeOnLoadAttributes (329ms)
+			ProcessInitializeOnLoadMethodAttributes (99ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (26ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (10.7 MB). Loaded Objects now: 8100.
+Memory consumption went from 402.8 MB to 392.1 MB.
+Total: 13.509600 ms (FindLiveObjects: 1.871900 ms CreateObjectMapping: 0.784600 ms MarkObjects: 7.197500 ms  DeleteObjects: 3.361700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7027 unused Assets / (10.0 MB). Loaded Objects now: 8100.
+Memory consumption went from 404.4 MB to 394.4 MB.
+Total: 14.997600 ms (FindLiveObjects: 1.114300 ms CreateObjectMapping: 0.514800 ms MarkObjects: 8.909300 ms  DeleteObjects: 4.137200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.785 seconds
+Domain Reload Profiling: 1884ms
+	BeginReloadAssembly (291ms)
+		DisableScriptedObjects (11ms)
+		CreateAndSetChildDomain (68ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (85ms)
+	LoadAllAssembliesAndSetupDomain (695ms)
+		LoadAssemblies (436ms)
+		TypeCache.Refresh (13ms)
+		AnalyzeDomain (204ms)
+			BuildScriptInfoCaches (196ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (786ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (106ms)
+			ProcessInitializeOnLoadAttributes (303ms)
+			ProcessInitializeOnLoadMethodAttributes (107ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (23ms)
+Refreshing native plugins compatible for Editor in 2.21 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (10.5 MB). Loaded Objects now: 8103.
+Memory consumption went from 405.8 MB to 395.3 MB.
+Total: 10.041900 ms (FindLiveObjects: 1.866500 ms CreateObjectMapping: 0.330600 ms MarkObjects: 4.285600 ms  DeleteObjects: 3.132000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.85 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7027 unused Assets / (11.2 MB). Loaded Objects now: 8103.
+Memory consumption went from 407.5 MB to 396.3 MB.
+Total: 12.240400 ms (FindLiveObjects: 0.907500 ms CreateObjectMapping: 0.495500 ms MarkObjects: 5.490600 ms  DeleteObjects: 4.989900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.757 seconds
+Domain Reload Profiling: 1872ms
+	BeginReloadAssembly (282ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (65ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (732ms)
+		LoadAssemblies (447ms)
+		TypeCache.Refresh (20ms)
+		AnalyzeDomain (219ms)
+			BuildScriptInfoCaches (211ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (758ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			BeforeProcessingInitializeOnLoad (111ms)
+			ProcessInitializeOnLoadAttributes (267ms)
+			ProcessInitializeOnLoadMethodAttributes (92ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (25ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7038 unused Assets / (11.4 MB). Loaded Objects now: 8106.
+Memory consumption went from 408.9 MB to 397.5 MB.
+Total: 21.322000 ms (FindLiveObjects: 2.662700 ms CreateObjectMapping: 1.273300 ms MarkObjects: 9.279500 ms  DeleteObjects: 7.557000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.686 seconds
+Domain Reload Profiling: 1682ms
+	BeginReloadAssembly (268ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (64ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (76ms)
+	LoadAllAssembliesAndSetupDomain (627ms)
+		LoadAssemblies (390ms)
+		TypeCache.Refresh (14ms)
+		AnalyzeDomain (184ms)
+			BuildScriptInfoCaches (176ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (688ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (97ms)
+			ProcessInitializeOnLoadAttributes (225ms)
+			ProcessInitializeOnLoadMethodAttributes (93ms)
+			AfterProcessingInitializeOnLoad (14ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (27ms)
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7037 unused Assets / (8.8 MB). Loaded Objects now: 8108.
+Memory consumption went from 410.5 MB to 401.7 MB.
+Total: 11.598500 ms (FindLiveObjects: 0.877600 ms CreateObjectMapping: 0.447800 ms MarkObjects: 6.076500 ms  DeleteObjects: 3.872400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:07:54.8120491Z
+  Time since last request: 1636.27860529999998 seconds.
+  importAddress: GUID: 361adce5c7b73df4794b1d38d6513cbf - Path: Assets/Scripts/Kit/Cubhp.mat - Importer: PreviewImporter
+Importing 'GUID: 361adce5c7b73df4794b1d38d6513cbf - Path: Assets/Scripts/Kit/Cubhp.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 361adce5c7b73df4794b1d38d6513cbf' -> (Import Result ID: '7b9d71ed02ccc485a62a076d8b0a5dce') in 0.478 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=92d5b7232f102f5ee148b67bed98d249 DependenciesID=4db94f6ae5260525ad23236b595ab11a StaticDependenciesID=faf832820c9e936cefecf8730943e5ae 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:09:54.8464671Z
+  Time since last request: 119.53742889999999 seconds.
+  importAddress: GUID: 7a7fb793cb25e41a2bd6352ef0fb8e7d - Path: Assets/Scripts/Kit/KitAudio.cs - Importer: PreviewImporter
+Importing 'GUID: 7a7fb793cb25e41a2bd6352ef0fb8e7d - Path: Assets/Scripts/Kit/KitAudio.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7a7fb793cb25e41a2bd6352ef0fb8e7d' -> (Import Result ID: 'f4310b1cfb08c325830689f752faf5f5') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48471df9c98df173c9d61e21790e5c4e DependenciesID=7e3726b5ff5669928e1422f0f1eef277 StaticDependenciesID=7630e19e3d17ec454c21080dc795a9cd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.96 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.4 MB). Loaded Objects now: 8220.
+Memory consumption went from 398.2 MB to 392.8 MB.
+Total: 12.789000 ms (FindLiveObjects: 0.880500 ms CreateObjectMapping: 0.271000 ms MarkObjects: 9.555000 ms  DeleteObjects: 1.702000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:12:23.0388071Z
+  Time since last request: 148.18037480000001 seconds.
+  importAddress: GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1809b35b6a0fe104da8a31adf395cc5c' -> (Import Result ID: '88d845394ce60569bdb5ea16cf129f4f') in 0.085 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=98933818a413628aad1cd46a752bb73b DependenciesID=343cd34c5acc012271d7ad45f748ef49 StaticDependenciesID=07636f54bdeaa97d20b58f7e4113fc3f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:12:47.0402229Z
+  Time since last request: 23.9065559 seconds.
+  importAddress: GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: PreviewImporter
+Importing 'GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1809b35b6a0fe104da8a31adf395cc5c' -> (Import Result ID: 'c3abed1c89476aa0b7b8dfd6ee5a9345') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9761b5d8e030cda8ed1e29e999beb195 DependenciesID=89786bf7356edf2e0f69f31319446e88 StaticDependenciesID=21259aa1b65608d986928728d2d18bc4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:12:47.9999187Z
+  Time since last request: 0.9174271 seconds.
+  importAddress: GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1809b35b6a0fe104da8a31adf395cc5c' -> (Import Result ID: 'ebed42401db6b09998656487ef37512e') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d6ec7c42d1436fe7b51d88c57ab6ded DependenciesID=aeba2f7d8419aef49d37b2afd7044d7a StaticDependenciesID=463cb23b1dcc17e7ac01076120979c17 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:13:01.4136034Z
+  Time since last request: 13.3807588 seconds.
+  importAddress: GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: PreviewImporter
+Importing 'GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1809b35b6a0fe104da8a31adf395cc5c' -> (Import Result ID: '3ba38c87aab1205fe481bbe825db966d') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=52ceeaf5c8e8950df57783db02c43c8c DependenciesID=648ad65353ef163600c9e991f903543a StaticDependenciesID=ae417f2bd3136f124369419265795e13 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:13:02.3826535Z
+  Time since last request: 0.9443282 seconds.
+  importAddress: GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1809b35b6a0fe104da8a31adf395cc5c - Path: Assets/Scripts/Kit/sddefault.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1809b35b6a0fe104da8a31adf395cc5c' -> (Import Result ID: '35404976b3883d829c1865eb15bb3e3f') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=119b5e970d69b97a605eee2b9ca3acca DependenciesID=5f91f78c628f52e00bd8bc05739078bd StaticDependenciesID=75245dbaf5d23a654c0b24cf1a9dda36 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:13:34.0329535Z
+  Time since last request: 31.6335688 seconds.
+  importAddress: GUID: 014a74189c95b964188eab5600b70fc8 - Path: Assets/Scripts/Kit/quadro.mat - Importer: PreviewImporter
+Importing 'GUID: 014a74189c95b964188eab5600b70fc8 - Path: Assets/Scripts/Kit/quadro.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 014a74189c95b964188eab5600b70fc8' -> (Import Result ID: '6915b3e142a8171e1f72008a5cd6efc1') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7dd3e959ea25cd76b61ec9b349feafc2 DependenciesID=b09e124573561230f12022b76496c9b5 StaticDependenciesID=72cb1dd12dce47408384718a99cb86a6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:13:35.0104033Z
+  Time since last request: 0.9500411 seconds.
+  importAddress: GUID: 014a74189c95b964188eab5600b70fc8 - Path: Assets/Scripts/Kit/quadro.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 014a74189c95b964188eab5600b70fc8 - Path: Assets/Scripts/Kit/quadro.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 014a74189c95b964188eab5600b70fc8' -> (Import Result ID: '6e63672ec7fbbf877810e62026e289ff') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=778a1016011f3e42d794f52266387f8c DependenciesID=68925cc850dc1472e6c10dad2e9c5752 StaticDependenciesID=ece0fe3ed08e9da57722a71213046400 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 15.75 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.5 MB). Loaded Objects now: 8222.
+Memory consumption went from 400.2 MB to 394.7 MB.
+Total: 22.636600 ms (FindLiveObjects: 1.956900 ms CreateObjectMapping: 0.792800 ms MarkObjects: 16.093800 ms  DeleteObjects: 3.246600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:03.9276283Z
+  Time since last request: 1408.89837850000004 seconds.
+  importAddress: GUID: 4329c1c9a3df3ff4583dbc755b1a3ac1 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_maps/T_picture_frames_MetallicSmoothness.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4329c1c9a3df3ff4583dbc755b1a3ac1 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_maps/T_picture_frames_MetallicSmoothness.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4329c1c9a3df3ff4583dbc755b1a3ac1' -> (Import Result ID: '9571609981d2b342ba84d316b6d288b7') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69666053cf951a8c33e9ccd975535d96 DependenciesID=efc0d785fd1b6757179e312b6adf335e StaticDependenciesID=ab673fab72f14db3fc4d597acaf8abe9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:03.9846159Z
+  Time since last request: 0.0065587 seconds.
+  importAddress: GUID: e0f27dbe9fadc034fa6a52c2e27e567c - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_HDRP_maps/T_picture_frames_MaskMap.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e0f27dbe9fadc034fa6a52c2e27e567c - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_HDRP_maps/T_picture_frames_MaskMap.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e0f27dbe9fadc034fa6a52c2e27e567c' -> (Import Result ID: '27a075e7b0b51426df4ce315899f1e9a') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c4b6c685cc652fe7a7c02fe8d5aa270 DependenciesID=5e127f9a84e75741a79bceb925a61caf StaticDependenciesID=e23a1379cc0b4443243bfba866de05b0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.0175161Z
+  Time since last request: 0.0010845 seconds.
+  importAddress: GUID: a7532bacfe19a1b408e0abb5340e1b8e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a7532bacfe19a1b408e0abb5340e1b8e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a7532bacfe19a1b408e0abb5340e1b8e' -> (Import Result ID: '0121bbeb694c1d92af5251cdd2b0905d') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c00440c88c2bcdc0c162f241cfd2d0f2 DependenciesID=a3df7f4950f78245312f16d2dcd627a9 StaticDependenciesID=495dad97e59ffaea63c93c6015551570 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.0411932Z
+  Time since last request: 0.0015188 seconds.
+  importAddress: GUID: 89c5aa15ee1d66d43910c2c300a0e969 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 89c5aa15ee1d66d43910c2c300a0e969 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 89c5aa15ee1d66d43910c2c300a0e969' -> (Import Result ID: '52c4fe2651d54f9b33addbb3dfeb452f') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=272e29f7b5385acff11dd23cf0e46423 DependenciesID=6979212e5417db4afb808301be78826a StaticDependenciesID=f1d874e8f80bf9fdce78386c741f7931 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.0677302Z
+  Time since last request: 0.0014353 seconds.
+  importAddress: GUID: b42f50ac3b673804c89f3cee6cfe434b - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b42f50ac3b673804c89f3cee6cfe434b - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b42f50ac3b673804c89f3cee6cfe434b' -> (Import Result ID: 'dfd49af9a15daad6a81354985ffa1334') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4009a38d3205144f158ec24c76d84f3 DependenciesID=0fb1f225bea4a8dc8a2bf3d9bba99452 StaticDependenciesID=b62ee0d0a87b6280cf4bb78802656f7d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.0918577Z
+  Time since last request: 0.0013216 seconds.
+  importAddress: GUID: c70ef00d4f0f9d9469ea881f02a0a064 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Metallic.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c70ef00d4f0f9d9469ea881f02a0a064 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Metallic.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c70ef00d4f0f9d9469ea881f02a0a064' -> (Import Result ID: 'e35e964baef41c869484425564396ad2') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb9cec87d26acab94c24f2e9b7ae216e DependenciesID=d69f92e373e5b0d27ac85a782918fc8d StaticDependenciesID=766db713c8a7c53c1629f3e9d4237c99 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.127199Z
+  Time since last request: 0.0016867 seconds.
+  importAddress: GUID: 395c57ac3861cb04092dd762ca70e09e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_meshes/SM_frame_03.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 395c57ac3861cb04092dd762ca70e09e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_meshes/SM_frame_03.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 395c57ac3861cb04092dd762ca70e09e' -> (Import Result ID: '7a8c9281d79e6179ce4f31669a3cdc63') in 0.089 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abf7886a0f15bf373ee8451cf8639a70 DependenciesID=7a177b1cc40a0eba00c9bed2151d7d5e StaticDependenciesID=0a1d72eca55403d6263fb9bb09f06a5d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.2406784Z
+  Time since last request: 0.0010742 seconds.
+  importAddress: GUID: ab29e537bb2e9f443be76b168f3fcca4 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_meshes - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ab29e537bb2e9f443be76b168f3fcca4 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_meshes - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ab29e537bb2e9f443be76b168f3fcca4' -> (Import Result ID: '65b70107ae246ad29bb54bd947961b25') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=727d8131e4b6e8d524992cb8a34260c2 DependenciesID=64cfd5353e252fa42644b86a266617ff StaticDependenciesID=49166b9918eec335054e547d541aa7c6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.2639281Z
+  Time since last request: 0.001224 seconds.
+  importAddress: GUID: 8f3c5293e87beb846ad5bd312cc2d949 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unreal_engine_maps/T_picture_frames_BaseColor.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8f3c5293e87beb846ad5bd312cc2d949 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unreal_engine_maps/T_picture_frames_BaseColor.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8f3c5293e87beb846ad5bd312cc2d949' -> (Import Result ID: '2415bd948b1492fd098af6f9d7962da0') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a62b99697c0f5705c790b918a3bcdb99 DependenciesID=51a848e0403abb6eb49d33158b9e2244 StaticDependenciesID=17fe94be3b5a3014d02702dbb901d510 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.3005713Z
+  Time since last request: 0.0019251 seconds.
+  importAddress: GUID: 4658117121d0b844babe13a309bf27ef - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4658117121d0b844babe13a309bf27ef - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4658117121d0b844babe13a309bf27ef' -> (Import Result ID: '62ef314e8a4a6ae8a05a3dd97b35f5eb') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5940361378bda4acfac5184142ad5aaf DependenciesID=0fa3fa047ca93f9bb12f4e7a47517470 StaticDependenciesID=7a3e0a3db693445f0b558c7cd3453a44 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.3347948Z
+  Time since last request: 0.0028504 seconds.
+  importAddress: GUID: 0e645b28750afec4fa26ef4d610bbdf5 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0e645b28750afec4fa26ef4d610bbdf5 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0e645b28750afec4fa26ef4d610bbdf5' -> (Import Result ID: 'b27a9a8c529a8482b253c2c82ecd8672') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b195a1147311e9fdc0e45a337f7f658b DependenciesID=93d6c84601bc1359c216999ac020daf4 StaticDependenciesID=98b317216f8c6ee0cfeba42b1c00efed 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.3590727Z
+  Time since last request: 0.001433 seconds.
+  importAddress: GUID: 541bd09de70312f4aae528f5b3c34b91 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_AO.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 541bd09de70312f4aae528f5b3c34b91 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_AO.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 541bd09de70312f4aae528f5b3c34b91' -> (Import Result ID: 'c0332aa0b6df837cfd211c08b5020762') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=074cdf63b07175ab4204993717054db3 DependenciesID=72963c4167631270efec2f7b116bbb3d StaticDependenciesID=c08cbc9764cd2e7962c13b7e08b6d9ba 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.3918685Z
+  Time since last request: 0.0008979 seconds.
+  importAddress: GUID: 20304cb93af654c47a6427a36c6c6c2f - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/SM_frame_01.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 20304cb93af654c47a6427a36c6c6c2f - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/SM_frame_01.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 20304cb93af654c47a6427a36c6c6c2f' -> (Import Result ID: '46deeea39dc912a4d7b03316817b9add') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=826a8652da2e5341d10961ef524798d5 DependenciesID=8b3f1ee7f342a713004e10c084714c72 StaticDependenciesID=6b2ce0cc58cb195e38cebdfa97f243f7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.4292927Z
+  Time since last request: 0.0008274 seconds.
+  importAddress: GUID: f80de6e9d6febda4c84e20a963a404a5 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Metallic.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f80de6e9d6febda4c84e20a963a404a5 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Metallic.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f80de6e9d6febda4c84e20a963a404a5' -> (Import Result ID: 'a0d9041c537ec5be639113f52bc26322') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=edf6c6cfc596ba4f28a14351ff40446d DependenciesID=30caf90d57d8bec3a467bd55fc4980ac StaticDependenciesID=e858b51a6a3cbbc36694bb1b299a4d12 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.4747393Z
+  Time since last request: 0.0010044 seconds.
+  importAddress: GUID: 564872b1dfad04a4196583a9bcc66115 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_BaseColor.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 564872b1dfad04a4196583a9bcc66115 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_BaseColor.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 564872b1dfad04a4196583a9bcc66115' -> (Import Result ID: '5393c534bb9fa365040d575f0e994ed5') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec9854f4b9c171435e96db95f3e51031 DependenciesID=bbb4fd9a1a4d9923b8dbe26bb4f48121 StaticDependenciesID=36ab0cfbd0473f64eb509c5357621512 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.5177143Z
+  Time since last request: 0.0022549 seconds.
+  importAddress: GUID: 7260220862f1f32409db1c5f4f0d0813 - Path: Assets/Prefabs/nuovi/cornici/picture_frames.unitypackage - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7260220862f1f32409db1c5f4f0d0813 - Path: Assets/Prefabs/nuovi/cornici/picture_frames.unitypackage - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7260220862f1f32409db1c5f4f0d0813' -> (Import Result ID: '16c62a1d96465e89eb5f98a95eec7d1e') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9067e858911559e9b8d3601a60e10b31 DependenciesID=6a844e6051a80e89e65f25b2f4dae731 StaticDependenciesID=4f354340452c0fb19c47f7daca66f311 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.5488141Z
+  Time since last request: 0.0013823 seconds.
+  importAddress: GUID: 7390c0fd4acf3244a80b15d46c5002a5 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Roughness.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7390c0fd4acf3244a80b15d46c5002a5 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Roughness.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7390c0fd4acf3244a80b15d46c5002a5' -> (Import Result ID: '12278962c00088df8937881b05406cf7') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2d534cafe11ab14233df947923afa998 DependenciesID=22a0b9cae48cc7ed6c8e095c0e13e808 StaticDependenciesID=31e882a7e72188669d5829847e8d7235 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.5853082Z
+  Time since last request: 0.0010919 seconds.
+  importAddress: GUID: 8625d28541eacb7498668872a12c57d7 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_maps/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8625d28541eacb7498668872a12c57d7 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_maps/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8625d28541eacb7498668872a12c57d7' -> (Import Result ID: 'a5d0a59060d08a2f0f629fdc5a81c2c4') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=514d4c2f6401af6edab84fc2de2ecd07 DependenciesID=c2bd1a6c0bd845184dec1c2da19d3d50 StaticDependenciesID=e92b56f89347fe99646a04ed962df754 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.6186998Z
+  Time since last request: 0.0022091 seconds.
+  importAddress: GUID: 91198de5d6466b849a8822deca5ca1ee - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_meshes/SM_frame_01.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 91198de5d6466b849a8822deca5ca1ee - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_meshes/SM_frame_01.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 91198de5d6466b849a8822deca5ca1ee' -> (Import Result ID: '9c1295c501171645e206ea65ff491a12') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dbafc3413e422c797b28c2e779268220 DependenciesID=6cd1cbe00b55dcd24cef60c1c4e05240 StaticDependenciesID=93b1fb610746d5a2425143ce688a17cf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.6556942Z
+  Time since last request: 0.0007226 seconds.
+  importAddress: GUID: 86e08b8a9bf37e14daedfba377af237d - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 86e08b8a9bf37e14daedfba377af237d - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 86e08b8a9bf37e14daedfba377af237d' -> (Import Result ID: 'f9f9cf721f5b726ea2982694ec967ebe') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=27145c1b69d11b59ad232e23bb2853b7 DependenciesID=dd5036a4c4f98f42175067574103406d StaticDependenciesID=127d51f6e44b590f3fb799f917f9a960 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.689342Z
+  Time since last request: 0.0005665 seconds.
+  importAddress: GUID: 93729f56fe55b42408f50f2bdfa11e90 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_maps/T_picture_frames_AO.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 93729f56fe55b42408f50f2bdfa11e90 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_maps/T_picture_frames_AO.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 93729f56fe55b42408f50f2bdfa11e90' -> (Import Result ID: '38b7d31cae8163daad316e20991042b8') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=68056e82cb84b2a442958db48692ff65 DependenciesID=a4ab1259feab374fee0dc8efa8cdb9fb StaticDependenciesID=71cd151cb36e8fc3da05be21b7b2fa9e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.7247488Z
+  Time since last request: 0.0012757 seconds.
+  importAddress: GUID: a45eb5ef4b540854296306d6b09e305c - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_maps - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a45eb5ef4b540854296306d6b09e305c - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_maps - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a45eb5ef4b540854296306d6b09e305c' -> (Import Result ID: '16e7aad3ca8d35177e3df5fde373abed') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0faef4abb3a16085af3c24cc8660d1b9 DependenciesID=a263830ea7316e6ad90349c7f66cf530 StaticDependenciesID=3c65a7fb768997b7cd6bab0c90206dab 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.7494551Z
+  Time since last request: 0.0011388 seconds.
+  importAddress: GUID: 6db41a621ffb891438a235e9b7235749 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6db41a621ffb891438a235e9b7235749 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6db41a621ffb891438a235e9b7235749' -> (Import Result ID: '54c9581fd5d345822dc6abd236b1ada8') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=76ad0821c02f07ef513e63613e3fea8e DependenciesID=c5bf2c320cd73123fc509ad102fa0a47 StaticDependenciesID=f30229c41df476498edce8304554a1cc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:04.7734249Z
+  Time since last request: 0.0016838 seconds.
+  importAddress: GUID: ee59be1455bf59c4496c520fe57d754e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_HDRP_maps - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ee59be1455bf59c4496c520fe57d754e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/unity_HDRP_maps - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ee59be1455bf59c4496c520fe57d754e' -> (Import Result ID: '1f8dc7b332ccad637f2e050280256154') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f565821c9f69cfbbd93bedbef2b1df21 DependenciesID=d614e408b60aab2d4c4a08dcad6e7e2d StaticDependenciesID=388d317fbe3b42067145f14534b6e940 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:07.2450568Z
+  Time since last request: 2.4496662 seconds.
+  importAddress: GUID: 7260220862f1f32409db1c5f4f0d0813 - Path: Assets/Prefabs/nuovi/cornici/picture_frames.unitypackage - Importer: PreviewImporter
+Importing 'GUID: 7260220862f1f32409db1c5f4f0d0813 - Path: Assets/Prefabs/nuovi/cornici/picture_frames.unitypackage - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7260220862f1f32409db1c5f4f0d0813' -> (Import Result ID: '10b5a9fcb7d7d19808c0949724069e91') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1b9c26d54aad908257f3bff58038fb0e DependenciesID=fcac58979519c45f5686003135149130 StaticDependenciesID=4b19b1a631a56374da06c07e869b4730 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:12.6755328Z
+  Time since last request: 5.4156638 seconds.
+  importAddress: GUID: d180c12215a790d45882f8a03efde63e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures - Importer: PreviewImporter
+Importing 'GUID: d180c12215a790d45882f8a03efde63e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d180c12215a790d45882f8a03efde63e' -> (Import Result ID: '6e0ff4c071d63316ebb64264a6daea58') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d8233e8b55ac612228aeaec5668e1a9 DependenciesID=b19b1670a67f5ea55671de35bd407ff7 StaticDependenciesID=7e301602bae748532481d08be85ffe33 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:13.688401Z
+  Time since last request: 0.9958894 seconds.
+  importAddress: GUID: 6db41a621ffb891438a235e9b7235749 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures - Importer: PreviewImporter
+Importing 'GUID: 6db41a621ffb891438a235e9b7235749 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6db41a621ffb891438a235e9b7235749' -> (Import Result ID: '1b9316cc55f903016af6c5c928805be6') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=065af82de6c862794b09bd870389c7a0 DependenciesID=9b0dd40db906ec71190795f42cfe76ad StaticDependenciesID=1c8a7bbb7ec6a7a06e7ffa47806b9ce1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:16.0048993Z
+  Time since last request: 2.3039287 seconds.
+  importAddress: GUID: d03080ee1b14f1f4ebbf3737dff12022 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps - Importer: PreviewImporter
+Importing 'GUID: d03080ee1b14f1f4ebbf3737dff12022 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d03080ee1b14f1f4ebbf3737dff12022' -> (Import Result ID: 'f772b6b37756fcd9c295e6c7159a4baa') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a33defca3e4d19a8254dd1d2474a1ca DependenciesID=bac6ae60ca152a61f2bbddfc8912dca6 StaticDependenciesID=a86d18bdebfb9e648eeb68b99db8051c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:16.1039778Z
+  Time since last request: 0.0850607 seconds.
+  importAddress: GUID: 2e15a468dda37f54b8e7cb66604bfa8d - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_AO.tga - Importer: PreviewImporter
+Importing 'GUID: 2e15a468dda37f54b8e7cb66604bfa8d - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_AO.tga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2e15a468dda37f54b8e7cb66604bfa8d' -> (Import Result ID: 'd46e0ed9c9e2a49d71c22b85be61a135') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=657fe42588cb6b1738b6fb2f2cf59a30 DependenciesID=11f224315c6bc71587ac76f13a5fe1c1 StaticDependenciesID=578459d8336a6568b59408d4162fe693 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:16.152554Z
+  Time since last request: 0.0019103 seconds.
+  importAddress: GUID: 4d95e05e06033f649837a0e6b188e419 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Roughness.tga - Importer: PreviewImporter
+Importing 'GUID: 4d95e05e06033f649837a0e6b188e419 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Roughness.tga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4d95e05e06033f649837a0e6b188e419' -> (Import Result ID: 'fd66016e8df05c06d04a204aacc88b74') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aae8a3cd9351fa760ad3ee33d7bcae61 DependenciesID=9d746985c4403707d580672e169516b3 StaticDependenciesID=78f814e8926b25e94d0e0101bad9bb63 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:23.8188383Z
+  Time since last request: 7.6102018 seconds.
+  importAddress: GUID: 14e089ec4a28ae64f89fabb6c9c1d578 - Path: Assets/Prefabs/nuovi/cornici - Importer: PreviewImporter
+Importing 'GUID: 14e089ec4a28ae64f89fabb6c9c1d578 - Path: Assets/Prefabs/nuovi/cornici - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 14e089ec4a28ae64f89fabb6c9c1d578' -> (Import Result ID: '8fdb9980683e46b767d26a081430adc7') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=203d2185da49a7800f6a50d955c596c2 DependenciesID=9c8d73482a016ef0f2e3145b3dbef74b StaticDependenciesID=43cca7722281a29c98130c4e994e6d60 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:25.4195007Z
+  Time since last request: 1.5867563 seconds.
+  importAddress: GUID: b42f50ac3b673804c89f3cee6cfe434b - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset - Importer: PreviewImporter
+Importing 'GUID: b42f50ac3b673804c89f3cee6cfe434b - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b42f50ac3b673804c89f3cee6cfe434b' -> (Import Result ID: '59de3451e6c669d31ca0315916bc80e4') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2f82b7f5b1f4a054add8f2954ea4296f DependenciesID=a98ca29ff337542c5999f3705fd34365 StaticDependenciesID=72b59ea49cb3fb7dea17aa392ebd6883 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:27.3315975Z
+  Time since last request: 1.8946559 seconds.
+  importAddress: GUID: 89c5aa15ee1d66d43910c2c300a0e969 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx - Importer: PreviewImporter
+Importing 'GUID: 89c5aa15ee1d66d43910c2c300a0e969 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 89c5aa15ee1d66d43910c2c300a0e969' -> (Import Result ID: '6971082ffc170137ef33e0fef499bbd2') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ffca9a308c182618e8dc9d4038aec11 DependenciesID=9372dbfa28ec436fdfa0fe3093ec6bd1 StaticDependenciesID=460c9216b2598346764ec46cad9e46c2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:29.7073519Z
+  Time since last request: 2.3630721 seconds.
+  importAddress: GUID: 0e645b28750afec4fa26ef4d610bbdf5 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx - Importer: PreviewImporter
+Importing 'GUID: 0e645b28750afec4fa26ef4d610bbdf5 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0e645b28750afec4fa26ef4d610bbdf5' -> (Import Result ID: 'e7ba1b7124447085ea95d813d4fad812') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f5f4f85b4f6ee1535c76dc797465b1c DependenciesID=cfdc34befa734473c06c11dab7178d67 StaticDependenciesID=756d58e9621aa70de6d6756e8a23ede5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:29.8449703Z
+  Time since last request: 0.1236749 seconds.
+  importAddress: GUID: 20304cb93af654c47a6427a36c6c6c2f - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/SM_frame_01.FBX - Importer: PreviewImporter
+Importing 'GUID: 20304cb93af654c47a6427a36c6c6c2f - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/SM_frame_01.FBX - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 20304cb93af654c47a6427a36c6c6c2f' -> (Import Result ID: 'caad47fb09940d6c3c8007ca94ac65a7') in 0.133 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c6df952ce5d6dfb4c957d0242826035b DependenciesID=58b4d7d0509f4599a1060b81c4fcefbb StaticDependenciesID=278a2b228fcd99b2472620563313ba5e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:36.1789588Z
+  Time since last request: 6.1880818 seconds.
+  importAddress: GUID: c65bf1ee494f34842bf9383a6a11786b - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset - Importer: PreviewImporter
+Importing 'GUID: c65bf1ee494f34842bf9383a6a11786b - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c65bf1ee494f34842bf9383a6a11786b' -> (Import Result ID: 'f853e5ba63b66719ee0cbded7a3a7695') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b3c2ef7e85f6d7de363c8bf919c37d1b DependenciesID=4c613af79646de1d4400d2c5ef181ba9 StaticDependenciesID=f11c1a964fa11e37359cd1b92c9f84f9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:38.2513577Z
+  Time since last request: 2.0603199 seconds.
+  importAddress: GUID: a7532bacfe19a1b408e0abb5340e1b8e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures - Importer: PreviewImporter
+Importing 'GUID: a7532bacfe19a1b408e0abb5340e1b8e - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a7532bacfe19a1b408e0abb5340e1b8e' -> (Import Result ID: '77c19d7c8a1259196183b244526f033e') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca51e56948868ebf752c711b8f48b997 DependenciesID=dc887d4a18b9a2b944d986b8e7b41080 StaticDependenciesID=9fe55be2636a43dfec2eaf3a88a4caaa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:38.5037374Z
+  Time since last request: 0.238986 seconds.
+  importAddress: GUID: 541bd09de70312f4aae528f5b3c34b91 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_AO.tga - Importer: PreviewImporter
+Importing 'GUID: 541bd09de70312f4aae528f5b3c34b91 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_AO.tga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 541bd09de70312f4aae528f5b3c34b91' -> (Import Result ID: '9575d14169b40b94a8d56fd93f167e64') in 0.054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8c60a287882bb633a9c2895c12b7255 DependenciesID=04e1d53c30e0c1e0576b58cdfa9b364d StaticDependenciesID=2df12efc2b53058b6276cb5b3add5076 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:38.5749041Z
+  Time since last request: 0.0009225 seconds.
+  importAddress: GUID: 7390c0fd4acf3244a80b15d46c5002a5 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Roughness.tga - Importer: PreviewImporter
+Importing 'GUID: 7390c0fd4acf3244a80b15d46c5002a5 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Roughness.tga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7390c0fd4acf3244a80b15d46c5002a5' -> (Import Result ID: '96bfa001c0efc022ff6cf2879a66f3f7') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a92b4aedec7f814006c8f05f46552ffb DependenciesID=675490c055484226bb1bcdd60e7f21b4 StaticDependenciesID=28f849802f7bfa528e6fd191d45e3c6e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:38:17.2324789Z
+  Time since last request: 38.6013006 seconds.
+  importAddress: GUID: 49b8a669e12fb044c8d6a61fa70fc506 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/cornice.mat - Importer: PreviewImporter
+Importing 'GUID: 49b8a669e12fb044c8d6a61fa70fc506 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/cornice.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 49b8a669e12fb044c8d6a61fa70fc506' -> (Import Result ID: '1c749abe92639ddbc1cf5b913c9396dd') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6b8ddf90106ea45aae6d744ee2ee2f21 DependenciesID=4d3180e68a57b7d7f4fc0d272ec9f0ee StaticDependenciesID=b1eaef09584b78f3c90cef8f22a0dc66 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:38:18.2337093Z
+  Time since last request: 0.9762112 seconds.
+  importAddress: GUID: 49b8a669e12fb044c8d6a61fa70fc506 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/cornice.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 49b8a669e12fb044c8d6a61fa70fc506 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/cornice.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 49b8a669e12fb044c8d6a61fa70fc506' -> (Import Result ID: 'ff62a56c4675dbdce1234ec5ace42054') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eec40a68ae20989027c24a4acae3b936 DependenciesID=1fc21fa812890e5be84395b31322ea9f StaticDependenciesID=261590cd62ebaa755c443f4576db0dcb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:39:10.2788896Z
+  Time since last request: 52.022077 seconds.
+  importAddress: GUID: 014a74189c95b964188eab5600b70fc8 - Path: Assets/Scripts/Kit/quadro.mat - Importer: PreviewImporter
+Importing 'GUID: 014a74189c95b964188eab5600b70fc8 - Path: Assets/Scripts/Kit/quadro.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 014a74189c95b964188eab5600b70fc8' -> (Import Result ID: 'f1aca3e2f736fd2ee1eec02d45777884') in 0.062 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec757e89b77b8fc13db51bbeb5f0205b DependenciesID=c945ad17a2b3b182d3a96167c6280ac0 StaticDependenciesID=b8ced0644c0e7b6259b8f1c4068100b5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.6 MB). Loaded Objects now: 8222.
+Memory consumption went from 400.9 MB to 395.4 MB.
+Total: 11.344000 ms (FindLiveObjects: 0.777200 ms CreateObjectMapping: 0.158800 ms MarkObjects: 8.131700 ms  DeleteObjects: 1.960300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:45:27.1424785Z
+  Time since last request: 376.78830470000003 seconds.
+  importAddress: GUID: e8ed5f46b2abca64a9c409da4020eb7c - Path: Assets/Scenes/Decorazioni.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e8ed5f46b2abca64a9c409da4020eb7c - Path: Assets/Scenes/Decorazioni.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e8ed5f46b2abca64a9c409da4020eb7c' -> (Import Result ID: '90207b6faed4d70f37ceabe6035a3626') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa17e97c7e73c132e75d2ccf61cba6ec DependenciesID=51bcb114dbdb211cd62d38d177ea44df StaticDependenciesID=997cb5b380fddb69837f52713811d8c6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.80 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.5 MB). Loaded Objects now: 8222.
+Memory consumption went from 402.4 MB to 396.9 MB.
+Total: 20.325600 ms (FindLiveObjects: 0.754900 ms CreateObjectMapping: 0.378800 ms MarkObjects: 13.439400 ms  DeleteObjects: 5.268700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:47:25.9645898Z
+  Time since last request: 118.80227619999999 seconds.
+  importAddress: GUID: 971fa53fb57a07144b8ecf5b18dff6a0 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/Cornice.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 971fa53fb57a07144b8ecf5b18dff6a0 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/Cornice.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 971fa53fb57a07144b8ecf5b18dff6a0' -> (Import Result ID: 'bf6b4bcf424419ae0141df3f042d07e5') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6b75bcdb5a1b4c34f626c899d36ba20e DependenciesID=b842e1b6c9c13501f5a7fdf1f90b458c StaticDependenciesID=bcac72e0f4f738e7b0dbf561de1ecfce 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.27 ms, found 4 plugins.
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.4 MB). Loaded Objects now: 8222.
+Memory consumption went from 402.4 MB to 397.0 MB.
+Total: 16.591400 ms (FindLiveObjects: 1.025400 ms CreateObjectMapping: 0.361400 ms MarkObjects: 11.591500 ms  DeleteObjects: 3.124400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:48:28.4807165Z
+  Time since last request: 62.5004311 seconds.
+  importAddress: GUID: 86e08b8a9bf37e14daedfba377af237d - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 86e08b8a9bf37e14daedfba377af237d - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 86e08b8a9bf37e14daedfba377af237d' -> (Import Result ID: 'fb0bccb91181d011d10e6618ced5fe32') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d9c1ec4bb3cf2f686957c25869be1ea2 DependenciesID=84ff0cd068a47a74acdd3ed1437ec4cc StaticDependenciesID=2031d9a6256f3f0b4c8837e5c77cff30 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

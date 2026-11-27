@@ -1510,3 +1510,143 @@ Memory consumption went from 389.3 MB to 381.5 MB.
 Total: 10.031100 ms (FindLiveObjects: 0.876600 ms CreateObjectMapping: 0.541400 ms MarkObjects: 5.386600 ms  DeleteObjects: 2.917300 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.4 MB). Loaded Objects now: 8061.
+Memory consumption went from 385.8 MB to 380.4 MB.
+Total: 11.016700 ms (FindLiveObjects: 1.319100 ms CreateObjectMapping: 0.546500 ms MarkObjects: 7.240700 ms  DeleteObjects: 1.541300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:54:10.3388122Z
+  Time since last request: 687.78979219999997 seconds.
+  importAddress: GUID: e77ef2e4170dbda4faa6f381cbd4d033 - Path: Assets/Prefabs/nuovi/Turtle Garden Statue_FAB.fbx - Importer: PreviewImporter
+Importing 'GUID: e77ef2e4170dbda4faa6f381cbd4d033 - Path: Assets/Prefabs/nuovi/Turtle Garden Statue_FAB.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e77ef2e4170dbda4faa6f381cbd4d033' -> (Import Result ID: '55f5e909c6c9008e110058d02e285283') in 0.516 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2bee5415b9143ed102b039a8656457ac DependenciesID=50c079b1b617e9f05b98e5a0cfe08cbe StaticDependenciesID=32e26291dcc9f492af234cb80d71348d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.6 MB). Loaded Objects now: 8173.
+Memory consumption went from 388.4 MB to 382.9 MB.
+Total: 9.506500 ms (FindLiveObjects: 1.518600 ms CreateObjectMapping: 0.163600 ms MarkObjects: 5.853800 ms  DeleteObjects: 1.508200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:54:39.9641159Z
+  Time since last request: 29.0949406 seconds.
+  importAddress: GUID: e77ef2e4170dbda4faa6f381cbd4d033 - Path: Assets/Prefabs/nuovi/Turtle Garden Statue_FAB.fbx - Importer: PreviewImporter
+Importing 'GUID: e77ef2e4170dbda4faa6f381cbd4d033 - Path: Assets/Prefabs/nuovi/Turtle Garden Statue_FAB.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e77ef2e4170dbda4faa6f381cbd4d033' -> (Import Result ID: 'fbd848b7ccad0b843d0f821b9e891d3b') in 0.118 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a82627d78349c603515f4568bfb63d21 DependenciesID=65b5fa9ad0229505e036b2f965215bc1 StaticDependenciesID=32e26291dcc9f492af234cb80d71348d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:54:51.513103Z
+  Time since last request: 11.4145833 seconds.
+  importAddress: GUID: 6481750aa49032a4b9365a5ebccae393 - Path: Assets/Prefabs/nuovi/textures/quadrangle_cloudy_1k.hdr - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6481750aa49032a4b9365a5ebccae393 - Path: Assets/Prefabs/nuovi/textures/quadrangle_cloudy_1k.hdr - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6481750aa49032a4b9365a5ebccae393' -> (Import Result ID: '74f270ee0e8a48434c898653adc15175') in 0.140 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b0f20fdd1fc6ff5a08b8277769860edc DependenciesID=ebfe2fc213d364806ca5735974e914d1 StaticDependenciesID=cab8adba72b5073eb8ca18abc995b939 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:54:51.6752334Z
+  Time since last request: 0.0014515 seconds.
+  importAddress: GUID: e77ef2e4170dbda4faa6f381cbd4d033 - Path: Assets/Prefabs/nuovi/Turtle Garden Statue_FAB.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e77ef2e4170dbda4faa6f381cbd4d033 - Path: Assets/Prefabs/nuovi/Turtle Garden Statue_FAB.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e77ef2e4170dbda4faa6f381cbd4d033' -> (Import Result ID: '37d415b24e12bd1e6e2e2bf8cac8c6f3') in 0.090 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef4d3b69df63400378bccc57812eca2d DependenciesID=bdecb9750e583452e0af4b1498b57b6b StaticDependenciesID=326388dbef028b7a7ce2c963d1459d88 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 60 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 60 unused Assets / (5.5 MB). Loaded Objects now: 8173.
+Memory consumption went from 390.0 MB to 384.5 MB.
+Total: 16.668400 ms (FindLiveObjects: 0.856400 ms CreateObjectMapping: 0.660500 ms MarkObjects: 12.290700 ms  DeleteObjects: 2.418900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:54:57.347706Z
+  Time since last request: 5.5619962 seconds.
+  importAddress: GUID: c93193b628573f44f97a42df9b0e7c4d - Path: Assets/Prefabs/nuovi/tarataruga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c93193b628573f44f97a42df9b0e7c4d - Path: Assets/Prefabs/nuovi/tarataruga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c93193b628573f44f97a42df9b0e7c4d' -> (Import Result ID: '577c75bb8835ff81d6b1678d8c6695eb') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf40755728c78b1ff8a284122b29adcb DependenciesID=896904429e41557d9ad69a3ae493e2b8 StaticDependenciesID=773f9eb73630b0254bee565538957eff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:55:10.5879699Z
+  Time since last request: 13.2270811 seconds.
+  importAddress: GUID: c93193b628573f44f97a42df9b0e7c4d - Path: Assets/Prefabs/nuovi/tartaruga - Importer: PreviewImporter
+Importing 'GUID: c93193b628573f44f97a42df9b0e7c4d - Path: Assets/Prefabs/nuovi/tartaruga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c93193b628573f44f97a42df9b0e7c4d' -> (Import Result ID: '38665713b8b930b778b43b722e16e919') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34510878ad6144d50c26094b554c950b DependenciesID=11c6da2bc8909f690606db059789f767 StaticDependenciesID=d93f57c901f2c07cd48273202ae0710e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:55:11.5549754Z
+  Time since last request: 0.9551159 seconds.
+  importAddress: GUID: c93193b628573f44f97a42df9b0e7c4d - Path: Assets/Prefabs/nuovi/tartaruga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c93193b628573f44f97a42df9b0e7c4d - Path: Assets/Prefabs/nuovi/tartaruga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c93193b628573f44f97a42df9b0e7c4d' -> (Import Result ID: '08e03eab65e946127bdc7f4d9b1a399b') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8988e16eec44048af207babe52d7de13 DependenciesID=6a2b4282a4a9ac3699192d55e1e935e2 StaticDependenciesID=bf900852d00df774f57820fcd03767c7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:55:14.8019739Z
+  Time since last request: 3.2328684 seconds.
+  importAddress: GUID: e77ef2e4170dbda4faa6f381cbd4d033 - Path: Assets/Prefabs/nuovi/tartaruga/Turtle Garden Statue_FAB.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e77ef2e4170dbda4faa6f381cbd4d033 - Path: Assets/Prefabs/nuovi/tartaruga/Turtle Garden Statue_FAB.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e77ef2e4170dbda4faa6f381cbd4d033' -> (Import Result ID: 'a89ee850716abfec2cb8a75387fe381a') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f9ad0d5e6dd428aed6c369da6c00b699 DependenciesID=f89af0ff700cc8ca05ff41b27f3d1b53 StaticDependenciesID=326388dbef028b7a7ce2c963d1459d88 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:55:16.7701064Z
+  Time since last request: 1.9429747 seconds.
+  importAddress: GUID: 6481750aa49032a4b9365a5ebccae393 - Path: Assets/Prefabs/nuovi/tartaruga/textures/quadrangle_cloudy_1k.hdr - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6481750aa49032a4b9365a5ebccae393 - Path: Assets/Prefabs/nuovi/tartaruga/textures/quadrangle_cloudy_1k.hdr - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6481750aa49032a4b9365a5ebccae393' -> (Import Result ID: '07c73d2e1627f872d0db5e8931aa2ec8') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=20906aa1682923926fe020f7b5febbcc DependenciesID=4da7ea7c153d2cf8b25d8338c86961c8 StaticDependenciesID=cab8adba72b5073eb8ca18abc995b939 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:55:16.7969024Z
+  Time since last request: 0.0016872 seconds.
+  importAddress: GUID: 38987d24357aa2344881a35ef1fedfad - Path: Assets/Prefabs/nuovi/tartaruga/textures/Turtle3_u1_v1_diffuse_2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 38987d24357aa2344881a35ef1fedfad - Path: Assets/Prefabs/nuovi/tartaruga/textures/Turtle3_u1_v1_diffuse_2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 38987d24357aa2344881a35ef1fedfad' -> (Import Result ID: '2f86a6bd5142b5353ef372bffacf284d') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c8652852500a67697b16c3b98e41a8da DependenciesID=423e18334835b7db5610ad0e4dd95a14 StaticDependenciesID=3b0022de7a646ad77e6bd88dc4365bbe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:55:17.8237351Z
+  Time since last request: 1.000545 seconds.
+  importAddress: GUID: 7baabc9196e021744a59dada50d13032 - Path: Assets/Prefabs/nuovi/tartaruga/textures - Importer: PreviewImporter
+Importing 'GUID: 7baabc9196e021744a59dada50d13032 - Path: Assets/Prefabs/nuovi/tartaruga/textures - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7baabc9196e021744a59dada50d13032' -> (Import Result ID: 'd35f63169a518cf6617fa098c365ff2d') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=451d1b7eeeea5b2280ec18efbd9e8b2a DependenciesID=d831d51d2e1dd21c0cccf4ad3fa7b52a StaticDependenciesID=f42cb599726bedfdf6324b1f1a0c0b9b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T14:55:17.8977978Z
+  Time since last request: 0.0576845 seconds.
+  importAddress: GUID: 6481750aa49032a4b9365a5ebccae393 - Path: Assets/Prefabs/nuovi/tartaruga/textures/quadrangle_cloudy_1k.hdr - Importer: PreviewImporter
+Importing 'GUID: 6481750aa49032a4b9365a5ebccae393 - Path: Assets/Prefabs/nuovi/tartaruga/textures/quadrangle_cloudy_1k.hdr - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6481750aa49032a4b9365a5ebccae393' -> (Import Result ID: '38c2308e7a78aec0f8c61c29567af6bb') in 0.046 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0e8b1974441acd5d6818870d3f1ab53c DependenciesID=d7d8a72bbf4c464dae904578659cddd6 StaticDependenciesID=ca1d394722f22ceebc8cab8117a0cafe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

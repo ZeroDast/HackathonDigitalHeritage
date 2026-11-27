@@ -1,0 +1,283 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.3f1 (45d8eee7de74) revision 4577518'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'it' Physical Memory: 16021 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente" at "2026-11-27T16:37:04.1543978Z"
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-27T16:37:04Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 13128, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              12896fa99c8f4b4faabdf36acdbd2241
+  Correlation Id:          bd8b41ee4f4f5a5a58408d99d19cff9c
+  External correlation Id: 2665944503205806317
+  Machine Id:              RPWx0NtOmrDULNYiTG7/w8BRvQI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Studente" (connect: 0.00s, validation: 0.00s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Studente-notifications" at "2026-11-27T16:37:04.2222336Z"
+[Licensing::Module] Licensing Background thread has ended after 0.07s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW11
+-projectPath
+C:/Users/Studente/Documents/GitHub/HackathonDigitalHeritage/My project (1)
+-logFile
+Logs/AssetImportWorkerHW11.log
+-srvPort
+63919
+-parentPid
+16064
+-analyticsCloudUserId
+6872903667934
+-analyticsLocalProjectId
+b1e0d3b65ee3f1940bc7acadede04672
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+bf9b2cdb11f148100be4c7f0f235a08a9cc73bd9
+-cbmMachineId
+RPWx0NtOmrDULNYiTG7/w8BRvQI=
+-licensingIpc
+LicenseClient-Studente
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+7
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Studente/Documents/GitHub/HackathonDigitalHeritage/My project (1)
+C:/Users/Studente/Documents/GitHub/HackathonDigitalHeritage/My project (1)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [40092]  Target information:
+
+Player connection [40092]  * "[IP] 192.168.3.234 [Port] 0 [Flags] 2 [Guid] 2964167626 [EditorId] 2964167626 [Version] 1048832 [Id] WindowsEditor(7,Len-0023) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [40092] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [40092] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: fc41b8f04284937147775e14ee823a43
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 3.07 ms, found 4 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Studente/Documents/GitHub/HackathonDigitalHeritage/My project (1)/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        Intel(R) UHD Graphics (ID=0xa7a8)
+    Vendor:          Intel
+    VRAM:            8010 MB
+    App VRAM Budget: 7354 MB
+    Driver:          32.0.101.7076
+    Unified Memory Architecture
+    Cache Coherent UMA
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56888
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006340 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.598 seconds
+Domain Reload Profiling: 1128ms
+	BeginReloadAssembly (144ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (73ms)
+	LoadAllAssembliesAndSetupDomain (295ms)
+		LoadAssemblies (140ms)
+		TypeCache.Refresh (202ms)
+			TypeCache.ScanAssembly (188ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (599ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (93ms)
+			ProcessInitializeOnLoadAttributes (86ms)
+			ProcessInitializeOnLoadMethodAttributes (338ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872903667934-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.766 seconds
+Domain Reload Profiling: 1810ms
+	BeginReloadAssembly (199ms)
+		DisableScriptedObjects (7ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (756ms)
+		LoadAssemblies (488ms)
+		TypeCache.Refresh (156ms)
+			TypeCache.ScanAssembly (140ms)
+		AnalyzeDomain (75ms)
+			BuildScriptInfoCaches (68ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (767ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (253ms)
+			ProcessInitializeOnLoadMethodAttributes (109ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Unloading 61 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7040 unused Assets / (12.6 MB). Loaded Objects now: 7884.
+Memory consumption went from 344.2 MB to 331.6 MB.
+Total: 18.105600 ms (FindLiveObjects: 1.294000 ms CreateObjectMapping: 0.984800 ms MarkObjects: 9.543900 ms  DeleteObjects: 5.819500 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:16.1051168Z
+  Time since last request: 3140898.68846850004047 seconds.
+  importAddress: GUID: 26d172eafe24fcd4a8afa189a0758123 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_BaseColor.tga - Importer: PreviewImporter
+Importing 'GUID: 26d172eafe24fcd4a8afa189a0758123 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_textures/picture_frames_textures/metal_roughness_maps/T_picture_frames_BaseColor.tga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 26d172eafe24fcd4a8afa189a0758123' -> (Import Result ID: '679cff3b956991d2f36b5987ee533daa') in 0.102 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b517ef2871904e4e025eb2dbddac33d4 DependenciesID=85b433cc176310a55f59ab748d895a42 StaticDependenciesID=d9626535412a4b44d6e18535c2bcb2ea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:29.8453322Z
+  Time since last request: 13.6168978 seconds.
+  importAddress: GUID: 62b369a3a42a81e4ca5efc9e2dc680e4 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/SM_frame_02.FBX - Importer: PreviewImporter
+Importing 'GUID: 62b369a3a42a81e4ca5efc9e2dc680e4 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_fbx/picture_frames_fbx/SM_frame_02.FBX - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 62b369a3a42a81e4ca5efc9e2dc680e4' -> (Import Result ID: '93d18c8b934ac2b30c2c2f7628d9b6a1') in 0.503 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d7ab901cd801e5b4a95844b181158c9 DependenciesID=8860bb3f3d53628434f61dc48e3d9a6e StaticDependenciesID=9880567792c6a27bfc2e115ffd575948 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:38.5040526Z
+  Time since last request: 8.1422256 seconds.
+  importAddress: GUID: 564872b1dfad04a4196583a9bcc66115 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_BaseColor.tga - Importer: PreviewImporter
+Importing 'GUID: 564872b1dfad04a4196583a9bcc66115 - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_BaseColor.tga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 564872b1dfad04a4196583a9bcc66115' -> (Import Result ID: 'f85de48648592fc6f718eaf5e32274c7') in 0.056 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=27e31d362fe90baf0ad8a63c480dc9ca DependenciesID=12a638301248c0e8598898fd1b75369b StaticDependenciesID=5c710fd7129952378f387db770c15a97 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:37:38.5762471Z
+  Time since last request: 0.0021218 seconds.
+  importAddress: GUID: 4658117121d0b844babe13a309bf27ef - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Normal.tga - Importer: PreviewImporter
+Importing 'GUID: 4658117121d0b844babe13a309bf27ef - Path: Assets/Prefabs/nuovi/cornici/picture_frames_marmoset/picture_frames_marmoset/frames_textures/T_picture_frames_Normal.tga - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4658117121d0b844babe13a309bf27ef' -> (Import Result ID: 'b41243c71a7aa458e3ece2ffce822877') in 0.043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=085288694f28d27ea01dc834d7e84462 DependenciesID=6c2a754e0271c74a7c7e3fa7380b46c1 StaticDependenciesID=3dfb7ef5561152a10298b923e18d434b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-27T16:38:18.2338327Z
+  Time since last request: 39.6017622 seconds.
+  importAddress: GUID: 014a74189c95b964188eab5600b70fc8 - Path: Assets/Scripts/Kit/quadro.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 014a74189c95b964188eab5600b70fc8 - Path: Assets/Scripts/Kit/quadro.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 014a74189c95b964188eab5600b70fc8' -> (Import Result ID: 'cc65f83c0505208260a43747ab813763') in 0.104 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bdb08f61057226b29fb7b862cf7e8cc4 DependenciesID=7324c50cd57a16ead039e4ec87baf1e4 StaticDependenciesID=3ba539bc244e326a768b92253a867377 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
