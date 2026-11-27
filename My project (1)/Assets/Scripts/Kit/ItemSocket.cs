@@ -25,6 +25,7 @@ using UnityEngine.Events;
 public class ItemSocket : MonoBehaviour
 {
     [Tooltip("Nome dell'oggetto che va posato qui (lo stesso scritto sul Collectible, es. Lucerna)")] public string requiredItemName;
+    [SerializeField, Tooltip("Oggetto trasportabile da consegnare direttamente dalla mano.")] Carryable requiredCarriedItem;
     [Tooltip("Se attivo, l'oggetto esce dall'inventario quando viene posato")] public bool consumeItem = true;
     [Tooltip("Oggetto che compare quando l'offerta e' posata (es. la lucerna sull'altare)")] public GameObject placedVisual;
     [Tooltip("Obiettivo da far avanzare quando l'oggetto e' posato (facoltativo)")] public Objective objective;
@@ -46,7 +47,29 @@ public class ItemSocket : MonoBehaviour
         if (!inv || !inv.Has(requiredItemName)) { GameManager.Instance?.ShowMessage(string.Format(missingMessage, requiredItemName)); return; }
 
         if (consumeItem) inv.Remove(requiredItemName);
+        CompletePlacement();
+    }
+
+    public bool CanPlaceHeld(Carryable item)
+    {
+        return isActiveAndEnabled && !placed && placedVisual && item && item == requiredCarriedItem;
+    }
+
+    public void TryPlaceHeld(Carryable item)
+    {
+        if (CanPlaceHeld(item)) CompletePlacement(item.gameObject);
+    }
+
+    void CompletePlacement(GameObject heldItem = null)
+    {
         placed = true;
+        if (heldItem)
+        {
+            heldItem.SetActive(false);
+            heldItem.transform.SetParent(null, true);
+            Destroy(heldItem);
+        }
+
         if (placedVisual) placedVisual.SetActive(true);
         var interactable = GetComponent<Interactable>(); if (interactable) interactable.enabled = false; // niente piu' prompt
         KitAudio.Play(placeSound, transform.position);
